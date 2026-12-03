@@ -219,9 +219,9 @@
       "status": "정적 검수·한글 작업본 완료, 시나리오·캠페인 50종 각각 미검증",
       "path": "fieldtests/group11/README.md"
     },
-    "next_group": 17,
-    "next_ordinal": 801,
-    "next_id": "d9_review_1914_uae_m2k_ead",
+    "next_group": 18,
+    "next_ordinal": 851,
+    "next_id": "d9_review_1956_usaf_f-16a",
     "group12": {
       "ordinal_start": 551,
       "ordinal_end": 600,
@@ -240,8 +240,8 @@
       "status": "50종 등록, 설치 INI 96/100 일치. 한글 108항목, 그래픽 9파일 작업본. 판본 4파일 · 기본 미리보기 16종 · 시나리오·캠페인 실기 대기",
       "path": "fieldtests/group14/README.md"
     },
-    "remaining_units": 908,
-    "remaining_groups": 19,
+    "remaining_units": 858,
+    "remaining_groups": 18,
     "group15": {
       "ordinal_start": 701,
       "ordinal_end": 750,
@@ -263,6 +263,18 @@
       "units": 150,
       "path": "fieldtests/mid16/README.md",
       "pc_files": 13
+    },
+    "group17": {
+      "ordinal_start": 801,
+      "ordinal_end": 850,
+      "units": 50,
+      "installed_matches": 100,
+      "changed_units": 49,
+      "language_changes": 65,
+      "ini_changes": 1,
+      "scenario_pending": 50,
+      "campaign_pending": 50,
+      "path": "fieldtests/group17/README.md"
     }
   }
 }

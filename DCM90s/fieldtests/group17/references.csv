@@ -1,0 +1,94 @@
+﻿설치ID,섹션·키,값,정적 대조,공급 동일 섹션 값
+d9_review_1914_uae_m2k_ead,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1915_uae_m2k_rad,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1920_ukr_m2k-5f,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1921_usa_a-10a,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1922_usa_a-10c,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1923_usa_ah-64a,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1923_usa_ah-64a_egypt,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1923_usa_ah-64a_greece,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1923_usa_ah-64a_israel,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1923_usa_ah-64a_sweden,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1923_usa_ah-64a_uae,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1924_usa_ah-64d,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1924_usa_ah-64d_egypt,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1924_usa_ah-64d_greece,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1924_usa_ah-64d_israel,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1924_usa_ah-64d_japan,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1924_usa_ah-64d_kuwait,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1924_usa_ah-64d_netherlands,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1924_usa_ah-64d_singapore,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1925_usa_ah-64e,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1925_usa_ah-64e,weaponsystem4.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e,weaponsystem5.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e,weaponsystem6.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e,weaponsystem7.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e_india,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1925_usa_ah-64e_india,weaponsystem4.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e_india,weaponsystem5.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e_india,weaponsystem6.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e_india,weaponsystem7.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e_indonesia,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1925_usa_ah-64e_indonesia,weaponsystem4.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e_indonesia,weaponsystem5.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e_indonesia,weaponsystem6.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e_indonesia,weaponsystem7.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e_morocco,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1925_usa_ah-64e_morocco,weaponsystem4.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e_morocco,weaponsystem5.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e_morocco,weaponsystem6.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e_morocco,weaponsystem7.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e_poland,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1925_usa_ah-64e_poland,weaponsystem4.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e_poland,weaponsystem5.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e_poland,weaponsystem6.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e_poland,weaponsystem7.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e_qatar,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1925_usa_ah-64e_qatar,weaponsystem4.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e_qatar,weaponsystem5.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e_qatar,weaponsystem6.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e_qatar,weaponsystem7.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e_south_korea,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1925_usa_ah-64e_south_korea,weaponsystem4.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e_south_korea,weaponsystem5.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e_south_korea,weaponsystem6.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1925_usa_ah-64e_south_korea,weaponsystem7.systemname,DIRCM,본체 탄약고 연결·공유 정의 미확인,DIRCM
+d9_review_1928_usaf_a-7d,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1929_usaf_ac-130a,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 0개 선언,Hardpoint
+d9_review_1929_usaf_ac-130a,weaponsystem2.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1930_usaf_ac-130a_83,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 0개 선언,Hardpoint
+d9_review_1931_usaf_ac-130h,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 0개 선언,Hardpoint
+d9_review_1932_usaf_ac-130j,weaponsystem1.systemname,C130_Bay,본체·원본 장착점 선언,C130_Bay
+d9_review_1932_usaf_ac-130j,weaponsystem2.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1933_usaf_b-1b_dts,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1933_usaf_b-1b_dts,weaponsystem2.systemname,BombBay1,본체·원본 장착점 선언,BombBay1
+d9_review_1933_usaf_b-1b_dts,weaponsystem3.systemname,BombBay2,본체·원본 장착점 선언,BombBay2
+d9_review_1933_usaf_b-1b_dts,weaponsystem4.systemname,BombBay3,본체·원본 장착점 선언,BombBay3
+d9_review_1934_usaf_b-2_spirit,weaponsystem1.systemname,BombBay1,본체·원본 장착점 선언,BombBay1
+d9_review_1934_usaf_b-2_spirit,weaponsystem3.systemname,F/L-Rack,본체·원본 장착점 선언,F/L-Rack
+d9_review_1934_usaf_b-2_spirit,weaponsystem4.systemname,F/R-Rack,본체·원본 장착점 선언,F/R-Rack
+d9_review_1934_usaf_b-2_spirit,weaponsystem5.systemname,B/L-Rack,본체·원본 장착점 선언,B/L-Rack
+d9_review_1934_usaf_b-2_spirit,weaponsystem6.systemname,B/R-Rack,본체·원본 장착점 선언,B/R-Rack
+d9_review_1934_usaf_b-2_spirit,weaponsystem8.systemname,BombBayMOP,본체·원본 장착점 선언,BombBayMOP
+d9_review_1943_usaf_e-3a_bl15,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 0개 선언,Hardpoint
+d9_review_1944_usaf_e-8,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 0개 선언,Hardpoint
+d9_review_1945_usaf_ef-111,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1946_usaf_f-111f,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1946_usaf_f-111f,weaponsystem2.systemname,BombBay1,본체·원본 장착점 선언,BombBay1
+d9_review_1948_usaf_f-117,weaponsystem1.systemname,F117_Bay,본체·원본 장착점 선언,F117_Bay
+d9_review_1951_usaf_f-15e,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1952_usaf_f-15e_se,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1953_usaf_f-15ex_seii,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1953_usaf_f-15ex_seii,weaponsystem2.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1955_usaf_f-16_block70_bahrain,sensorsystem6.systemname,F16B70_Legion_IRST,공유·게임 정의 미확인,F16B70_Legion_IRST
+d9_review_1955_usaf_f-16_block70_bahrain,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1955_usaf_f-16_block70_bulgaria,sensorsystem6.systemname,F16B70_Legion_IRST,공유·게임 정의 미확인,F16B70_Legion_IRST
+d9_review_1955_usaf_f-16_block70_bulgaria,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1955_usaf_f-16_block70_jordan,sensorsystem6.systemname,F16B70_Legion_IRST,공유·게임 정의 미확인,F16B70_Legion_IRST
+d9_review_1955_usaf_f-16_block70_jordan,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1955_usaf_f-16_block70_peru,sensorsystem6.systemname,F16B70_Legion_IRST,공유·게임 정의 미확인,F16B70_Legion_IRST
+d9_review_1955_usaf_f-16_block70_peru,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1955_usaf_f-16_block70_slovakia,sensorsystem6.systemname,F16B70_Legion_IRST,공유·게임 정의 미확인,F16B70_Legion_IRST
+d9_review_1955_usaf_f-16_block70_slovakia,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
+d9_review_1955_usaf_f-16_block70_turkey,sensorsystem6.systemname,F16B70_Legion_IRST,공유·게임 정의 미확인,F16B70_Legion_IRST
+d9_review_1955_usaf_f-16_block70_turkey,weaponsystem1.systemname,Hardpoint,본체·원본 장착점 선언,Hardpoint
