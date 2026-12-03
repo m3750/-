@@ -1,0 +1,1796 @@
+{
+ "d9_review_1914_uae_m2k_ead": {
+  "ordinal": 801,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1914_uae_m2k_ead",
+    "UAE",
+    "air",
+    "1989",
+    "2002",
+    "2",
+    "0",
+    "service",
+    "3339ebd463e2f0edb4350a29019cceb78b8847f21672398b9ad5cfa226152757",
+    "7dafe9457a8a858a4f6d57fff863b2c28feb39575b2a27781b2cb722a1f4d5dd"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "전투기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "아랍에미리트 미라주 2000EAD",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "아랍에미리트 공군 회색 도색",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ],
+   "squadron2": [
+    "아랍에미리트 공군 사막 도색",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron2"
+   ]
+  },
+  "class_name": "아랍에미리트 미라주 2000EAD"
+ },
+ "d9_review_1915_uae_m2k_rad": {
+  "ordinal": 802,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1915_uae_m2k_rad",
+    "UAE",
+    "air",
+    "1989",
+    "2002",
+    "2",
+    "0",
+    "service",
+    "14df2ed2ae778dd577b75cd4c3be5cbb951e61f260ef47f9d4d7d3e1f7cac602",
+    "7dafe9457a8a858a4f6d57fff863b2c28feb39575b2a27781b2cb722a1f4d5dd"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "정찰기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "아랍에미리트 미라주 2000RAD",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "아랍에미리트 공군 회색 도색",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ],
+   "squadron2": [
+    "아랍에미리트 공군 사막 도색",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron2"
+   ]
+  },
+  "class_name": "아랍에미리트 미라주 2000RAD"
+ },
+ "d9_review_1916_uk_a330_mrtt": {
+  "ordinal": 803,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1916_uk_a330_mrtt",
+    "UK",
+    "air",
+    "2012",
+    "2049",
+    "2",
+    "0",
+    "service",
+    "c6097f5fbfae44aa7d45def3a4c35434c043e7eebf73828f038d99fe45111959",
+    "0aea81647bb5a5621aaf702c215cefa58cc935f0d3ef66a433ad154cbdf16b36"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공중급유기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "영국 보이저 KC2·KC3",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "영국 공군 보이저 제10비행대",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ],
+   "squadron2": [
+    "영국 공군 보이저 대체 도색",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron2"
+   ]
+  },
+  "class_name": "영국 보이저 KC2·KC3"
+ },
+ "d9_review_1917_uk_a400m_airdroop-para": {
+  "ordinal": 804,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1917_uk_a400m_airdroop-para",
+    "UK",
+    "air",
+    "2014",
+    "2049",
+    "2",
+    "0",
+    "service",
+    "90e2f1ed190fe8d424afa149c4c53106a0803a7bffa6e3e0f74a251139be7211",
+    "20a330457bb53f0e19b051bd9cd9fd342ccc0fc16dde8f449af5b3db1be7ab05"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "수송기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "영국 A400M 아틀라스",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "영국 공군 제30비행대",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ],
+   "squadron2": [
+    "영국 공군 제70비행대",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron2"
+   ]
+  },
+  "class_name": "영국 A400M 아틀라스"
+ },
+ "d9_review_1920_ukr_m2k-5f": {
+  "ordinal": 805,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1920_ukr_m2k-5f",
+    "Ukraine",
+    "air",
+    "2025",
+    "2049",
+    "1",
+    "0",
+    "service",
+    "6dd8cee77fc95665ecbde144cbf6cb430ca1dcaf5b2dff5b65705596d2eef7bb",
+    "d6addf96afdff513d7885a29087e7e90c91650405d7d037745b91132de685a4b"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "전투기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "우크라이나 미라주 2000-5F",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "우크라이나 공군 미라주 2000-5F",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "우크라이나 미라주 2000-5F"
+ },
+ "d9_review_1921_usa_a-10a": {
+  "ordinal": 806,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1921_usa_a-10a",
+    "US",
+    "air",
+    "1975",
+    "2011",
+    "2",
+    "0",
+    "service",
+    "0cf6708ccc727634e1734861237a94ca0c1a5a36238d80af54cf0035d0c65826",
+    "1bdfbd1b830ad0add44ae27676329768f9e6c32fddae9c90473edba220b98698"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공격기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "미 공군 A-10A 선더볼트 II",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "미 공군 A-10A",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ],
+   "squadron2": [
+    "미 공군 제81전술전투비행단 도색",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron2"
+   ]
+  },
+  "class_name": "미 공군 A-10A 선더볼트 II"
+ },
+ "d9_review_1922_usa_a-10c": {
+  "ordinal": 807,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1922_usa_a-10c",
+    "US",
+    "air",
+    "2007",
+    "2049",
+    "2",
+    "0",
+    "service",
+    "ba65622ada2d73c5c3a4d8175fb2b0c7b384c3f163a57abd1aebba0346dbdffc",
+    "6c1eb536914f1e959d6fc6dce17bc81f1c7f0a05069d265fdfd3b2bba5b312af"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공격기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "미 공군 A-10C 선더볼트 II",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "미 공군 A-10C",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ],
+   "squadron2": [
+    "미 공군 제81전투비행대 도색",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron2"
+   ]
+  },
+  "class_name": "미 공군 A-10C 선더볼트 II"
+ },
+ "d9_review_1923_usa_ah-64a": {
+  "ordinal": 808,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1923_usa_ah-64a",
+    "US",
+    "air",
+    "1984",
+    "1997",
+    "1",
+    "0",
+    "service",
+    "128b316fdb6f627a522d93aaad72e7fa7d9a654cf10f60d72959f8a4c554bd79",
+    "6807e759e9eae67aa0ba8f3073697d18481bbaaa9d50edb78463e5372dabbdc2"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공격헬기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "미국 AH-64A 아파치",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "미 육군 AH-64A",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "미국 AH-64A 아파치"
+ },
+ "d9_review_1923_usa_ah-64a_egypt": {
+  "ordinal": 809,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1923_usa_ah-64a_egypt",
+    "Egypt",
+    "air",
+    "1995",
+    "2003",
+    "1",
+    "0",
+    "service",
+    "128b316fdb6f627a522d93aaad72e7fa7d9a654cf10f60d72959f8a4c554bd79",
+    "6a6582e51cce0b3f2dd69d4e3050bb17711683cf76015769a8e0866b0c20c3b2"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공격헬기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "이집트 AH-64A 아파치",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "이집트 공군 AH-64A",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "이집트 AH-64A 아파치"
+ },
+ "d9_review_1923_usa_ah-64a_greece": {
+  "ordinal": 810,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1923_usa_ah-64a_greece",
+    "Greece",
+    "air",
+    "1995",
+    "2049",
+    "1",
+    "0",
+    "service",
+    "128b316fdb6f627a522d93aaad72e7fa7d9a654cf10f60d72959f8a4c554bd79",
+    "28dba732ae6ae9ceafd99f457f2b9cc65cb9947f277362e15478ccc11d229c06"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공격헬기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "그리스 AH-64A 아파치",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "그리스 육군 AH-64A",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "그리스 AH-64A 아파치"
+ },
+ "d9_review_1923_usa_ah-64a_israel": {
+  "ordinal": 811,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1923_usa_ah-64a_israel",
+    "Israel",
+    "air",
+    "1990",
+    "2049",
+    "1",
+    "0",
+    "service",
+    "128b316fdb6f627a522d93aaad72e7fa7d9a654cf10f60d72959f8a4c554bd79",
+    "80641be91344c7d0911a80f3e60efd2227f3252ce4934943d4628bdeff1af0dd"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공격헬기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "이스라엘 AH-64A 아파치",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "이스라엘 공군 페텐",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "이스라엘 AH-64A 아파치"
+ },
+ "d9_review_1923_usa_ah-64a_sweden": {
+  "ordinal": 812,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1923_usa_ah-64a_sweden",
+    "Sweden",
+    "air",
+    "1995",
+    "2003",
+    "1",
+    "1",
+    "service",
+    "128b316fdb6f627a522d93aaad72e7fa7d9a654cf10f60d72959f8a4c554bd79",
+    "89659cb8f8aef0d443cf5b17030498bb298332e4b25a646578cbd80236a87a9a"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공격헬기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "스웨덴 AH-64A 아파치",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "스웨덴 육군 아파치 시험형",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "스웨덴 AH-64A 아파치"
+ },
+ "d9_review_1923_usa_ah-64a_uae": {
+  "ordinal": 813,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1923_usa_ah-64a_uae",
+    "UAE",
+    "air",
+    "1993",
+    "2007",
+    "1",
+    "0",
+    "service",
+    "128b316fdb6f627a522d93aaad72e7fa7d9a654cf10f60d72959f8a4c554bd79",
+    "e7efc93aa0e499e50adcc11781a38cd361edb693425f101e10d70f2f3c20c66e"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공격헬기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "아랍에미리트 AH-64A 아파치",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "아랍에미리트 AH-64A",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "아랍에미리트 AH-64A 아파치"
+ },
+ "d9_review_1924_usa_ah-64d": {
+  "ordinal": 814,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1924_usa_ah-64d",
+    "US",
+    "air",
+    "1997",
+    "2049",
+    "1",
+    "0",
+    "service",
+    "0ca8175be98f9fdf8aba34e260c44b3ef1de2c0b4d2bfb6e5dfdec9165997c07",
+    "0fbd9978290c64da1c097d5f9dea94d41d52c3fd047b53e16ef252cea3259430"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공격헬기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "미국 AH-64D 아파치 롱보",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "미 육군 AH-64D",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "미국 AH-64D 아파치 롱보"
+ },
+ "d9_review_1924_usa_ah-64d_egypt": {
+  "ordinal": 815,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1924_usa_ah-64d_egypt",
+    "Egypt",
+    "air",
+    "2003",
+    "2049",
+    "1",
+    "0",
+    "service",
+    "0ca8175be98f9fdf8aba34e260c44b3ef1de2c0b4d2bfb6e5dfdec9165997c07",
+    "0d85e25197dc197121320e00914e40fa70616804dcf59d28ca9b9e8e9d8ae638"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공격헬기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "이집트 AH-64D 아파치 롱보",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "이집트 공군 AH-64D",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "이집트 AH-64D 아파치 롱보"
+ },
+ "d9_review_1924_usa_ah-64d_greece": {
+  "ordinal": 816,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1924_usa_ah-64d_greece",
+    "Greece",
+    "air",
+    "2007",
+    "2049",
+    "1",
+    "0",
+    "service",
+    "0ca8175be98f9fdf8aba34e260c44b3ef1de2c0b4d2bfb6e5dfdec9165997c07",
+    "21fb5d21c50316e29b92ab08ba1412f3fadeea5d2f2cefcafc506ebe2987de08"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공격헬기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "그리스 AH-64D 아파치 롱보",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "그리스 육군 AH-64DHA",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "그리스 AH-64D 아파치 롱보"
+ },
+ "d9_review_1924_usa_ah-64d_israel": {
+  "ordinal": 817,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1924_usa_ah-64d_israel",
+    "Israel",
+    "air",
+    "2005",
+    "2049",
+    "1",
+    "0",
+    "service",
+    "0ca8175be98f9fdf8aba34e260c44b3ef1de2c0b4d2bfb6e5dfdec9165997c07",
+    "eb861fa72bfa6ff17c9fe5db0ab2fd0e0c2290ea48ca0347e1c93f6776a5b482"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공격헬기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "이스라엘 AH-64D 아파치 롱보",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "이스라엘 공군 사라프",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "이스라엘 AH-64D 아파치 롱보"
+ },
+ "d9_review_1924_usa_ah-64d_japan": {
+  "ordinal": 818,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1924_usa_ah-64d_japan",
+    "Japan",
+    "air",
+    "2006",
+    "2049",
+    "1",
+    "0",
+    "service",
+    "0ca8175be98f9fdf8aba34e260c44b3ef1de2c0b4d2bfb6e5dfdec9165997c07",
+    "7443b68ffd83fa114a66aeabcead95fea37c11e65ca899a87cbec9fb420b1d94"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공격헬기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "일본 AH-64D 아파치 롱보",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "일본 육상자위대 AH-64DJP",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "일본 AH-64D 아파치 롱보"
+ },
+ "d9_review_1924_usa_ah-64d_kuwait": {
+  "ordinal": 819,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1924_usa_ah-64d_kuwait",
+    "Kuwait",
+    "air",
+    "2007",
+    "2049",
+    "1",
+    "0",
+    "service",
+    "0ca8175be98f9fdf8aba34e260c44b3ef1de2c0b4d2bfb6e5dfdec9165997c07",
+    "98dcbe446b747c27e1c48eee9e36b27c62c7eede0c810acb176737266222f978"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공격헬기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "쿠웨이트 AH-64D 아파치 롱보",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "쿠웨이트 AH-64D",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "쿠웨이트 AH-64D 아파치 롱보"
+ },
+ "d9_review_1924_usa_ah-64d_netherlands": {
+  "ordinal": 820,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1924_usa_ah-64d_netherlands",
+    "Netherlands",
+    "air",
+    "1998",
+    "2023",
+    "1",
+    "0",
+    "service",
+    "0ca8175be98f9fdf8aba34e260c44b3ef1de2c0b4d2bfb6e5dfdec9165997c07",
+    "f82713fd0dccf31b3c8b0019eace289e7c6b716c7196cad6f83492a8c88567db"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공격헬기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "네덜란드 AH-64D 아파치 롱보",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "네덜란드 공군 AH-64D",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "네덜란드 AH-64D 아파치 롱보"
+ },
+ "d9_review_1924_usa_ah-64d_singapore": {
+  "ordinal": 821,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1924_usa_ah-64d_singapore",
+    "Singapore",
+    "air",
+    "2006",
+    "2049",
+    "1",
+    "0",
+    "service",
+    "0ca8175be98f9fdf8aba34e260c44b3ef1de2c0b4d2bfb6e5dfdec9165997c07",
+    "5e4b798527299709dfc1293391dbc7fe7c20182ec2122576cd9ea63a5baeb877"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공격헬기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "싱가포르 AH-64D 아파치 롱보",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "싱가포르 공군 AH-64D",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "싱가포르 AH-64D 아파치 롱보"
+ },
+ "d9_review_1925_usa_ah-64e": {
+  "ordinal": 822,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1925_usa_ah-64e",
+    "US",
+    "air",
+    "2013",
+    "2049",
+    "1",
+    "0",
+    "service",
+    "0cfe43e9e86bb8828be8d04dcba59a5a05b8bac98217fa9f1060dda3bbacffcd",
+    "cd37760462b1ba13194bc37ec0527c9f0106522c1014d766d69e0d80e52eb8ac"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공격헬기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "미국 AH-64E 아파치 가디언",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "미 육군 AH-64E",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "미국 AH-64E 아파치 가디언"
+ },
+ "d9_review_1925_usa_ah-64e_india": {
+  "ordinal": 823,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1925_usa_ah-64e_india",
+    "India",
+    "air",
+    "2019",
+    "2049",
+    "1",
+    "0",
+    "service",
+    "0cfe43e9e86bb8828be8d04dcba59a5a05b8bac98217fa9f1060dda3bbacffcd",
+    "c0d7a5500883da76c3adf09ad854d253803d1633821345090fab1f17b3059f33"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공격헬기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "인도 AH-64E 아파치 가디언",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "인도 공군 AH-64E",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "인도 AH-64E 아파치 가디언"
+ },
+ "d9_review_1925_usa_ah-64e_indonesia": {
+  "ordinal": 824,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1925_usa_ah-64e_indonesia",
+    "Indonesia",
+    "air",
+    "2017",
+    "2049",
+    "1",
+    "0",
+    "service",
+    "0cfe43e9e86bb8828be8d04dcba59a5a05b8bac98217fa9f1060dda3bbacffcd",
+    "be28b9c1e8319f9295d71ccce4a7206095a0d4dd72229f99d80cf80fe06b501d"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공격헬기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "인도네시아 AH-64E 아파치 가디언",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "인도네시아 육군 AH-64E",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "인도네시아 AH-64E 아파치 가디언"
+ },
+ "d9_review_1925_usa_ah-64e_morocco": {
+  "ordinal": 825,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1925_usa_ah-64e_morocco",
+    "Morocco",
+    "air",
+    "2025",
+    "2049",
+    "1",
+    "0",
+    "service",
+    "0cfe43e9e86bb8828be8d04dcba59a5a05b8bac98217fa9f1060dda3bbacffcd",
+    "8326f622f8de85f1cc199e83df0a29d4ca75c754358d25ec6baad3807d969132"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공격헬기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "모로코 AH-64E 아파치 가디언",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "모로코 AH-64E",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "모로코 AH-64E 아파치 가디언"
+ },
+ "d9_review_1925_usa_ah-64e_poland": {
+  "ordinal": 826,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1925_usa_ah-64e_poland",
+    "Poland",
+    "air",
+    "2028",
+    "2049",
+    "1",
+    "1",
+    "service",
+    "0cfe43e9e86bb8828be8d04dcba59a5a05b8bac98217fa9f1060dda3bbacffcd",
+    "ce12e5eb93c620eaad9133b850a4e6315f0709c2c86a86155b0728a2ac30509d"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공격헬기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "폴란드 AH-64E 아파치 가디언",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "폴란드 육군 AH-64E 연구형",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "폴란드 AH-64E 아파치 가디언"
+ },
+ "d9_review_1925_usa_ah-64e_qatar": {
+  "ordinal": 827,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1925_usa_ah-64e_qatar",
+    "Qatar",
+    "air",
+    "2019",
+    "2049",
+    "1",
+    "0",
+    "service",
+    "0cfe43e9e86bb8828be8d04dcba59a5a05b8bac98217fa9f1060dda3bbacffcd",
+    "0430b583d995e7c10a6200f48c6d0c6e06cbac14ab8c1eaf4d95e61f63f48341"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공격헬기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "카타르 AH-64E 아파치 가디언",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "카타르 AH-64E",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "카타르 AH-64E 아파치 가디언"
+ },
+ "d9_review_1925_usa_ah-64e_south_korea": {
+  "ordinal": 828,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1925_usa_ah-64e_south_korea",
+    "South_Korea",
+    "air",
+    "2016",
+    "2049",
+    "1",
+    "0",
+    "service",
+    "0cfe43e9e86bb8828be8d04dcba59a5a05b8bac98217fa9f1060dda3bbacffcd",
+    "aa0a9a8853e854633941ee90bdbc886d8f1131717fbe219a3172d4feb3ba98b6"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공격헬기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "대한민국 AH-64E 아파치 가디언",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "대한민국 육군 AH-64E",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "대한민국 AH-64E 아파치 가디언"
+ },
+ "d9_review_1928_usaf_a-7d": {
+  "ordinal": 829,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1928_usaf_a-7d",
+    "US",
+    "air",
+    "1969",
+    "1993",
+    "4",
+    "0",
+    "service",
+    "fef248d15cb0386083395f894dfadfae0d71abd798028acc13e943826b0ee023",
+    "cb076f65a9ecc81e9553943a5459194531354fb55fac6245afcf53f35a426bfa"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공격기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "미 공군 A-7D 코르세어 II",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "미 공군 A-7D",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ],
+   "squadron2": [
+    "미 공군 주방위군 제146전술전투비행대 도색",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron2"
+   ],
+   "squadron3": [
+    "미 공군 주방위군 제188전술전투비행대 도색",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron3"
+   ],
+   "squadron4": [
+    "미 공군 주방위군 제124전술전투비행대 도색",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron4"
+   ]
+  },
+  "class_name": "미 공군 A-7D 코르세어 II"
+ },
+ "d9_review_1929_usaf_ac-130a": {
+  "ordinal": 830,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1929_usaf_ac-130a",
+    "US",
+    "air",
+    "1967",
+    "1982",
+    "1",
+    "0",
+    "service",
+    "46ad2471f5a970157db99364fe0bb429337514a6763277fd7cfa8a2887d2b796",
+    "ea6ed57d92356d1ffd4c4e6cfbf1ab0b28c91b4e9696efd9da62a0a4ee8d3751"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "건십",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "미 공군 AC-130A 스펙터 초기형",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "미 공군 AC-130A 초기형",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "미 공군 AC-130A 스펙터 초기형"
+ },
+ "d9_review_1930_usaf_ac-130a_83": {
+  "ordinal": 831,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1930_usaf_ac-130a_83",
+    "US",
+    "air",
+    "1983",
+    "1995",
+    "5",
+    "0",
+    "service",
+    "23946298d73dfeb91d3e357b8da4dd43221bd51ef4ab75830154af8c24dada97",
+    "039781fab591e108f1caf9f1254c394596638b9fc160ef307631ddbab3b28ae6"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "건십",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "미 공군 AC-130A 스펙터 후기형",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "제711특수작전비행대 Ghost Rider",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ],
+   "squadron2": [
+    "제711특수작전비행대 Azrael",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron2"
+   ],
+   "squadron3": [
+    "제711특수작전비행대 Night Stalker",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron3"
+   ],
+   "squadron4": [
+    "제711특수작전비행대 Jaws of Death",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron4"
+   ],
+   "squadron5": [
+    "제711특수작전비행대 Ultimate End",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron5"
+   ]
+  },
+  "class_name": "미 공군 AC-130A 스펙터 후기형"
+ },
+ "d9_review_1931_usaf_ac-130h": {
+  "ordinal": 832,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1931_usaf_ac-130h",
+    "US",
+    "air",
+    "1972",
+    "2015",
+    "10",
+    "0",
+    "service",
+    "5cc530763486db7510c51fb59dd8dab8c29252133e144696a216a9df73b11d80",
+    "e47f0611573f8a1ccd36d264f6fd976affc9eeaaf6a1b02b1e857af1be0bfc7e"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "건십",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "미 공군 AC-130H 스펙터",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "Spirit 03",
+    "Base.zip/payload/names/d9_review_1931_usaf_ac-130h.ko:4"
+   ],
+   "squadron2": [
+    "Nightstalker",
+    "Base.zip/payload/names/d9_review_1931_usaf_ac-130h.ko:5"
+   ],
+   "squadron3": [
+    "Excalibur",
+    "Base.zip/payload/names/d9_review_1931_usaf_ac-130h.ko:6"
+   ],
+   "squadron4": [
+    "The Hussy",
+    "Base.zip/payload/names/d9_review_1931_usaf_ac-130h.ko:7"
+   ],
+   "squadron5": [
+    "Grave Digger",
+    "Base.zip/payload/names/d9_review_1931_usaf_ac-130h.ko:8"
+   ],
+   "squadron6": [
+    "Heavy Metal",
+    "Base.zip/payload/names/d9_review_1931_usaf_ac-130h.ko:9"
+   ],
+   "squadron7": [
+    "Iron Maiden",
+    "Base.zip/payload/names/d9_review_1931_usaf_ac-130h.ko:10"
+   ],
+   "squadron8": [
+    "Wicked Wanda",
+    "Base.zip/payload/names/d9_review_1931_usaf_ac-130h.ko:11"
+   ],
+   "squadron9": [
+    "Preditor",
+    "Base.zip/payload/names/d9_review_1931_usaf_ac-130h.ko:12"
+   ],
+   "squadron10": [
+    "Death Angel",
+    "Base.zip/payload/names/d9_review_1931_usaf_ac-130h.ko:13"
+   ]
+  },
+  "class_name": "미 공군 AC-130H 스펙터"
+ },
+ "d9_review_1932_usaf_ac-130j": {
+  "ordinal": 833,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1932_usaf_ac-130j",
+    "US",
+    "air",
+    "2019",
+    "2049",
+    "1",
+    "0",
+    "service",
+    "7594c8d1e38339b114c413ace3b39dcca9f6c3cffd682cdeacf1be224ea8e70c",
+    "06206e922b6f8747081a4d686f781d3221275e00b7bda555f3550550f23717c6"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "건십",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "미 공군 AC-130J 고스트라이더",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "미 공군 제4특수작전비행대",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "미 공군 AC-130J 고스트라이더"
+ },
+ "d9_review_1933_usaf_b-1b_dts": {
+  "ordinal": 834,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1933_usaf_b-1b_dts",
+    "US",
+    "air",
+    "1990",
+    "2049",
+    "2",
+    "0",
+    "service",
+    "1c4f84fd0b119be96b29b4027e9f5405fd8f67747c8ee557d59c44027c48c239",
+    "61b99113ce8aad1c6e3592321f3dbad69736dcfd37d0a867f915104609be13b9"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "폭격기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "미 공군 B-1B 랜서",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "미 공군 제28폭격비행단",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ],
+   "squadron2": [
+    "미 공군 제7폭격비행단",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron2"
+   ]
+  },
+  "class_name": "미 공군 B-1B 랜서"
+ },
+ "d9_review_1934_usaf_b-2_spirit": {
+  "ordinal": 835,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1934_usaf_b-2_spirit",
+    "US",
+    "air",
+    "1993",
+    "2049",
+    "3",
+    "0",
+    "service",
+    "38cd8e818948669f5a6e61fdfe90d9713413361c7f67c1751f977c990381d8ec",
+    "b8dab45b7bad6681fd6580972a4d1a52f7a7ae4b877a381df1f83da58f616f7c"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "폭격기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "미 공군 B-2 스피릿",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "미 공군 제393폭격비행대",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ],
+   "squadron2": [
+    "미 공군 제13폭격비행대 도색",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron2"
+   ],
+   "squadron3": [
+    "미 공군 제110폭격비행대 도색",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron3"
+   ]
+  },
+  "class_name": "미 공군 B-2 스피릿"
+ },
+ "d9_review_193_fra_cv_clemenceau_60_low": {
+  "ordinal": 836,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_193_fra_cv_clemenceau_60_low",
+    "France",
+    "ship",
+    "1961",
+    "1969",
+    "2",
+    "0",
+    "service",
+    "a6f0bdaa22d5ceae4d310d950d6d74f6f7c3981f9084fc6c80cd1d42f00d670d",
+    "e386c55710a1629374997b5536522b685b1cefd4d7958dd39f278e197001af22"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "CV,항공모함",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / vessel_names/type"
+   ],
+   "default": [
+    "클레망소급 (1960)",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / vessel_names/default"
+   ],
+   "variant1": [
+    "클레망소 R98,클레망소",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / vessel_names/variant1"
+   ],
+   "variant2": [
+    "Foch R99,Foch",
+    "Base.zip/payload/names/d9_review_193_fra_cv_clemenceau_60_low.ko:5"
+   ]
+  },
+  "class_name": "클레망소급 (1960)"
+ },
+ "d9_review_1943_usaf_e-3a_bl15": {
+  "ordinal": 837,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1943_usaf_e-3a_bl15",
+    "US",
+    "air",
+    "1982",
+    "1991",
+    "2",
+    "0",
+    "service",
+    "9a7571660635b46dc171e6bbbfb19fb25d8ab8f8baea3ba6830aa61a24cd96de",
+    "eded97462e6b954b761c6c705cc439f8398d6c7907a40655a0d241eb48111bbf"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "조기경보기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "미 공군 E-3A 후기형",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "미 공군 제552공중통제비행단",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ],
+   "squadron2": [
+    "미 공군 제961조기경보통제비행대 도색",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron2"
+   ]
+  },
+  "class_name": "미 공군 E-3A 후기형"
+ },
+ "d9_review_1944_usaf_e-8": {
+  "ordinal": 838,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1944_usaf_e-8",
+    "US",
+    "air",
+    "1996",
+    "2023",
+    "1",
+    "0",
+    "service",
+    "a5f9f17af6dc966f2c6e430889a2f588f0d78f136de9590340eea8b71c7415d9",
+    "f8e3e6bfbd841295f4990fde07bb07143ffa3bf63e8c38464e96ae7df4d23ee5"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "정찰기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "미 공군 E-8C 조인트스타즈",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "미 공군 E-8C 조인트스타즈",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "미 공군 E-8C 조인트스타즈"
+ },
+ "d9_review_1945_usaf_ef-111": {
+  "ordinal": 839,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1945_usaf_ef-111",
+    "US",
+    "air",
+    "1981",
+    "1998",
+    "2",
+    "0",
+    "service",
+    "63f43408f20324d75685f7e77019d46c4a161b911e6c0f66b5b9bca47995735b",
+    "478a7b4be0accaedefa757f30391e0c5a54602381ba7e2aa89242c6765554382"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "전자전기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "미 공군 EF-111A 레이븐",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "미 공군 제390전자전비행대",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ],
+   "squadron2": [
+    "미 공군 제42전자전비행대 도색",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron2"
+   ]
+  },
+  "class_name": "미 공군 EF-111A 레이븐"
+ },
+ "d9_review_1946_usaf_f-111f": {
+  "ordinal": 840,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1946_usaf_f-111f",
+    "US",
+    "air",
+    "1972",
+    "1996",
+    "5",
+    "0",
+    "service",
+    "69935c2fabdd803020c0d722f3450d015882d4b86c9be9280e811062df58ef9f",
+    "411b7e700dbc3ebadadca9a1b3459795e696f3572e3f30983f91ebe359139e71"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "폭격기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "미 공군 F-111F 아드바크",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "미 공군 F-111F",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ],
+   "squadron2": [
+    "미 공군 제48전술전투비행단 도색",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron2"
+   ],
+   "squadron3": [
+    "미 공군 제492전술전투비행대 도색",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron3"
+   ],
+   "squadron4": [
+    "미 공군 제493전술전투비행대 도색",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron4"
+   ],
+   "squadron5": [
+    "미 공군 제494전술전투비행대 도색",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron5"
+   ]
+  },
+  "class_name": "미 공군 F-111F 아드바크"
+ },
+ "d9_review_1948_usaf_f-117": {
+  "ordinal": 841,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1948_usaf_f-117",
+    "US",
+    "air",
+    "1983",
+    "2008",
+    "1",
+    "0",
+    "service",
+    "c1c88556232816de4e3647b7687b026ee5849e901278a62ad0230a28d5322267",
+    "75d3497f4f7b07ed4b9acc1be642f616ed6ad04df97c8d2f30761e743caaf605"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "공격기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "미 공군 F-117A 나이트호크",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "미 공군 F-117A",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "미 공군 F-117A 나이트호크"
+ },
+ "d9_review_1951_usaf_f-15e": {
+  "ordinal": 842,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1951_usaf_f-15e",
+    "US",
+    "air",
+    "1989",
+    "2005",
+    "1",
+    "0",
+    "service",
+    "d4b2b00ecb247ad49e623694e94e146c38cf5023a48db95e4e103dd9fc01c3c3",
+    "0535ce2a1648de2f7acdca8b6b76a461cdd119407d67b47a657f1899914e57cf"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "전투기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "미 공군 F-15E 스트라이크 이글 초기형",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "미 공군 F-15E 초기형",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "미 공군 F-15E 스트라이크 이글 초기형"
+ },
+ "d9_review_1952_usaf_f-15e_se": {
+  "ordinal": 843,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1952_usaf_f-15e_se",
+    "US",
+    "air",
+    "2006",
+    "2049",
+    "5",
+    "0",
+    "service",
+    "a26f933857bdd4f33b72c949bb3b14189f73cc30d35b2f14106fd9935e4a7ff5",
+    "00808d44f8f450a6b38a1f25a8d439850a65e93eeb21a8b9916b9fde3fe8aa5d"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "전투기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "미 공군 F-15E 스트라이크 이글 후기형",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "제334전투비행대",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ],
+   "squadron2": [
+    "제335전투비행대",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron2"
+   ],
+   "squadron3": [
+    "제336전투비행대",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron3"
+   ],
+   "squadron4": [
+    "제391전투비행대",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron4"
+   ],
+   "squadron5": [
+    "제494전투비행대",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron5"
+   ]
+  },
+  "class_name": "미 공군 F-15E 스트라이크 이글 후기형"
+ },
+ "d9_review_1953_usaf_f-15ex_seii": {
+  "ordinal": 844,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1953_usaf_f-15ex_seii",
+    "US",
+    "air",
+    "2024",
+    "2049",
+    "1",
+    "0",
+    "service",
+    "d933774d12ee7f51287281b07dea1e61a140df955a0ac08ef74c819ebbde3d51",
+    "41fb3848d78e2f1eed082788e157cc7a8d5a223e886857413b6930b0e76d9d45"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "전투기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "미 공군 F-15EX 이글 II",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "미 공군 F-15EX 이글 II",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "미 공군 F-15EX 이글 II"
+ },
+ "d9_review_1955_usaf_f-16_block70_bahrain": {
+  "ordinal": 845,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1955_usaf_f-16_block70_bahrain",
+    "Bahrain",
+    "air",
+    "2024",
+    "2049",
+    "1",
+    "0",
+    "service",
+    "d056f12f3f1a9eb62575e2e773afe4e361c63ecf0e7218891d4b983a53c42cc8",
+    "9ac426d2364a27d000ea2cf9f382666478c409a0cd30990b3939e6847ba5fc6a"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "전투기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "바레인 F-16 블록 70 바이퍼",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "바레인 공군 블록 70",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "바레인 F-16 블록 70 바이퍼"
+ },
+ "d9_review_1955_usaf_f-16_block70_bulgaria": {
+  "ordinal": 846,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1955_usaf_f-16_block70_bulgaria",
+    "Bulgaria",
+    "air",
+    "2025",
+    "2049",
+    "1",
+    "0",
+    "service",
+    "d056f12f3f1a9eb62575e2e773afe4e361c63ecf0e7218891d4b983a53c42cc8",
+    "5f87801a51a983f37411cdae98e728484f5cd15cdc7d92b12050ccecaccac847"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "전투기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "불가리아 F-16 블록 70 바이퍼",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "불가리아 공군 블록 70",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "불가리아 F-16 블록 70 바이퍼"
+ },
+ "d9_review_1955_usaf_f-16_block70_jordan": {
+  "ordinal": 847,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1955_usaf_f-16_block70_jordan",
+    "Jordan",
+    "air",
+    "2027",
+    "2049",
+    "1",
+    "1",
+    "service",
+    "d056f12f3f1a9eb62575e2e773afe4e361c63ecf0e7218891d4b983a53c42cc8",
+    "cdd3ebe19a3bf370e38c02b3be49e4881eb3df8b2d7bcc14b07951a5a0f0df2c"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "전투기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "요르단 F-16 블록 70 바이퍼",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "요르단 공군 블록 70",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "요르단 F-16 블록 70 바이퍼"
+ },
+ "d9_review_1955_usaf_f-16_block70_peru": {
+  "ordinal": 848,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1955_usaf_f-16_block70_peru",
+    "Peru",
+    "air",
+    "2029",
+    "2049",
+    "1",
+    "1",
+    "service",
+    "d056f12f3f1a9eb62575e2e773afe4e361c63ecf0e7218891d4b983a53c42cc8",
+    "7d36d05dfaee28bb26909c347bc15c629ff04225b7be32c2ebc58d31dce40cc1"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "전투기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "페루 F-16 블록 70 바이퍼",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "페루 공군 블록 70",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "페루 F-16 블록 70 바이퍼"
+ },
+ "d9_review_1955_usaf_f-16_block70_slovakia": {
+  "ordinal": 849,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1955_usaf_f-16_block70_slovakia",
+    "Slovakia",
+    "air",
+    "2024",
+    "2049",
+    "1",
+    "0",
+    "service",
+    "d056f12f3f1a9eb62575e2e773afe4e361c63ecf0e7218891d4b983a53c42cc8",
+    "ab1a433918bd706e917abc3e29ab7dfda7d1f891d8c1baa4129a76ed0bb8243d"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "전투기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "슬로바키아 F-16 블록 70 바이퍼",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "슬로바키아 공군 블록 70",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "슬로바키아 F-16 블록 70 바이퍼"
+ },
+ "d9_review_1955_usaf_f-16_block70_turkey": {
+  "ordinal": 850,
+  "registry": [
+   "payload/roster.tsv",
+   [
+    "d9_review_1955_usaf_f-16_block70_turkey",
+    "Turkey",
+    "air",
+    "2030",
+    "2049",
+    "1",
+    "1",
+    "service",
+    "d056f12f3f1a9eb62575e2e773afe4e361c63ecf0e7218891d4b983a53c42cc8",
+    "c4c0cb5df213582739ae0a7061b9f7d3fe8eb5cfb264582a5fc08ff5d8c417db"
+   ]
+  ],
+  "language_ko": {
+   "type": [
+    "전투기",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/type"
+   ],
+   "default": [
+    "튀르키예 F-16 블록 70 바이퍼",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/default"
+   ],
+   "squadron1": [
+    "튀르키예 공군 블록 70",
+    "DCM90s_v4.7.1_UnitFix/manifest.json / aircraft_names/squadron1"
+   ]
+  },
+  "class_name": "튀르키예 F-16 블록 70 바이퍼"
+ }
+}

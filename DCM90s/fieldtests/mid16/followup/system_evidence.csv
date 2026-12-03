@@ -1,0 +1,14 @@
+﻿통합 장비 ID,공급 원본 SystemName,원본·통합본 대응 섹션,한글 표시명
+d17s_18a23e36362d61f613,GPS,SensorSystem14,GPS 위성항법장치
+d17s_25dbd8dcbc9dc3ff8f,AN/SQS-53C,SensorSystem9,AN/SQS-53C 선체 소나
+d17s_43588a071dd9f13429,MK15B,"WeaponSystem18, WeaponSystem19",Mk 15 팰렁스 블록 1A 근접방어체계
+d17s_4a526a8388ea8b736d,AEGIS_Early,CombatSystem1,이지스 전투체계 (초기형)
+d17s_7cd5c51fb6642e23e4,MK41_RSA,"WeaponSystem1, WeaponSystem2, WeaponSystem3, WeaponSystem4, WeaponSystem5, WeaponSystem6, WeaponSystem7",Mk 41 수직발사기 (대공 미사일)
+d17s_a1268c6ffe03b23c45,AdvancedOptics_FLIR,SensorSystem2,전방감시 적외선 광학장비
+d17s_a7b056aabe78f73c3c,MK41_TLAM,"WeaponSystem8, WeaponSystem9, WeaponSystem10, WeaponSystem11, WeaponSystem12",Mk 41 수직발사기 (토마호크)
+d17s_af7fb9f91536e1ea99,AN/SLQ-32A_ESM,SensorSystem11,AN/SLQ-32A 전자지원장비
+d17s_bd510653f1386d9a6b,AN/SQR-19A,SensorSystem10,AN/SQR-19A 예인 소나
+d17s_bee5f22c92e06a1af4,AN/SPY-1D,SensorSystem3,AN/SPY-1D 다기능 레이더
+d17s_d19c009af7b283a50d,AN/SRS-1A,SensorSystem12,AN/SRS-1A 전자정보 수집장비
+d17s_fefce0dc440b7df039,AN/SPS-67(V)3,"SensorSystem4, SensorSystem5",AN/SPS-67(V)3 수상수색 레이더
+d17s_ff0e722dd827b3f4ab,UYK-43,SensorSystem13,UYK-43 데이터링크

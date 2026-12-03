@@ -1,0 +1,8 @@
+﻿탄약 ID,공급 언어표 경로,표시명
+rok_ssm-700k,configs/s01/3789255940/language_en/ammunition_names.ini,SSM-700K 해성
+rok_ssm-750k,configs/s01/3789255940/language_en/ammunition_names.ini,SSM-750K 해룡
+rok_harm-II,configs/s01/3789208859/language_en/ammunition_names.ini,HARM-II 대함형
+ch_mm-40,configs/s01/3736225175/language_cn/ammunition_names.ini,MM.40 엑조세 블록 2
+usn_mk50_ship,configs/s01/3387614090/language_en/ammunition_names.ini,Mk 50 경어뢰
+usn_mk54_ship,configs/s01/3413868677/language_en/ammunition_names.ini,Mk 54 LHT
+usn_rgm-84l_b2_F124,configs/s01/3519333397/language_en/ammunition_names.ini,RGM-84L 하푼

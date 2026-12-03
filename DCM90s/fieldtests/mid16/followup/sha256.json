@@ -1,0 +1,16 @@
+{
+  "NEW_SESSION_KO.txt": "85127b3b80873565428092fd1a52b10491953ad723b6ce54246fd3bd9de1613d",
+  "README.md": "22aa76000cfa46340dc70e2586e523b8b25650209a58c01d88af4dbff373e125",
+  "ammunition_evidence.csv": "bc131cddfee0b06d926e8c6b63bdbb4bcff098e782625866924ec27a88f84ae7",
+  "field_evidence.zip": "1e686e3c1346a81d275d2c4eb69e617687c6084521efea03fdd8c5821c2a600d",
+  "group17_inputs.zip": "690667b1e512776f5f4b2082cd2da0ebc651264d8648c92508cc1ec63cf03aca",
+  "group17_language_registry.json": "ead41b52c481b90fa69729fdc777f7b027234a339e57fdeb51a2d7d2b7fe99ca",
+  "group17_queue.csv": "449b3eb2de1ddc5720a190b1a0f8d0061154c57fa88510e751b76d4b738fe351",
+  "overlay/language_en/ammunition_names/dcm90s_ddg51_review.ini": "2e02dd4030691af88e86985800565716601498a2163edf6c7a1e6e38ad5c2c47",
+  "overlay/language_en/systemgroups/dcm90s_ddg51_review.ini": "4481fd888392f5aa002d7012bedb697680bbedf5bd386a49a43f0fdd28cbbb7a",
+  "overlay/language_ko/ammunition_names/dcm90s_ddg51_review.ini": "a2b1fef97f92454d4a54c6a437b8d393362a3dfa3ada1956872f2026871f7535",
+  "overlay/language_ko/systemgroups/dcm90s_ddg51_review.ini": "d9fe6c729205dcc93b84932b249b3f1f56925f2c34151c306584a66d7a3096aa",
+  "system_evidence.csv": "4a9d9fa83e90d749c669c635cf964391faf0e58c41ca22e8d98338d374a09e03",
+  "tools/stage_followup.py": "121a95ac1c73e89f24da201990ee1b98ce4700f1763a3683d4974b53487bff88",
+  "verify.py": "b77247d2dbd2a91329d73c659ef08c9c67e2696a55674e3d64caf3c24581c7ec"
+}
