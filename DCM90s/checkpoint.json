@@ -128,6 +128,19 @@
           "sha256": "fc648158b8d9e6977d0d3a58b7d2319dc6dfe6ab1cf4159eaccc7f18d7c0a2f8"
         }
       ]
+    },
+    {
+      "kind": "static_group_audit",
+      "name": "DCM90s_Group12_Checkpoint.zip",
+      "bytes": 775984,
+      "sha256": "0e046ec650bbb85eec78cfc8a666cea2b038a8de7fb3f7323d577fa3926d91a0",
+      "files": [
+        {
+          "path": "checkpoints/DCM90s_Group12_Checkpoint.zip",
+          "bytes": 775984,
+          "sha256": "0e046ec650bbb85eec78cfc8a666cea2b038a8de7fb3f7323d577fa3926d91a0"
+        }
+      ]
     }
   ],
   "open_items": [
@@ -154,8 +167,14 @@
       "status": "정적 검수·한글 작업본 완료, 시나리오·캠페인 50종 각각 미검증",
       "path": "fieldtests/group11/README.md"
     },
-    "next_group": 12,
-    "next_ordinal": 551,
-    "next_id": "d9_review_1596_plaaf_y-9jz"
+    "next_group": 13,
+    "next_ordinal": 601,
+    "next_id": "d9_review_1662_raaf_p-3b",
+    "group12": {
+      "ordinal_start": 551,
+      "ordinal_end": 600,
+      "status": "등록 50종, 설치 유닛 INI 99/100 일치, 한글 작업본 98건. AP-3C 설치 지문과 50종 실기 대기",
+      "path": "fieldtests/group12/README.md"
+    }
   }
 }

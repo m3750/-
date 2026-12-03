@@ -1,0 +1,99 @@
+﻿순번,설치ID,언어표,섹션,키,수정 전,수정 후,근거
+551,d9_review_1596_plaaf_y-9jz,aircraft_names,d9_review_1596_plaaf_y-9jz,defaultdescription,,중국 해군 항공대의 전자정찰기다. Y-9 수송기를 바탕으로 전자정보 수집 장비를 탑재했다.,공급판 기체·함선 설명 한국어 요약
+552,d9_review_1597_plaaf_y-9lg,aircraft_names,d9_review_1597_plaaf_y-9lg,defaultdescription,,중국 공군이 운용하는 Y-9 계열 전자전기다. 기체 등 위의 길고 납작한 안테나가 수송형과 구별되는 특징이다.,공급판 기체·함선 설명 한국어 요약
+553,d9_review_1598_plaaf_yy-20a,aircraft_names,d9_review_1598_plaaf_yy-20a,defaultdescription,,Y-20 수송기를 바탕으로 공중급유 장비를 갖춘 형식이다. 이 편제에는 중국 공군 제39항공연대 도색과 고시인성 도색이 있다.,공급판 기체·함선 설명 한국어 요약
+554,d9_review_159_fr_er50_le_corse_62_75,vessel_names,d9_review_159_fr_er50_le_corse_62_75,defaultdescription,,"프랑스 해군 E50형 고속호위함의 1962~1975년 편제다. 르 코르스와 르 불로네가 포함되며, 앞선 편제의 K2 어뢰를 L3로 교체했다.",공급판 기체·함선 설명 한국어 요약
+554,d9_review_159_fr_er50_le_corse_62_75,vessel_names,d9_review_159_fr_er50_le_corse_62_75,default,E50급 le Corse,E50급 르 코르스,공급 원본의 함명
+554,d9_review_159_fr_er50_le_corse_62_75,unit_class_names,displayclassnames,d9_review_159_fr_er50_le_corse_62_75,E50급 le Corse,E50급 르 코르스,도감·함급명 일치
+554,d9_review_159_fr_er50_le_corse_62_75,vessel_names,d9_review_159_fr_er50_le_corse_62_75,variant1,"Le Corse F761,Le Corse","르 코르스 F761,르 코르스",원본 함명·함번
+554,d9_review_159_fr_er50_le_corse_62_75,vessel_names,d9_review_159_fr_er50_le_corse_62_75,variant2,"Le Boulonnais F763,Le Boulonnais","르 불로네 F763,르 불로네",원본 함명·함번
+555,d9_review_1601_plan_j-15dt,aircraft_names,d9_review_1601_plan_j-15dt,defaultdescription,,J-15T에서 파생된 중국 해군의 함재 전자전기다. 전투기형과 달리 전자전 장비와 외부 포드를 갖췄다.,공급판 기체·함선 설명 한국어 요약
+556,d9_review_1602_plan_j-15t,aircraft_names,d9_review_1602_plan_j-15t,defaultdescription,,중국 해군의 J-15 계열 함상 전투기다. 사출기와 스키점프대를 쓰는 항공모함에서 운용하도록 기체 구조와 항공전자장비를 개량했다.,공급판 기체·함선 설명 한국어 요약
+557,d9_review_1603_plan_j-35,aircraft_names,d9_review_1603_plan_j-35,defaultdescription,,FC-31에서 발전한 중국 해군의 함상 스텔스 전투기다. 항공모함 운용을 염두에 두고 개발한 형식이다.,공급판 기체·함선 설명 한국어 요약
+558,d9_review_160_fr_er52a1_le_picard_56_58,vessel_names,d9_review_160_fr_er52a1_le_picard_56_58,defaultdescription,,프랑스 해군의 E52 A1형 고속호위함 초기 편제다. 르 노르망(F765)부터 르 사부아야르(F771)까지 일곱 척이 등록돼 있다.,공급판 기체·함선 설명 한국어 요약
+558,d9_review_160_fr_er52a1_le_picard_56_58,vessel_names,d9_review_160_fr_er52a1_le_picard_56_58,default,classe E52 A1 le Picard,E52 A1형 르 피카르,공급 원본의 함명
+558,d9_review_160_fr_er52a1_le_picard_56_58,unit_class_names,displayclassnames,d9_review_160_fr_er52a1_le_picard_56_58,,E52 A1형 르 피카르,도감·함급명 일치
+558,d9_review_160_fr_er52a1_le_picard_56_58,vessel_names,d9_review_160_fr_er52a1_le_picard_56_58,variant1,"Le Normand F765,Le Normand","르 노르망 F765,르 노르망",원본 함명·함번
+558,d9_review_160_fr_er52a1_le_picard_56_58,vessel_names,d9_review_160_fr_er52a1_le_picard_56_58,variant2,"Le Picard F766,Le Picard","르 피카르 F766,르 피카르",원본 함명·함번
+558,d9_review_160_fr_er52a1_le_picard_56_58,vessel_names,d9_review_160_fr_er52a1_le_picard_56_58,variant3,"Le Gascon F767,Le Gascon","르 가스콩 F767,르 가스콩",원본 함명·함번
+558,d9_review_160_fr_er52a1_le_picard_56_58,vessel_names,d9_review_160_fr_er52a1_le_picard_56_58,variant4,"Le Lorrain F768,Le Lorrain","르 로랭 F768,르 로랭",원본 함명·함번
+558,d9_review_160_fr_er52a1_le_picard_56_58,vessel_names,d9_review_160_fr_er52a1_le_picard_56_58,variant5,"Le Bourguignon F769,Le Bourguignon","르 부르기뇽 F769,르 부르기뇽",원본 함명·함번
+558,d9_review_160_fr_er52a1_le_picard_56_58,vessel_names,d9_review_160_fr_er52a1_le_picard_56_58,variant6,"Le Champenois F770,Le Champenois","르 샹프누아 F770,르 샹프누아",원본 함명·함번
+558,d9_review_160_fr_er52a1_le_picard_56_58,vessel_names,d9_review_160_fr_er52a1_le_picard_56_58,variant7,"Le Savoyard F771,Le Champenois","르 사부아야르 F771,르 사부아야르",F771의 전체 함명과 함번별 문장 파일명으로 단축명 정정
+559,d9_review_1610_plan_ka-31,aircraft_names,d9_review_1610_plan_ka-31,defaultdescription,,카모프 설계국이 Ka-29를 바탕으로 개발한 함재 조기경보헬기다. 이 편제에는 중국 해군의 Ka-31이 등록돼 있다.,공급판 기체·함선 설명 한국어 요약
+560,d9_review_1613_plan_kj-600,aircraft_names,d9_review_1613_plan_kj-600,defaultdescription,,중국의 고정익 함재 조기경보통제기다. 항공모함에서 운용하며 공중·해상 감시와 아군 항공기 통제 임무를 맡는다.,공급판 기체·함선 설명 한국어 요약
+561,d9_review_1618_plan_sh-5,aircraft_names,d9_review_1618_plan_sh-5,defaultdescription,,중국 해군의 SH-5 해상초계기다. 이 유닛에는 중국 해군 편대 하나가 등록돼 있다.,확인된 대표명·편대·분류로 작성
+562,d9_review_161_fr_er52a1_le_picard_59_65,vessel_names,d9_review_161_fr_er52a1_le_picard_59_65,defaultdescription,,르 코르스급의 뒤를 이은 프랑스 E52 A1형 호위함의 1959~1965년 편제다. 감시 레이더를 DRBV 22A와 DRBV 32로 교체한 사양이다.,공급판 기체·함선 설명 한국어 요약
+562,d9_review_161_fr_er52a1_le_picard_59_65,vessel_names,d9_review_161_fr_er52a1_le_picard_59_65,default,classe E52 A1 le Picard,E52 A1형 르 피카르,공급 원본의 함명
+562,d9_review_161_fr_er52a1_le_picard_59_65,unit_class_names,displayclassnames,d9_review_161_fr_er52a1_le_picard_59_65,,E52 A1형 르 피카르,도감·함급명 일치
+562,d9_review_161_fr_er52a1_le_picard_59_65,vessel_names,d9_review_161_fr_er52a1_le_picard_59_65,variant1,"Le Normand F765,Le Normand","르 노르망 F765,르 노르망",원본 함명·함번
+562,d9_review_161_fr_er52a1_le_picard_59_65,vessel_names,d9_review_161_fr_er52a1_le_picard_59_65,variant2,"Le Picard F766,Le Picard","르 피카르 F766,르 피카르",원본 함명·함번
+562,d9_review_161_fr_er52a1_le_picard_59_65,vessel_names,d9_review_161_fr_er52a1_le_picard_59_65,variant3,"Le Gascon F767,Le Gascon","르 가스콩 F767,르 가스콩",원본 함명·함번
+562,d9_review_161_fr_er52a1_le_picard_59_65,vessel_names,d9_review_161_fr_er52a1_le_picard_59_65,variant4,"Le Lorrain F768,Le Lorrain","르 로랭 F768,르 로랭",원본 함명·함번
+562,d9_review_161_fr_er52a1_le_picard_59_65,vessel_names,d9_review_161_fr_er52a1_le_picard_59_65,variant5,"Le Bourguignon F769,Le Bourguignon","르 부르기뇽 F769,르 부르기뇽",원본 함명·함번
+562,d9_review_161_fr_er52a1_le_picard_59_65,vessel_names,d9_review_161_fr_er52a1_le_picard_59_65,variant6,"Le Champenois F770,Le Champenois","르 샹프누아 F770,르 샹프누아",원본 함명·함번
+562,d9_review_161_fr_er52a1_le_picard_59_65,vessel_names,d9_review_161_fr_er52a1_le_picard_59_65,variant7,"Le Savoyard F771,Le Champenois","르 사부아야르 F771,르 사부아야르",F771의 전체 함명과 함번별 문장 파일명으로 단축명 정정
+563,d9_review_1620_plan_y-8fq,aircraft_names,d9_review_1620_plan_y-8fq,defaultdescription,,중국 해군 항공대의 육상 기지용 대잠초계기다. Y-8 계열의 4발 고정익 기체를 사용하며 KQ-200이라는 명칭도 쓰인다.,공급판 기체·함선 설명 한국어 요약
+564,d9_review_1621_plan_y-9fq,aircraft_names,d9_review_1621_plan_y-9fq,defaultdescription,,Y-8FQ를 바탕으로 개발한 중국의 육상 기지용 대잠초계기다. 해상 수색 레이더와 자기이상탐지기 등 초계 장비를 갖췄다.,공급판 기체·함선 설명 한국어 요약
+565,d9_review_1623_plan_z-18fa,aircraft_names,d9_review_1623_plan_z-18fa,defaultdescription,,Z-8에서 발전한 대형 헬기 Z-18의 대잠형이다. 중국 해군이 함정에서 운용하도록 개발했다.,공급판 기체·함선 설명 한국어 요약
+566,d9_review_1625_plan_z-18y,aircraft_names,d9_review_1625_plan_z-18y,defaultdescription,,"중국 해군의 Z-18 계열 수송헬기다. 세 개의 터보샤프트 엔진을 갖춘 기체로, 함정에서 인원을 수송한다.",공급판 기체·함선 설명 한국어 요약
+567,d9_review_1626_plan_z-20f,aircraft_names,d9_review_1626_plan_z-20f,defaultdescription,,중국의 다목적 헬기 Z-20을 바탕으로 한 함재 대잠형이다. 게임에서는 전시 연구를 거쳐 조기에 도입할 수 있는 형식으로 등록돼 있다.,공급판 기체·함선 설명 한국어 요약
+568,d9_review_1627_plan_z-8j,aircraft_names,d9_review_1627_plan_z-8j,defaultdescription,,프랑스 SA 321 쉬페르 프렐롱 설계에서 출발한 중국 Z-8 계열의 해군 수송형이다.,공급판 기체·함선 설명 한국어 요약
+569,d9_review_1628_plan_z-9c,aircraft_names,d9_review_1628_plan_z-9c,defaultdescription,,중국 해군의 경량 함재 대잠헬기다. 프랑스 판테르 계열 설계를 바탕으로 중국산 항공전자장비를 탑재했다.,공급판 기체·함선 설명 한국어 요약
+570,d9_review_1629_plan_z-9ce,aircraft_names,d9_review_1629_plan_z-9ce,defaultdescription,,파키스탄 해군 편제에 등록된 Z-9 계열 함재 대잠헬기다.,확인된 대표명·편대·분류로 작성
+571,d9_review_162_fr_er52a1_le_picard_66_82,vessel_names,d9_review_162_fr_er52a1_le_picard_66_82,defaultdescription,,"프랑스 E52 A1형 호위함의 후기 개장 편제다. 르 피카르를 비롯한 일곱 척이 등록돼 있으며, 앞선 편제에서 대잠 탐지장비가 달라졌다.",공급판 기체·함선 설명 한국어 요약
+571,d9_review_162_fr_er52a1_le_picard_66_82,vessel_names,d9_review_162_fr_er52a1_le_picard_66_82,default,classe E52 A1 le Picard,E52 A1형 르 피카르,공급 원본의 함명
+571,d9_review_162_fr_er52a1_le_picard_66_82,unit_class_names,displayclassnames,d9_review_162_fr_er52a1_le_picard_66_82,,E52 A1형 르 피카르,도감·함급명 일치
+571,d9_review_162_fr_er52a1_le_picard_66_82,vessel_names,d9_review_162_fr_er52a1_le_picard_66_82,variant1,"Le Normand F765,Le Normand","르 노르망 F765,르 노르망",원본 함명·함번
+571,d9_review_162_fr_er52a1_le_picard_66_82,vessel_names,d9_review_162_fr_er52a1_le_picard_66_82,variant2,"Le Picard F766,Le Picard","르 피카르 F766,르 피카르",원본 함명·함번
+571,d9_review_162_fr_er52a1_le_picard_66_82,vessel_names,d9_review_162_fr_er52a1_le_picard_66_82,variant3,"Le Gascon F767,Le Gascon","르 가스콩 F767,르 가스콩",원본 함명·함번
+571,d9_review_162_fr_er52a1_le_picard_66_82,vessel_names,d9_review_162_fr_er52a1_le_picard_66_82,variant4,"Le Lorrain F768,Le Lorrain","르 로랭 F768,르 로랭",원본 함명·함번
+571,d9_review_162_fr_er52a1_le_picard_66_82,vessel_names,d9_review_162_fr_er52a1_le_picard_66_82,variant5,"Le Bourguignon F769,Le Bourguignon","르 부르기뇽 F769,르 부르기뇽",원본 함명·함번
+571,d9_review_162_fr_er52a1_le_picard_66_82,vessel_names,d9_review_162_fr_er52a1_le_picard_66_82,variant6,"Le Champenois F770,Le Champenois","르 샹프누아 F770,르 샹프누아",원본 함명·함번
+571,d9_review_162_fr_er52a1_le_picard_66_82,vessel_names,d9_review_162_fr_er52a1_le_picard_66_82,variant7,"Le Savoyard F771,Le Champenois","르 사부아야르 F771,르 사부아야르",F771의 전체 함명과 함번별 문장 파일명으로 단축명 정정
+572,d9_review_1630_plan_z-9d,aircraft_names,d9_review_1630_plan_z-9d,defaultdescription,,중국 해군의 Z-9 계열 함재헬기다. Z-9D는 해상 수색과 대함 임무를 맡는 형식이다.,공급판 기체·함선 설명 한국어 요약
+573,d9_review_1631_plan_z-9f,aircraft_names,d9_review_1631_plan_z-9f,defaultdescription,,중국 해군의 경량 함재 대잠헬기다. Z-9D를 바탕으로 잠수함 수색에 필요한 장비를 탑재한 형식이다.,공급판 기체·함선 설명 한국어 요약
+574,d9_review_1632_planaf_j-15,aircraft_names,d9_review_1632_planaf_j-15,defaultdescription,,중국 해군의 J-15 다목적 함상 전투기다. 랴오닝함과 산둥함처럼 스키점프대를 갖춘 항공모함에서 운용하는 형식이다.,공급판 기체·함선 설명 한국어 요약
+575,d9_review_1634_planaf_z-20j,aircraft_names,d9_review_1634_planaf_z-20j,defaultdescription,,"Z-20 계열의 해군형으로, 함내 보관을 위해 회전날개와 꼬리 부분을 접을 수 있다. 수송과 수색구조 임무에 쓰인다.",공급판 기체·함선 설명 한국어 요약
+576,d9_review_1636_pol_a330_mrtt,aircraft_names,d9_review_1636_pol_a330_mrtt,defaultdescription,,민항기 A330을 바탕으로 만든 공중급유·수송기다. 게임에서는 폴란드 공군이 전시에 도입하는 연구 편제로 구성했다.,공급판 기체·함선 설명 한국어 요약
+577,d9_review_1637_pol_f-16c-bl52plus,aircraft_names,d9_review_1637_pol_f-16c-bl52plus,defaultdescription,,폴란드 공군의 F-16C 블록 52+ 다목적 전투기다.,공급판 기체·함선 설명 한국어 요약
+577,d9_review_1637_pol_f-16c-bl52plus,aircraft_names,d9_review_1637_pol_f-16c-bl52plus,default,폴란드 F-16C Block 52+,폴란드 F-16C 블록 52+,기존 한글 표기와 일치
+577,d9_review_1637_pol_f-16c-bl52plus,aircraft_names,d9_review_1637_pol_f-16c-bl52plus,squadron1,폴란드 공군 F-16C Block 52+,폴란드 공군 F-16C 블록 52+,기존 한글 표기와 일치
+577,d9_review_1637_pol_f-16c-bl52plus,unit_class_names,displayclassnames,d9_review_1637_pol_f-16c-bl52plus,폴란드 F-16C Block 52+,폴란드 F-16C 블록 52+,도감·함급명 일치
+578,d9_review_1639_qeaf_m2k-5dda,aircraft_names,d9_review_1639_qeaf_m2k-5dda,defaultdescription,,프랑스 다소의 미라주 2000 계열 전투기다. 이 항목은 카타르 공군의 2000-5DDA 편제를 다룬다.,공급판 기체·함선 설명 한국어 요약
+579,d9_review_163_fr_er52a2_le_breton_58_62,vessel_names,d9_review_163_fr_er52a2_le_breton_58_62,defaultdescription,,"프랑스 E52 A2형 고속호위함의 1958~1962년 편제다. E52 A1 계열을 잇는 형식으로, 르 브르통(F772)과 르 바스크(F773)가 등록돼 있다.",공급판 기체·함선 설명 한국어 요약
+579,d9_review_163_fr_er52a2_le_breton_58_62,vessel_names,d9_review_163_fr_er52a2_le_breton_58_62,default,Classe E52 A2 Le Breton,E52 A2형 르 브르통,공급 원본의 함명
+579,d9_review_163_fr_er52a2_le_breton_58_62,unit_class_names,displayclassnames,d9_review_163_fr_er52a2_le_breton_58_62,,E52 A2형 르 브르통,도감·함급명 일치
+579,d9_review_163_fr_er52a2_le_breton_58_62,vessel_names,d9_review_163_fr_er52a2_le_breton_58_62,variant1,"Le Breton F772,Le Breton","르 브르통 F772,르 브르통",원본 함명·함번
+579,d9_review_163_fr_er52a2_le_breton_58_62,vessel_names,d9_review_163_fr_er52a2_le_breton_58_62,variant2,"Le Basque F773,Le Basque","르 바스크 F773,르 바스크",원본 함명·함번
+580,d9_review_1641_qeaf_m2k-5eda,aircraft_names,d9_review_1641_qeaf_m2k-5eda,defaultdescription,,카타르 공군이 운용하는 다소 미라주 2000-5EDA다. 2000-5DDA와 별도 편제로 등록돼 있다.,공급판 기체·함선 설명 한국어 요약
+581,d9_review_1643_raac_ah_mk_1,aircraft_names,d9_review_1643_raac_ah_mk_1,defaultdescription,,미국 AH-64D를 바탕으로 웨스트랜드가 영국에서 면허 생산한 아파치 공격헬기다. 영국 육군 항공대의 여러 비행대 도장을 선택할 수 있다.,공급판 기체·함선 설명 한국어 요약
+581,d9_review_1643_raac_ah_mk_1,aircraft_names,d9_review_1643_raac_ah_mk_1,squadron1,영국 육군 Apache AH.1,영국 육군 아파치 AH.1,기존 한글 표기와 일치
+582,d9_review_1644_raac_lynx_ah7,aircraft_names,d9_review_1644_raac_lynx_ah7,defaultdescription,,영국 육군 항공대 편제에 등록된 링스 AH.7 헬기다.,확인된 대표명·편대·분류로 작성
+582,d9_review_1644_raac_lynx_ah7,aircraft_names,d9_review_1644_raac_lynx_ah7,squadron1,영국 육군 Lynx AH.7,영국 육군 링스 AH.7,기존 한글 표기와 일치
+583,d9_review_1645_raaf_ap-3c,aircraft_names,d9_review_1645_raaf_ap-3c,defaultdescription,,호주 공군이 P-3C 오라이언을 개량해 도입한 해상초계기다. AIR 5276 사업을 통해 해상 감시 레이더와 임무 장비를 갱신했다.,공급판 기체·함선 설명 한국어 요약
+584,d9_review_1648_raaf_e-7a_south_korea,aircraft_names,d9_review_1648_raaf_e-7a_south_korea,defaultdescription,,보잉 737-700을 바탕으로 한 E-7 계열 공중조기경보통제기다. 이 유닛은 대한민국 공군의 E-737 피스아이 편제다.,공급판 기체·함선 설명 한국어 요약
+585,d9_review_1648_raaf_e-7a_turkey,aircraft_names,d9_review_1648_raaf_e-7a_turkey,defaultdescription,,보잉 737 기반 E-7 계열의 튀르키예 공군형이다. 피스이글이라는 이름으로 등록돼 있다.,공급판 기체·함선 설명 한국어 요약
+586,d9_review_1648_raaf_e-7a_uk,aircraft_names,d9_review_1648_raaf_e-7a_uk,defaultdescription,,영국 공군 웨지테일 AEW Mk.1의 전시 연구 편제다. 호주 E-7A와 같은 보잉 737 계열 기체를 사용한다.,공급판 기체·함선 설명 한국어 요약
+587,d9_review_1649_raaf_ea-18g,aircraft_names,d9_review_1649_raaf_ea-18g,defaultdescription,,호주 공군 제6비행대의 EA-18G 그라울러 초기형이다. 복좌 F/A-18F에서 파생된 전자전기다.,공급판 기체·함선 설명 한국어 요약
+588,d9_review_164_fr_er52a2_le_breton_63_79,vessel_names,d9_review_164_fr_er52a2_le_breton_63_79,defaultdescription,,프랑스 해군 르 브르통과 르 바스크의 1963~1979년 편제다. 같은 E52 A2형의 1958~1962년 편제와 구분해 등록했다.,공급판 기체·함선 설명 한국어 요약
+588,d9_review_164_fr_er52a2_le_breton_63_79,vessel_names,d9_review_164_fr_er52a2_le_breton_63_79,default,Classe E52 A2 Le Breton,E52 A2형 르 브르통,공급 원본의 함명
+588,d9_review_164_fr_er52a2_le_breton_63_79,unit_class_names,displayclassnames,d9_review_164_fr_er52a2_le_breton_63_79,,E52 A2형 르 브르통,도감·함급명 일치
+588,d9_review_164_fr_er52a2_le_breton_63_79,vessel_names,d9_review_164_fr_er52a2_le_breton_63_79,variant1,"Le Breton F772,Le Breton","르 브르통 F772,르 브르통",원본 함명·함번
+588,d9_review_164_fr_er52a2_le_breton_63_79,vessel_names,d9_review_164_fr_er52a2_le_breton_63_79,variant2,"Le Basque F773,Le Basque","르 바스크 F773,르 바스크",원본 함명·함번
+589,d9_review_1650_raaf_ea-18g_2026,aircraft_names,d9_review_1650_raaf_ea-18g_2026,defaultdescription,,호주 공군 EA-18G 그라울러의 후기 개량 편제다. 원본 모드는 2026년을 기준으로 장비 개량을 반영했다.,공급판 기체·함선 설명 한국어 요약
+590,d9_review_1652_raaf_f-111c_aup,aircraft_names,d9_review_1652_raaf_f-111c_aup,defaultdescription,,호주 공군 F-111C의 항공전자장비 개량형이다. 1996년부터 진행한 AUP 사업으로 디지털 임무 컴퓨터와 항법·레이더 장비를 갱신했다.,공급판 기체·함선 설명 한국어 요약
+591,d9_review_1653_raaf_f-35a,aircraft_names,d9_review_1653_raaf_f-35a,defaultdescription,,호주 공군의 단좌 F-35A 라이트닝 II다. 이 항목에서는 제3·제77·제75비행대 도장을 선택할 수 있다.,공급판 기체·함선 설명 한국어 요약
+592,d9_review_1654_raaf_f-35a_blk4,aircraft_names,d9_review_1654_raaf_f-35a_blk4,defaultdescription,,호주 공군 F-35A의 블록 4 개량을 반영한 연구형이다. 원본 모드는 컴퓨터와 센서 등 항공전자장비의 현대화를 다룬다.,공급판 기체·함선 설명 한국어 요약
+593,d9_review_1655_raaf_f-4e,aircraft_names,d9_review_1655_raaf_f-4e,defaultdescription,,미국에서 임대해 운용한 호주 공군 F-4E 팬텀 II 편제다. 제1비행대와 제6비행대가 등록돼 있다.,공급판 기체·함선 설명 한국어 요약
+594,d9_review_1656_raaf_f-4e_79,aircraft_names,d9_review_1656_raaf_f-4e_79,defaultdescription,,호주 공군이 F-4E 팬텀 II를 매입하는 경우를 다룬 전시 연구 편제다. 임대형과 별도 유닛으로 등록돼 있다.,공급판 기체·함선 설명 한국어 요약
+595,d9_review_1658_raaf_fa-18a,aircraft_names,d9_review_1658_raaf_fa-18a,defaultdescription,,호주 공군의 F/A-18A 호넷 다목적 전투기다. 호넷 개량 사업으로 항공전자장비와 임무 체계를 갱신한 편제를 다룬다.,공급판 기체·함선 설명 한국어 요약
+596,d9_review_1658_raaf_fa-18a_early,aircraft_names,d9_review_1658_raaf_fa-18a_early,defaultdescription,,호주 공군 F/A-18A 호넷의 초기형이다. 호주 공군 초기형 도장을 적용한 편제가 등록돼 있다.,공급판 기체·함선 설명 한국어 요약
+597,d9_review_1659_raaf_fa-18a_2011,aircraft_names,d9_review_1659_raaf_fa-18a_2011,defaultdescription,,호주 공군 F/A-18A 호넷의 후기형이다. 운용 말기에 이뤄진 항공전자장비와 자체방어 체계 개량을 반영했다.,공급판 기체·함선 설명 한국어 요약
+598,d9_review_165_fr_er52a3_l_agenais_58_62,vessel_names,d9_review_165_fr_er52a3_l_agenais_58_62,defaultdescription,,프랑스 해군 E52 A3형 고속호위함의 1958~1962년 편제다. 라주네(F774)와 르 베아르네(F775)가 포함된다.,공급판 기체·함선 설명 한국어 요약
+598,d9_review_165_fr_er52a3_l_agenais_58_62,vessel_names,d9_review_165_fr_er52a3_l_agenais_58_62,default,Classe E52 A3 L'Agenais,E52 A3형 라주네,공급 원본의 함명
+598,d9_review_165_fr_er52a3_l_agenais_58_62,unit_class_names,displayclassnames,d9_review_165_fr_er52a3_l_agenais_58_62,,E52 A3형 라주네,도감·함급명 일치
+598,d9_review_165_fr_er52a3_l_agenais_58_62,vessel_names,d9_review_165_fr_er52a3_l_agenais_58_62,variant1,"L'Agenais F774,L'Agenais","라주네 F774,라주네",원본 함명·함번
+598,d9_review_165_fr_er52a3_l_agenais_58_62,vessel_names,d9_review_165_fr_er52a3_l_agenais_58_62,variant2,"Le Bearnais F775,Le Bearnais","르 베아르네 F775,르 베아르네",원본 함명·함번
+599,d9_review_1660_raaf_fa-18f,aircraft_names,d9_review_1660_raaf_fa-18f,defaultdescription,,호주 공군 제1비행대가 운용하는 복좌 F/A-18F 슈퍼 호넷이다. 퇴역하는 F-111C를 대체하기 위해 도입했다.,공급판 기체·함선 설명 한국어 요약
+600,d9_review_1661_raaf_p-2_10sqr,aircraft_names,d9_review_1661_raaf_p-2_10sqr,defaultdescription,,호주 공군 제10비행대의 넵튠 해상초계기다. 호주에서는 제11비행대에 이어 제10비행대도 넵튠을 운용했다.,공급판 기체·함선 설명 한국어 요약

@@ -1,0 +1,25 @@
+﻿순번,설치ID,항목,상태,대상,후속 대조
+555,d9_review_1601_plan_j-15dt,재질,작업본에 공급 재질 복원 · 설치·렌더링 대기,assets/models/aircraft/j15/textures/ew_pod_mat.ini,assets/models/aircraft/j15/ew_pod_mat.ini
+559,d9_review_1610_plan_ka-31,텍스처,공급 목록에서 파일명 확인 · 설치 PNG 대기,assets/models/aircraft/ka31/textures/plan_ka31_MainTex.png,assets/models/aircraft/ka31/textures/plan_ka31_MainTex.png
+559,d9_review_1610_plan_ka-31,텍스처,공급 목록에서 파일명 확인 · 설치 PNG 대기,assets/models/aircraft/ka31/textures/plan_ka31_SpecTex.png,assets/models/aircraft/ka31/textures/plan_ka31_SpecTex.png
+559,d9_review_1610_plan_ka-31,텍스처,공급 목록에서 파일명 확인 · 설치 PNG 대기,assets/models/aircraft/ka31/textures/plan_ka31_BumpMap.png,assets/models/aircraft/ka31/textures/plan_ka31_BumpMap.png
+561,d9_review_1618_plan_sh-5,변형·편대,공급 모드에서 대조할 원본 파일 미확보,aircraft/d9_review_1618_plan_sh-5_squadrons.ini,통합본과 설치 기록은 별도 확인
+561,d9_review_1618_plan_sh-5,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1618_plan_sh-5.png,인게임 도감 표시 확인
+564,d9_review_1621_plan_y-9fq,텍스처,작업본 경로 수정 · 설치 PNG·렌더링 대기,assets/models/aircraft/y-9fq/textures/y-9fq_nm.png,assets/models/aircraft/y-9fq/textures/y-9fq_nm.png.png
+567,d9_review_1626_plan_z-20f,센서 정의,공급 원본 센서 섹션 복원 · 설치 및 인게임 대기,RKL-20_ESM,configs/s01/3775128499/systems/sensors.ini / 7fee890bd71bdb45576baae50b7650122446742af18704703c4204cc7078ddf2
+570,d9_review_1629_plan_z-9ce,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1629_plan_z-9ce.png,인게임 도감 표시 확인
+570,d9_review_1629_plan_z-9ce,형식명,공급 영문과 통합 표시명이 다름,"Z-9CE,Z-9CE",Z-9EC
+571,d9_review_162_fr_er52a1_le_picard_66_82,연식,유닛 ID의 연식과 일부 함의 편제 연도 차이,fr_er52a1_le_picard_66_82,1959|1981 (F771)
+574,d9_review_1632_planaf_j-15,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1632_planaf_j-15.png,인게임 도감 표시 확인
+575,d9_review_1634_planaf_z-20j,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1634_planaf_z-20j.png,인게임 도감 표시 확인
+576,d9_review_1636_pol_a330_mrtt,텍스처,공급 목록에서 대응 이미지 미확인,assets/models/aircraft/a330mrtt/textures/F35_g-d_spec.png,assets/models/aircraft/a330mrtt/ecran_g-d_f35_mat.ini
+582,d9_review_1644_raac_lynx_ah7,재질,손상 외형 재질 미확보,aircraft/rn_ah_lynx/rn_ah_lynx_d_mat.ini,공급 모드 원본 손상 재질 필요
+583,d9_review_1645_raaf_ap-3c,설치파일,기준과 다름,aircraft/d9_review_1645_raaf_ap-3c.ini,설치본 대조
+584,d9_review_1648_raaf_e-7a_south_korea,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1648_raaf_e-7a_south_korea.png,해당 국가 도색으로 확인 · ROKAF.png
+584,d9_review_1648_raaf_e-7a_south_korea,텍스처,작업본 경로 수정 · 설치 PNG·렌더링 대기,aircraft/E7A_Wedgetail/Upgrade_nm.png,aircraft/E7A_Wedgetail/Upgrade/_nm.png
+585,d9_review_1648_raaf_e-7a_turkey,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1648_raaf_e-7a_turkey.png,해당 국가 도색으로 확인 · TAF.png
+585,d9_review_1648_raaf_e-7a_turkey,텍스처,작업본 경로 수정 · 설치 PNG·렌더링 대기,aircraft/E7A_Wedgetail/Upgrade_nm.png,aircraft/E7A_Wedgetail/Upgrade/_nm.png
+586,d9_review_1648_raaf_e-7a_uk,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1648_raaf_e-7a_uk.png,해당 국가 도색으로 확인 · RAF.png
+586,d9_review_1648_raaf_e-7a_uk,텍스처,작업본 경로 수정 · 설치 PNG·렌더링 대기,aircraft/E7A_Wedgetail/Upgrade_nm.png,aircraft/E7A_Wedgetail/Upgrade/_nm.png
+596,d9_review_1658_raaf_fa-18a_early,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1658_raaf_fa-18a_early.png,인게임 도감 표시 확인
+600,d9_review_1661_raaf_p-2_10sqr,형식명,공급 영문과 통합 표시명이 다름,"P-2E RAAF 10 Sqn,P-2E RAAF",호주 SP-2H 넵튠

@@ -1,0 +1,4 @@
+﻿순번,설치ID,경로,기존 검사,후속 대조
+581,d9_review_1643_raac_ah_mk_1,assets/models/aircraft/ah_mk_1/textures/ah64_hull.png,크기 일치,설치 파일 SHA-256 미확인
+581,d9_review_1643_raac_ah_mk_1,assets/models/aircraft/ah_mk_1/textures/apache_nrm.png,크기 일치,설치 파일 SHA-256 미확인
+581,d9_review_1643_raac_ah_mk_1,assets/models/aircraft/ah_mk_1/textures/apache_specular.png,크기 일치,설치 파일 SHA-256 미확인
