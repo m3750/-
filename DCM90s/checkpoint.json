@@ -1,19 +1,19 @@
 {
   "master_sha256": "464b42eee64fd1a5fdd2452c8ec81f9a4ec2bff13df324307531c556c10b1150",
-  "checked_through": 250,
-  "next_ordinal": 251,
-  "next_id": "d9_review_1246_am_tornado_ids",
+  "checked_through": 300,
+  "next_ordinal": 301,
+  "next_id": "d9_review_1298_dts_b-52h",
   "groups_total": 35,
-  "group_checked": 5,
-  "queued_evidence": 12380,
-  "remaining_units": 1458,
+  "group_checked": 6,
+  "queued_evidence": 15380,
+  "remaining_units": 1408,
   "group_count_method": "원래 채택 순서. 별도 유닛 재조사는 그룹 진도를 올리지 않음.",
-  "group_next": 6,
+  "group_next": 7,
   "master_units": 1708,
   "repository": "https://github.com/m3750/-/tree/main/DCM90s",
   "archives": [
     {
-      "kind": "group_checkpoint",
+      "kind": "previous_group_checkpoint",
       "name": "DCM90s_Group05_Checkpoint.zip",
       "sha256": "a6280a5fcb53877011781f3a5ec29973327ef8328cf27cd0efc346a9146e2de5",
       "bytes": 15734048,
@@ -44,11 +44,28 @@
           "bytes": 127039
         }
       ]
+    },
+    {
+      "kind": "group_checkpoint",
+      "name": "DCM90s_Group06_Checkpoint.zip",
+      "sha256": "83460441b482aaab68aed2de5059fe4af2fd26be642eeda21aded740edc429dc",
+      "bytes": 8753572,
+      "library": "https://chatgpt.com/library?file_id=libfile_fde3_f-b7e59617d82c8191b188327a7358ca34_a32f9317dbc48191aff4860d3a148d47&account_id=personal",
+      "files": [
+        {
+          "path": "checkpoints/DCM90s_Group06_Checkpoint.zip",
+          "sha256": "83460441b482aaab68aed2de5059fe4af2fd26be642eeda21aded740edc429dc",
+          "bytes": 8753572
+        }
+      ]
     }
   ],
   "open_items": [
     "바쿠 원본 텍스처 5개 실물 대기. 동일 메시 기본 재질 후보는 게임 화면 미검증.",
     "알래스카 CGN-42는 기존 ships 번들과 미리보기 확인. 별개의 CGV는 설치 ID 확인 대기.",
-    "나머지 미결과 이전 그룹 자료는 그룹 05 ZIP의 reports/35그룹후_누적확인목록.csv와 prior/에서 확인."
+    "누적확인목록은 그룹 06 ZIP에 있습니다. 이전 그룹 ZIP과 바쿠·알래스카 후속 기록은 archives에 있습니다.",
+    "독일 시 링스 5번째 장착점 수정본 3개 구성의 게임 화면 확인 대기.",
+    "토네이도 IDS 2종 및 벨기에·독일 NH90의 12월 2일 설치본 차이 4건은 현재 설치 파일 대조 대기.",
+    "덴마크 MH-60R 상속 경로는 공급 사본 3개가 있어 실제 적용본 대기."
   ]
 }
