@@ -1,0 +1,54 @@
+{
+  "master_sha256": "464b42eee64fd1a5fdd2452c8ec81f9a4ec2bff13df324307531c556c10b1150",
+  "checked_through": 250,
+  "next_ordinal": 251,
+  "next_id": "d9_review_1246_am_tornado_ids",
+  "groups_total": 35,
+  "group_checked": 5,
+  "queued_evidence": 12380,
+  "remaining_units": 1458,
+  "group_count_method": "원래 채택 순서. 별도 유닛 재조사는 그룹 진도를 올리지 않음.",
+  "group_next": 6,
+  "master_units": 1708,
+  "repository": "https://github.com/m3750/-/tree/main/DCM90s",
+  "archives": [
+    {
+      "kind": "group_checkpoint",
+      "name": "DCM90s_Group05_Checkpoint.zip",
+      "sha256": "a6280a5fcb53877011781f3a5ec29973327ef8328cf27cd0efc346a9146e2de5",
+      "bytes": 15734048,
+      "library": "https://chatgpt.com/library?file_id=libfile_fde3_f-5a6f428051f4819182f14e2623b1ff69_a32f9317dbc48191aff4860d3a148d47&account_id=personal",
+      "files": [
+        {
+          "path": "checkpoints/DCM90s_Group05_Checkpoint.zip.001",
+          "sha256": "65441758c249b31c0f17a049cc562239b7e8a8dd45e23ba7c210118ce82723cd",
+          "bytes": 8388608
+        },
+        {
+          "path": "checkpoints/DCM90s_Group05_Checkpoint.zip.002",
+          "sha256": "77870659423d2cab1fb1fd7bac2ba6999cc846f57afefe99b897145f2c905728",
+          "bytes": 7345440
+        }
+      ]
+    },
+    {
+      "kind": "materials_followup",
+      "name": "DCM90s_Baku_Alaska_Materials.zip",
+      "sha256": "544a37e3eab1bff1463c9173d09dc378ec86f2119189be209b2798e9a741725b",
+      "bytes": 127039,
+      "library": "https://chatgpt.com/library?file_id=libfile_fde3_f-51e23c623e6c81919dc01734fe681c31_a32f9317dbc48191aff4860d3a148d47&account_id=personal",
+      "files": [
+        {
+          "path": "materials/DCM90s_Baku_Alaska_Materials.zip",
+          "sha256": "544a37e3eab1bff1463c9173d09dc378ec86f2119189be209b2798e9a741725b",
+          "bytes": 127039
+        }
+      ]
+    }
+  ],
+  "open_items": [
+    "바쿠 원본 텍스처 5개 실물 대기. 동일 메시 기본 재질 후보는 게임 화면 미검증.",
+    "알래스카 CGN-42는 기존 ships 번들과 미리보기 확인. 별개의 CGV는 설치 ID 확인 대기.",
+    "나머지 미결과 이전 그룹 자료는 그룹 05 ZIP의 reports/35그룹후_누적확인목록.csv와 prior/에서 확인."
+  ]
+}
