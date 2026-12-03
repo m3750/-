@@ -1,0 +1,130 @@
+﻿순번,설치ID,언어표,섹션,키,수정 전,수정 후,근거
+601,d9_review_1662_raaf_p-3b,aircraft_names,d9_review_1662_raaf_p-3b,defaultdescription,,1968년부터 호주 공군에서 넵튠을 대체한 해상초계기다. 제11비행대가 운용한 P-3B 오라이언을 구현했다.,공급판 기체·함선 설명 한국어 요약
+601,d9_review_1662_raaf_p-3b,aircraft_names,d9_review_1662_raaf_p-3b,squadron1,호주 공군 11 비행대 P-3B,호주 공군 제11비행대 P-3B,비행대 번호·기체 일련번호 보존
+602,d9_review_1663_raaf_p-3c,aircraft_names,d9_review_1663_raaf_p-3c,defaultdescription,,호주 공군이 P-3B의 뒤를 이어 도입한 P-3C 오라이언이다. 각종 초계 센서의 정보를 중앙 컴퓨터에서 처리하며 제10·제11비행대 편제가 있다.,공급판 기체·함선 설명 한국어 요약
+602,d9_review_1663_raaf_p-3c,aircraft_names,d9_review_1663_raaf_p-3c,squadron1,호주 공군 11 비행대,호주 공군 제11비행대,비행대 번호·기체 일련번호 보존
+602,d9_review_1663_raaf_p-3c,aircraft_names,d9_review_1663_raaf_p-3c,squadron2,호주 공군 10 비행대,호주 공군 제10비행대,비행대 번호·기체 일련번호 보존
+603,d9_review_1666_raaf_winjeel,aircraft_names,d9_review_1666_raaf_winjeel,defaultdescription,,"호주에서 설계하고 생산한 3인승 훈련기다. 훈련 임무를 마친 뒤에도 관측기로 쓰였으며, 이 편제는 호주 공군 관측형을 다룬다.",공급판 기체·함선 설명 한국어 요약
+604,d9_review_1668_raf_ef2000_fgr4,aircraft_names,d9_review_1668_raf_ef2000_fgr4,defaultdescription,,영국 공군의 타이푼 FGR.4 초기형 전투기다. 센추리온 개량을 반영한 후기형은 별도 유닛으로 등록돼 있다.,확인된 대표명·편대·분류로 작성
+605,d9_review_1669_raf_ef2000_fgr4_late,aircraft_names,d9_review_1669_raf_ef2000_fgr4_late,defaultdescription,,영국 공군 타이푼 FGR.4의 센추리온 개량형이다. 게임에서는 초기형과 구분되는 후기 편제로 선택할 수 있다.,확인된 대표명·편대·분류로 작성
+606,d9_review_166_fr_er52a3_l_agenais_63_67,vessel_names,d9_review_166_fr_er52a3_l_agenais_63_67,defaultdescription,,프랑스 해군의 E52 A3형 고속호위함이다. 이 편제에서 라주네(F774)와 르 베아르네(F775)를 선택할 수 있다.,공급판 기체·함선 설명 한국어 요약
+606,d9_review_166_fr_er52a3_l_agenais_63_67,vessel_names,d9_review_166_fr_er52a3_l_agenais_63_67,default,Classe E52 A3 L'Agenais,E52 A3형 라주네 중기형,공급 원본의 함명
+606,d9_review_166_fr_er52a3_l_agenais_63_67,unit_class_names,displayclassnames,d9_review_166_fr_er52a3_l_agenais_63_67,,E52 A3형 라주네 중기형,도감·함급명 일치
+606,d9_review_166_fr_er52a3_l_agenais_63_67,vessel_names,d9_review_166_fr_er52a3_l_agenais_63_67,variant1,"L'Agenais F774,L'Agenais","라주네 F774,라주네",공급 원본 함명·함번·단축명
+606,d9_review_166_fr_er52a3_l_agenais_63_67,vessel_names,d9_review_166_fr_er52a3_l_agenais_63_67,variant2,"Le Bearnais F775,Le Bearnais","르 베아르네 F775,르 베아르네",공급 원본 함명·함번·단축명
+607,d9_review_1670_raf_f-4j,aircraft_names,d9_review_1670_raf_f-4j,defaultdescription,,미국 해군 출신 F-4J를 영국 공군용으로 개수한 팬텀이다. 영국에서 팬텀 F.3으로도 불렸으며 제74비행대가 운용했다.,공급판 기체·함선 설명 한국어 요약
+607,d9_review_1670_raf_f-4j,aircraft_names,d9_review_1670_raf_f-4j,squadron1,영국 공군 74 비행대,영국 공군 제74비행대,비행대 번호·기체 일련번호 보존
+608,d9_review_1671_raf_gr3,aircraft_names,d9_review_1671_raf_gr3,defaultdescription,,영국 공군의 해리어 GR.3 공격기다. 이 유닛에는 영국 공군 편대가 등록돼 있다.,확인된 대표명·편대·분류로 작성
+609,d9_review_1672_raf_scout_ah1,aircraft_names,d9_review_1672_raf_scout_ah1,defaultdescription,,영국 육군의 웨스트랜드 스카우트 AH.1 정찰헬기다. 호주 해군의 스카우트와 별도 편제로 등록돼 있다.,확인된 대표명·편대·분류로 작성
+610,d9_review_1673_raf_shackleton_aew2,aircraft_names,d9_review_1673_raf_shackleton_aew2,defaultdescription,,영국 공군 제8비행대의 섀클턴 조기경보기다. 편대 선택 목록에서 WR960과 WL741을 비롯한 열두 기체의 등록번호를 구별할 수 있다.,공급판 기체·함선 설명 한국어 요약
+610,d9_review_1673_raf_shackleton_aew2,aircraft_names,d9_review_1673_raf_shackleton_aew2,squadron1,영국 공군 8 비행대 WR960,영국 공군 제8비행대 WR960,비행대 번호·기체 일련번호 보존
+610,d9_review_1673_raf_shackleton_aew2,aircraft_names,d9_review_1673_raf_shackleton_aew2,squadron2,영국 공군 8 비행대 WL741,영국 공군 제8비행대 WL741,비행대 번호·기체 일련번호 보존
+610,d9_review_1673_raf_shackleton_aew2,aircraft_names,d9_review_1673_raf_shackleton_aew2,squadron3,영국 공군 8 비행대 WL745,영국 공군 제8비행대 WL745,비행대 번호·기체 일련번호 보존
+610,d9_review_1673_raf_shackleton_aew2,aircraft_names,d9_review_1673_raf_shackleton_aew2,squadron4,영국 공군 8 비행대 WL747,영국 공군 제8비행대 WL747,비행대 번호·기체 일련번호 보존
+610,d9_review_1673_raf_shackleton_aew2,aircraft_names,d9_review_1673_raf_shackleton_aew2,squadron5,영국 공군 8 비행대 WL754,영국 공군 제8비행대 WL754,비행대 번호·기체 일련번호 보존
+610,d9_review_1673_raf_shackleton_aew2,aircraft_names,d9_review_1673_raf_shackleton_aew2,squadron6,영국 공군 8 비행대 WL756,영국 공군 제8비행대 WL756,비행대 번호·기체 일련번호 보존
+610,d9_review_1673_raf_shackleton_aew2,aircraft_names,d9_review_1673_raf_shackleton_aew2,squadron7,영국 공군 8 비행대 WL757,영국 공군 제8비행대 WL757,비행대 번호·기체 일련번호 보존
+610,d9_review_1673_raf_shackleton_aew2,aircraft_names,d9_review_1673_raf_shackleton_aew2,squadron8,영국 공군 8 비행대 WL790,영국 공군 제8비행대 WL790,비행대 번호·기체 일련번호 보존
+610,d9_review_1673_raf_shackleton_aew2,aircraft_names,d9_review_1673_raf_shackleton_aew2,squadron9,영국 공군 8 비행대 WL793,영국 공군 제8비행대 WL793,비행대 번호·기체 일련번호 보존
+610,d9_review_1673_raf_shackleton_aew2,aircraft_names,d9_review_1673_raf_shackleton_aew2,squadron10,영국 공군 8 비행대 WL795,영국 공군 제8비행대 WL795,비행대 번호·기체 일련번호 보존
+610,d9_review_1673_raf_shackleton_aew2,aircraft_names,d9_review_1673_raf_shackleton_aew2,squadron11,영국 공군 8 비행대 WR963,영국 공군 제8비행대 WR963,비행대 번호·기체 일련번호 보존
+610,d9_review_1673_raf_shackleton_aew2,aircraft_names,d9_review_1673_raf_shackleton_aew2,squadron12,영국 공군 8 비행대 WR965,영국 공군 제8비행대 WR965,비행대 번호·기체 일련번호 보존
+611,d9_review_1674_raf_shackleton_mr3,aircraft_names,d9_review_1674_raf_shackleton_mr3,defaultdescription,,애브로 링컨에서 발전한 영국의 장거리 해상초계기다. 섀클턴 MR.3은 앞바퀴식 착륙장치와 날개 끝 연료탱크를 갖췄다.,공급판 기체·함선 설명 한국어 요약
+612,d9_review_1675_raf_tornado_f3,aircraft_names,d9_review_1675_raf_tornado_f3,defaultdescription,,영국 공군이 팬텀 FGR.2의 후속기로 도입한 토네이도 요격형이다. 공격형과 구별되는 기체에 폭스헌터 레이더를 탑재했다.,공급판 기체·함선 설명 한국어 요약
+613,d9_review_1676_raf_tornado_f3_csp,aircraft_names,d9_review_1676_raf_tornado_f3_csp,defaultdescription,,영국 공군 토네이도 F.3의 CSP 개량형이다. 게임에서는 기본 F.3과 별도 전투기 편제로 등록돼 있다.,공급판 기체·함선 설명 한국어 요약
+614,d9_review_1677_raf_tornado_gr1b,aircraft_names,d9_review_1677_raf_tornado_gr1b,defaultdescription,,영국 공군 토네이도의 해상 공격형이다. 이 편제에서는 제12비행대와 제617비행대 소속 기체를 선택할 수 있다.,공급판 기체·함선 설명 한국어 요약
+614,d9_review_1677_raf_tornado_gr1b,aircraft_names,d9_review_1677_raf_tornado_gr1b,squadron1,영국 공군 12 비행대,영국 공군 제12비행대,비행대 번호·기체 일련번호 보존
+614,d9_review_1677_raf_tornado_gr1b,aircraft_names,d9_review_1677_raf_tornado_gr1b,squadron2,영국 공군 617 비행대,영국 공군 제617비행대,비행대 번호·기체 일련번호 보존
+615,d9_review_1678_raf_tornado_gr4,aircraft_names,d9_review_1678_raf_tornado_gr4,defaultdescription,,가변익 공격기 토네이도 GR.1을 개량한 영국 공군의 GR.4다. 앞선 형식에서 임무 장비와 탑재 무장의 종류가 달라졌다.,공급판 기체·함선 설명 한국어 요약
+616,d9_review_167_fr_er52a3_l_agenais_68_85,vessel_names,d9_review_167_fr_er52a3_l_agenais_68_85,defaultdescription,,"프랑스 해군 E52 A3형의 후기 편제다. 라주네와 르 베아르네 두 척을 수록하며, 적용 연도는 함별로 다르다.",공급판 기체·함선 설명 한국어 요약
+616,d9_review_167_fr_er52a3_l_agenais_68_85,vessel_names,d9_review_167_fr_er52a3_l_agenais_68_85,default,Classe E52 A3 L'Agenais,E52 A3형 라주네 후기형,공급 원본의 함명
+616,d9_review_167_fr_er52a3_l_agenais_68_85,unit_class_names,displayclassnames,d9_review_167_fr_er52a3_l_agenais_68_85,,E52 A3형 라주네 후기형,도감·함급명 일치
+616,d9_review_167_fr_er52a3_l_agenais_68_85,vessel_names,d9_review_167_fr_er52a3_l_agenais_68_85,variant1,"L'Agenais F774,L'Agenais","라주네 F774,라주네",공급 원본 함명·함번·단축명
+616,d9_review_167_fr_er52a3_l_agenais_68_85,vessel_names,d9_review_167_fr_er52a3_l_agenais_68_85,variant2,"Le Bearnais F775,Le Bearnais","르 베아르네 F775,르 베아르네",공급 원본 함명·함번·단축명
+617,d9_review_1680_raf_victor_k2,aircraft_names,d9_review_1680_raf_victor_k2,defaultdescription,,영국 공군의 핸들리 페이지 빅터 K.2 공중급유기다. 게임 설정은 빅터 공통 기체를 불러온 뒤 급유형의 데이터를 적용한다.,확인된 대표명·편대·분류로 작성
+618,d9_review_1681_raf_vulcan,aircraft_names,d9_review_1681_raf_vulcan,defaultdescription,,영국 공군의 전략폭격기 아브로 벌컨 B.2다. 넓은 삼각날개가 특징이며 제44·제50·제101비행대 도색이 등록돼 있다.,공급판 기체·함선 설명 한국어 요약
+618,d9_review_1681_raf_vulcan,aircraft_names,d9_review_1681_raf_vulcan,squadron1,영국 공군 44 비행대 도색,영국 공군 제44비행대 도색,비행대 번호·기체 일련번호 보존
+618,d9_review_1681_raf_vulcan,aircraft_names,d9_review_1681_raf_vulcan,squadron2,영국 공군 50 비행대 도색,영국 공군 제50비행대 도색,비행대 번호·기체 일련번호 보존
+618,d9_review_1681_raf_vulcan,aircraft_names,d9_review_1681_raf_vulcan,squadron3,영국 공군 101 비행대 도색,영국 공군 제101비행대 도색,비행대 번호·기체 일련번호 보존
+619,d9_review_1686_ran_a-4g_new,aircraft_names,d9_review_1686_ran_a-4g_new,defaultdescription,,호주 해군이 항공모함 멜버른에서 운용한 A-4G 스카이호크다. 제724·제805비행대와 후기 회색 도색을 수록했다.,공급판 기체·함선 설명 한국어 요약
+619,d9_review_1686_ran_a-4g_new,aircraft_names,d9_review_1686_ran_a-4g_new,squadron1,호주 해군 724 비행대 도색,호주 해군 제724비행대 도색,비행대 번호·기체 일련번호 보존
+619,d9_review_1686_ran_a-4g_new,aircraft_names,d9_review_1686_ran_a-4g_new,squadron2,호주 해군 805 비행대 도색,호주 해군 제805비행대 도색,비행대 번호·기체 일련번호 보존
+619,d9_review_1686_ran_a-4g_new,aircraft_names,d9_review_1686_ran_a-4g_new,squadron3,호주 해군 805 비행대 회색 도색,호주 해군 제805비행대 회색 도색,비행대 번호·기체 일련번호 보존
+620,d9_review_1686_ran_a-4g_new_new_zealand,aircraft_names,d9_review_1686_ran_a-4g_new_new_zealand,defaultdescription,,호주에서 뉴질랜드로 넘어간 A-4G 스카이호크다. 이 유닛에는 뉴질랜드 공군 제75비행대의 두 가지 도색이 등록돼 있다.,공급판 기체·함선 설명 한국어 요약
+620,d9_review_1686_ran_a-4g_new_new_zealand,aircraft_names,d9_review_1686_ran_a-4g_new_new_zealand,squadron1,뉴질랜드 공군 75 비행대 도색,뉴질랜드 공군 제75비행대 도색,비행대 번호·기체 일련번호 보존
+620,d9_review_1686_ran_a-4g_new_new_zealand,aircraft_names,d9_review_1686_ran_a-4g_new_new_zealand,squadron2,뉴질랜드 공군 75 비행대 위장 도색,뉴질랜드 공군 제75비행대 위장 도색,비행대 번호·기체 일련번호 보존
+621,d9_review_1687_ran_as350,aircraft_names,d9_review_1687_ran_as350,defaultdescription,,"호주 해군 제723비행대의 AS350BA 스쿼럴이다. 조종사 훈련과 함정·육상 간 연락, 수송에 사용된 소형 헬기다.",공급판 기체·함선 설명 한국어 요약
+621,d9_review_1687_ran_as350,aircraft_names,d9_review_1687_ran_as350,squadron1,호주 해군 723 비행대,호주 해군 제723비행대,비행대 번호·기체 일련번호 보존
+622,d9_review_168_fr_er52b_l_alsacien_60_67,vessel_names,d9_review_168_fr_er52b_l_alsacien_60_67,defaultdescription,,"프랑스 해군 E52 B형 고속호위함의 초기 편제다. 랄자시앵(F776), 르 프로방살(F777), 르 방데앵(F778) 세 척을 수록했다.",공급판 기체·함선 설명 한국어 요약
+622,d9_review_168_fr_er52b_l_alsacien_60_67,vessel_names,d9_review_168_fr_er52b_l_alsacien_60_67,default,Classe E52 B L'Alsacien,E52 B형 랄자시앵 초기형,공급 원본의 함명
+622,d9_review_168_fr_er52b_l_alsacien_60_67,unit_class_names,displayclassnames,d9_review_168_fr_er52b_l_alsacien_60_67,,E52 B형 랄자시앵 초기형,도감·함급명 일치
+622,d9_review_168_fr_er52b_l_alsacien_60_67,vessel_names,d9_review_168_fr_er52b_l_alsacien_60_67,variant1,"L'Alsacien F776,L'Alsacien","랄자시앵 F776,랄자시앵",공급 원본 함명·함번·단축명
+622,d9_review_168_fr_er52b_l_alsacien_60_67,vessel_names,d9_review_168_fr_er52b_l_alsacien_60_67,variant2,"Le Provencal F777,Le Provencal","르 프로방살 F777,르 프로방살",공급 원본 함명·함번·단축명
+622,d9_review_168_fr_er52b_l_alsacien_60_67,vessel_names,d9_review_168_fr_er52b_l_alsacien_60_67,variant3,"Le Vendeen F778,Le Vendeen","르 방데앵 F778,르 방데앵",공급 원본 함명·함번·단축명
+623,d9_review_1691_ran_f-35b,aircraft_names,d9_review_1691_ran_f-35b,defaultdescription,,호주 해군이 캔버라급 상륙함에서 F-35B를 운용한다는 가상의 전시 연구 편제다. 단거리 이륙과 수직 착륙이 가능한 기종을 다룬다.,공급판 기체·함선 설명 한국어 요약
+624,d9_review_1692_ran_f-35b_late,aircraft_names,d9_review_1692_ran_f-35b_late,defaultdescription,,캔버라급의 F-35B 운용을 가정한 호주 해군 연구 편제의 후기형이다. 공급 모드는 제805비행대의 항공전자장비 개량을 설정에 반영했다.,공급판 기체·함선 설명 한국어 요약
+625,d9_review_1696_ran_h34,aircraft_names,d9_review_1696_ran_h34,defaultdescription,,호주 해군 제817비행대가 운용한 웨식스의 개량형이다. 기존 기체의 엔진과 대잠 장비를 개수한 HAS.31B를 다룬다.,공급판 기체·함선 설명 한국어 요약
+625,d9_review_1696_ran_h34,aircraft_names,d9_review_1696_ran_h34,squadron1,호주 해군 817 비행대 웨식스 31B,호주 해군 제817비행대 웨식스 31B,비행대 번호·기체 일련번호 보존
+626,d9_review_1699_ran_h34_sar,aircraft_names,d9_review_1699_ran_h34_sar,defaultdescription,,호주 해군 웨식스가 대잠 임무에서 물러난 뒤 맡은 구조·수송 임무를 다룬 편제다. 같은 HAS.31B의 대잠형은 별도 유닛으로 등록돼 있다.,공급판 기체·함선 설명 한국어 요약
+627,d9_review_169_fr_er52b_l_alsacien_68_82,vessel_names,d9_review_169_fr_er52b_l_alsacien_68_82,defaultdescription,,"프랑스 해군 E52 B형 호위함 세 척의 후기 편제다. 랄자시앵, 르 프로방살, 르 방데앵은 함마다 설정된 운용 기간이 다르다.",공급판 기체·함선 설명 한국어 요약
+627,d9_review_169_fr_er52b_l_alsacien_68_82,vessel_names,d9_review_169_fr_er52b_l_alsacien_68_82,default,Classe E52 B L'Alsacien,E52 B형 랄자시앵 후기형,공급 원본의 함명
+627,d9_review_169_fr_er52b_l_alsacien_68_82,unit_class_names,displayclassnames,d9_review_169_fr_er52b_l_alsacien_68_82,,E52 B형 랄자시앵 후기형,도감·함급명 일치
+627,d9_review_169_fr_er52b_l_alsacien_68_82,vessel_names,d9_review_169_fr_er52b_l_alsacien_68_82,variant1,"L'Alsacien F776,L'Alsacien","랄자시앵 F776,랄자시앵",공급 원본 함명·함번·단축명
+627,d9_review_169_fr_er52b_l_alsacien_68_82,vessel_names,d9_review_169_fr_er52b_l_alsacien_68_82,variant2,"Le Provencal F777,Le Provencal","르 프로방살 F777,르 프로방살",공급 원본 함명·함번·단축명
+627,d9_review_169_fr_er52b_l_alsacien_68_82,vessel_names,d9_review_169_fr_er52b_l_alsacien_68_82,variant3,"Le Vendeen F778,Le Vendeen","르 방데앵 F778,르 방데앵",공급 원본 함명·함번·단축명
+628,d9_review_1701_ran_mh-60r,aircraft_names,d9_review_1701_ran_mh-60r,defaultdescription,,호주 해군 제816비행대의 MH-60R 로미오다. 시호크 계열의 쌍발 함재헬기로 해상 감시와 대잠 임무를 맡는다.,공급판 기체·함선 설명 한국어 요약
+628,d9_review_1701_ran_mh-60r,aircraft_names,d9_review_1701_ran_mh-60r,squadron1,호주 해군 816 비행대,호주 해군 제816비행대,비행대 번호·기체 일련번호 보존
+629,d9_review_1702_ran_s-70b-2_seahawk,aircraft_names,d9_review_1702_ran_s-70b-2_seahawk,defaultdescription,,호주 해군이 1988년부터 운용한 S-70B-2 시호크의 초기형이다. 프리깃과 구축함에 탑재한 해상 작전용 헬기를 구현했다.,공급판 기체·함선 설명 한국어 요약
+630,d9_review_1703_ran_s-70b-2_seahawk_late,aircraft_names,d9_review_1703_ran_s-70b-2_seahawk_late,defaultdescription,,호주 해군 S-70B-2 시호크의 후기 개량형이다. 공급 모드는 초기형과 달라진 소나 및 해상 수색 장비를 반영했다.,공급판 기체·함선 설명 한국어 요약
+631,d9_review_1705_ran_s2,aircraft_names,d9_review_1705_ran_s2,defaultdescription,,호주 해군에서 가넷의 뒤를 이은 함재 대잠초계기다. 항공모함 멜버른에서 운용한 S-2E 트래커로 제816·제851비행대 편제가 있다.,공급판 기체·함선 설명 한국어 요약
+631,d9_review_1705_ran_s2,aircraft_names,d9_review_1705_ran_s2,squadron1,호주 해군 816 비행대,호주 해군 제816비행대,비행대 번호·기체 일련번호 보존
+631,d9_review_1705_ran_s2,aircraft_names,d9_review_1705_ran_s2,squadron2,호주 해군 851 비행대,호주 해군 제851비행대,비행대 번호·기체 일련번호 보존
+632,d9_review_1706_ran_s2_late,aircraft_names,d9_review_1706_ran_s2_late,defaultdescription,,호주 해군의 S-2G 트래커다. 앞선 S-2E 계열에서 음향 정보 처리 장비를 개량한 기종으로 제816·제851비행대를 수록했다.,공급판 기체·함선 설명 한국어 요약
+632,d9_review_1706_ran_s2_late,aircraft_names,d9_review_1706_ran_s2_late,squadron1,호주 해군 816 비행대,호주 해군 제816비행대,비행대 번호·기체 일련번호 보존
+632,d9_review_1706_ran_s2_late,aircraft_names,d9_review_1706_ran_s2_late,squadron2,호주 해군 851 비행대,호주 해군 제851비행대,비행대 번호·기체 일련번호 보존
+633,d9_review_1707_ran_scout,aircraft_names,d9_review_1707_ran_scout,defaultdescription,,호주 해군 제723비행대의 스카우트 AH.1이다. 같은 계열의 와스프와 설계 기원을 공유하는 웨스트랜드의 소형 지원헬기다.,공급판 기체·함선 설명 한국어 요약
+633,d9_review_1707_ran_scout,aircraft_names,d9_review_1707_ran_scout,squadron1,호주 해군 723 비행대,호주 해군 제723비행대,비행대 번호·기체 일련번호 보존
+634,d9_review_1708_ran_sea_gannet,aircraft_names,d9_review_1708_ran_sea_gannet,defaultdescription,,호주 해군이 항공모함 멜버른에서 운용한 페어리 가넷 AS.1이다. 터보프롭 엔진을 사용하는 3인승 함재 대잠초계기로 훗날 S-2E로 교체됐다.,공급판 기체·함선 설명 한국어 요약
+634,d9_review_1708_ran_sea_gannet,aircraft_names,d9_review_1708_ran_sea_gannet,squadron1,호주 해군 816 비행대,호주 해군 제816비행대,비행대 번호·기체 일련번호 보존
+635,d9_review_170_fr_ffg_aquitaine_asw,vessel_names,d9_review_170_fr_ffg_aquitaine_asw,defaultdescription,,"프랑스 해군 아키텐급 다목적 호위함의 대잠형이다. 아키텐, 프로방스, 랑그도크, 오베르뉴 네 척이 이 편제에 등록돼 있다.",공급판 기체·함선 설명 한국어 요약
+635,d9_review_170_fr_ffg_aquitaine_asw,vessel_names,d9_review_170_fr_ffg_aquitaine_asw,default,Aquitaine급 (ASW),아키텐급 (대잠형),공급 원본의 함명
+635,d9_review_170_fr_ffg_aquitaine_asw,unit_class_names,displayclassnames,d9_review_170_fr_ffg_aquitaine_asw,Aquitaine급 (ASW),아키텐급 (대잠형),도감·함급명 일치
+635,d9_review_170_fr_ffg_aquitaine_asw,vessel_names,d9_review_170_fr_ffg_aquitaine_asw,variant1,"Aquitaine D650,Aquitaine","아키텐 D650,아키텐",공급 원본 함명·함번·단축명
+635,d9_review_170_fr_ffg_aquitaine_asw,vessel_names,d9_review_170_fr_ffg_aquitaine_asw,variant2,"Provence D652,Provence","프로방스 D652,프로방스",공급 원본 함명·함번·단축명
+635,d9_review_170_fr_ffg_aquitaine_asw,vessel_names,d9_review_170_fr_ffg_aquitaine_asw,variant3,"Languedoc D653,Languedoc","랑그도크 D653,랑그도크",공급 원본 함명·함번·단축명
+635,d9_review_170_fr_ffg_aquitaine_asw,vessel_names,d9_review_170_fr_ffg_aquitaine_asw,variant4,"Auvergne D654,Auvergne","오베르뉴 D654,오베르뉴",공급 원본 함명·함번·단축명
+636,d9_review_1712_ran_sea_harrier84,aircraft_names,d9_review_1712_ran_sea_harrier84,defaultdescription,,호주 해군이 시해리어를 도입했다는 가상의 전시 연구 편제다. 영국의 시해리어 FRS.1을 바탕으로 공급 모드가 구성한 함상 전투기다.,공급판 기체·함선 설명 한국어 요약
+637,d9_review_1718_ran_sea_lynx_3,aircraft_names,d9_review_1718_ran_sea_lynx_3,defaultdescription,,호주 해군이 링스 계열 헬기를 채택하고 개량했다는 전시 연구 편제다. 통합 모드에서는 슈퍼 링스 입찰 연구형으로 분류한다.,공급판 기체·함선 설명 한국어 요약
+638,d9_review_171_fr_ffg_aquitaine_modernized_aaw,vessel_names,d9_review_171_fr_ffg_aquitaine_modernized_aaw,defaultdescription,,아키텐급 호위함 계열의 방공 개량형이다. 이 편제에서는 프랑스 해군의 알자스(D656)와 로렌(D657)을 선택할 수 있다.,공급판 기체·함선 설명 한국어 요약
+638,d9_review_171_fr_ffg_aquitaine_modernized_aaw,vessel_names,d9_review_171_fr_ffg_aquitaine_modernized_aaw,default,Aquitaine급 modernized (AAW),아키텐급 개량형 (방공형),공급 원본의 함명
+638,d9_review_171_fr_ffg_aquitaine_modernized_aaw,unit_class_names,displayclassnames,d9_review_171_fr_ffg_aquitaine_modernized_aaw,Aquitaine급 modernized (AAW),아키텐급 개량형 (방공형),도감·함급명 일치
+638,d9_review_171_fr_ffg_aquitaine_modernized_aaw,vessel_names,d9_review_171_fr_ffg_aquitaine_modernized_aaw,variant1,"Alsace D656,Alsace","알자스 D656,알자스",공급 원본 함명·함번·단축명
+638,d9_review_171_fr_ffg_aquitaine_modernized_aaw,vessel_names,d9_review_171_fr_ffg_aquitaine_modernized_aaw,variant2,"Lorraine D657,Lorraine","로렌 D657,로렌",공급 원본 함명·함번·단축명
+639,d9_review_1720_ran_sea_venom,aircraft_names,d9_review_1720_ran_sea_venom,defaultdescription,,호주 해군이 운용한 드 해빌랜드 시 베넘 FAW.53이다. 전천후 함상 전투기로 쓰였으며 이 유닛에는 제805비행대가 등록돼 있다.,공급판 기체·함선 설명 한국어 요약
+639,d9_review_1720_ran_sea_venom,aircraft_names,d9_review_1720_ran_sea_venom,squadron1,호주 해군 805 비행대 시 베넘 FAW.53,호주 해군 제805비행대 시 베넘 FAW.53,비행대 번호·기체 일련번호 보존
+640,d9_review_1721_ran_seakingmk50a,aircraft_names,d9_review_1721_ran_seakingmk50a,defaultdescription,,호주 해군 제817비행대의 시킹 Mk.50A다. 기존 Mk.50을 보완한 대잠헬기로 해상 수색과 함대 지원 임무를 맡았다.,공급판 기체·함선 설명 한국어 요약
+640,d9_review_1721_ran_seakingmk50a,aircraft_names,d9_review_1721_ran_seakingmk50a,squadron1,호주 해군 817 비행대 Mk.50A,호주 해군 제817비행대 Mk.50A,비행대 번호·기체 일련번호 보존
+641,d9_review_1722_ran_seakingmk50ab,aircraft_names,d9_review_1722_ran_seakingmk50ab,defaultdescription,,호주 해군 시킹의 후기 구조·수송형이다. 시호크가 대잠 임무를 넘겨받으면서 제817비행대의 시킹은 수송과 해상 지원 중심으로 개수됐다.,공급판 기체·함선 설명 한국어 요약
+641,d9_review_1722_ran_seakingmk50ab,aircraft_names,d9_review_1722_ran_seakingmk50ab,squadron1,호주 해군 817 비행대 시킹 후기형,호주 해군 제817비행대 시킹 후기형,비행대 번호·기체 일련번호 보존
+642,d9_review_1725_ran_sh-2g,aircraft_names,d9_review_1725_ran_sh-2g,defaultdescription,,호주 해군 제805비행대가 SH-2G(A) 슈퍼 시스프라이트를 전시에 운용하는 연구 편제다. 함재 대잠헬기로 등록돼 있다.,공급판 기체·함선 설명 한국어 요약
+642,d9_review_1725_ran_sh-2g,aircraft_names,d9_review_1725_ran_sh-2g,squadron1,호주 해군 805 비행대 전시 연구형,호주 해군 제805비행대 전시 연구형,비행대 번호·기체 일련번호 보존
+643,d9_review_1727_ran_uh-60m,aircraft_names,d9_review_1727_ran_uh-60m,defaultdescription,,"호주 육군의 UH-60M 블랙호크 지원헬기다. 병력 수송과 지원 임무를 다루며, 공급 모드에서는 기체 모델을 확보할 때까지 해군 제808비행대 도색을 임시로 쓴다.",공급판 기체·함선 설명 한국어 요약
+644,d9_review_1729_ran_wessex_has31a,aircraft_names,d9_review_1729_ran_wessex_has31a,defaultdescription,,"호주 해군 제817비행대의 웨식스 HAS.31A다. 멜버른에 탑재해 대잠 임무를 수행한 초기형으로, 31B 개량형과 구분된다.",공급판 기체·함선 설명 한국어 요약
+644,d9_review_1729_ran_wessex_has31a,aircraft_names,d9_review_1729_ran_wessex_has31a,squadron1,호주 해군 817 비행대 31A,호주 해군 제817비행대 31A,비행대 번호·기체 일련번호 보존
+645,d9_review_172_fr_ffg_aquitaine_modernized_asw,vessel_names,d9_review_172_fr_ffg_aquitaine_modernized_asw,defaultdescription,,프랑스 해군 아키텐급의 대잠 개량형이다. 노르망디(D651)와 브르타뉴(D655)가 등록돼 있으며 방공 개량형과는 별도 편제다.,공급판 기체·함선 설명 한국어 요약
+645,d9_review_172_fr_ffg_aquitaine_modernized_asw,vessel_names,d9_review_172_fr_ffg_aquitaine_modernized_asw,default,Aquitaine급 modernized (ASW),아키텐급 개량형 (대잠형),공급 원본의 함명
+645,d9_review_172_fr_ffg_aquitaine_modernized_asw,unit_class_names,displayclassnames,d9_review_172_fr_ffg_aquitaine_modernized_asw,Aquitaine급 modernized (ASW),아키텐급 개량형 (대잠형),도감·함급명 일치
+645,d9_review_172_fr_ffg_aquitaine_modernized_asw,vessel_names,d9_review_172_fr_ffg_aquitaine_modernized_asw,variant1,"Normandie D651,Normandie","노르망디 D651,노르망디",공급 원본 함명·함번·단축명
+645,d9_review_172_fr_ffg_aquitaine_modernized_asw,vessel_names,d9_review_172_fr_ffg_aquitaine_modernized_asw,variant2,"Bretagne D655,Bretagne","브르타뉴 D655,브르타뉴",공급 원본 함명·함번·단축명
+646,d9_review_1730_ran_westlandseaking,aircraft_names,d9_review_1730_ran_westlandseaking,defaultdescription,,호주 해군용 시킹 Mk.50이다. 제817비행대가 항공모함 멜버른에서 대잠 임무를 수행했고 이후에는 육상 기지에서도 운용했다.,공급판 기체·함선 설명 한국어 요약
+646,d9_review_1730_ran_westlandseaking,aircraft_names,d9_review_1730_ran_westlandseaking,squadron1,호주 해군 817 비행대 Mk.50,호주 해군 제817비행대 Mk.50,비행대 번호·기체 일련번호 보존
+647,d9_review_1731_rcaf_cf-18,aircraft_names,d9_review_1731_rcaf_cf-18,defaultdescription,,캐나다 공군의 CF-188A 호넷이다. 미국의 F/A-18을 바탕으로 만들어졌으며 기수 측면의 탐조등과 동체 아래의 모의 조종석 도색이 특징이다.,공급판 기체·함선 설명 한국어 요약
+648,d9_review_1733_rcaf_ch-124,aircraft_names,d9_review_1733_rcaf_ch-124,defaultdescription,,캐나다 해군의 CHSS-2와 이후 캐나다군이 CH-124로 부른 시킹을 함께 수록한 편제다. 두 이름 모두 HS-50 소속 기체에 쓰인다.,공급판 기체·함선 설명 한국어 요약
+649,d9_review_1734_rcaf_ch-124a,aircraft_names,d9_review_1734_rcaf_ch-124a,defaultdescription,,캐나다군의 CH-124A 시킹 대잠헬기다. 제443비행대와 제423비행대 편제가 등록돼 있다.,공급판 기체·함선 설명 한국어 요약
+649,d9_review_1734_rcaf_ch-124a,aircraft_names,d9_review_1734_rcaf_ch-124a,squadron1,캐나다군 443 비행대,캐나다군 제443비행대,비행대 번호·기체 일련번호 보존
+649,d9_review_1734_rcaf_ch-124a,aircraft_names,d9_review_1734_rcaf_ch-124a,squadron2,캐나다군 423 비행대,캐나다군 제423비행대,비행대 번호·기체 일련번호 보존
+650,d9_review_1735_rcaf_cp-107_mk1,aircraft_names,d9_review_1735_rcaf_cp-107_mk1,defaultdescription,,브리스틀 브리태니아 여객기를 바탕으로 캐나다에서 개발한 CP-107 아거스의 Mk.I형이다. 제404·제405·제407·제415비행대의 해상초계기를 수록했다.,공급판 기체·함선 설명 한국어 요약
+650,d9_review_1735_rcaf_cp-107_mk1,aircraft_names,d9_review_1735_rcaf_cp-107_mk1,squadron1,캐나다 공군 404 비행대,캐나다 공군 제404비행대,비행대 번호·기체 일련번호 보존
+650,d9_review_1735_rcaf_cp-107_mk1,aircraft_names,d9_review_1735_rcaf_cp-107_mk1,squadron2,캐나다 공군 405 비행대,캐나다 공군 제405비행대,비행대 번호·기체 일련번호 보존
+650,d9_review_1735_rcaf_cp-107_mk1,aircraft_names,d9_review_1735_rcaf_cp-107_mk1,squadron3,캐나다 공군 407 비행대,캐나다 공군 제407비행대,비행대 번호·기체 일련번호 보존
+650,d9_review_1735_rcaf_cp-107_mk1,aircraft_names,d9_review_1735_rcaf_cp-107_mk1,squadron4,캐나다 공군 415 비행대,캐나다 공군 제415비행대,비행대 번호·기체 일련번호 보존

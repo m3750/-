@@ -1,0 +1,55 @@
+﻿순번,설치ID,기존 검사 결과,섹션·키,참조,본체 유형,재검수 판정,공급원본 선언 대조,근거
+601,d9_review_1662_raaf_p-3b,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,BombBay,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+601,d9_review_1662_raaf_p-3b,로컬·게임 원본에서 참조 미확인,weaponsystem2.systemname,WingHardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem2
+602,d9_review_1663_raaf_p-3c,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,BombBay,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+602,d9_review_1663_raaf_p-3c,로컬·게임 원본에서 참조 미확인,weaponsystem2.systemname,WingHardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem2
+603,d9_review_1666_raaf_winjeel,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+604,d9_review_1668_raf_ef2000_fgr4,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+605,d9_review_1669_raf_ef2000_fgr4_late,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+607,d9_review_1670_raf_f-4j,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+608,d9_review_1671_raf_gr3,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,AV-8A_Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+609,d9_review_1672_raf_scout_ah1,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+610,d9_review_1673_raf_shackleton_aew2,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Bomb Bays,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+611,d9_review_1674_raf_shackleton_mr3,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Bomb Bays,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+611,d9_review_1674_raf_shackleton_mr3,로컬·게임 원본에서 참조 미확인,weaponsystem2.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem2
+612,d9_review_1675_raf_tornado_f3,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+613,d9_review_1676_raf_tornado_f3_csp,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+614,d9_review_1677_raf_tornado_gr1b,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+615,d9_review_1678_raf_tornado_gr4,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+617,d9_review_1680_raf_victor_k2,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+617,d9_review_1680_raf_victor_k2,유닛 원본 또는 상속 확인,aircraft/d9_review_1680_raf_victor_k2.ini,aircraft/raf_victor.ini,#!copy,공급 원본의 상속 본체 확보,일치,configs/s01/3718175316/aircraft/raf_victor.ini / 6a3e87f8398be6e2e70843a3fc33d02805b8f4b8327da2d4eaf4b0af72aec539
+618,d9_review_1681_raf_vulcan,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,BombBay1,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+618,d9_review_1681_raf_vulcan,로컬·게임 원본에서 참조 미확인,weaponsystem2.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem2
+619,d9_review_1686_ran_a-4g_new,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+620,d9_review_1686_ran_a-4g_new_new_zealand,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+621,d9_review_1687_ran_as350,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+623,d9_review_1691_ran_f-35b,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,BombBay1,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+623,d9_review_1691_ran_f-35b,로컬·게임 원본에서 참조 미확인,weaponsystem2.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem2
+624,d9_review_1692_ran_f-35b_late,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,BombBay1,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+624,d9_review_1692_ran_f-35b_late,로컬·게임 원본에서 참조 미확인,weaponsystem2.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem2
+625,d9_review_1696_ran_h34,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+626,d9_review_1699_ran_h34_sar,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+628,d9_review_1701_ran_mh-60r,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+629,d9_review_1702_ran_s-70b-2_seahawk,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+630,d9_review_1703_ran_s-70b-2_seahawk_late,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+631,d9_review_1705_ran_s2,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Bomb Bays,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+631,d9_review_1705_ran_s2,로컬·게임 원본에서 참조 미확인,weaponsystem2.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem2
+632,d9_review_1706_ran_s2_late,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Bomb Bays,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+632,d9_review_1706_ran_s2_late,로컬·게임 원본에서 참조 미확인,weaponsystem2.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem2
+633,d9_review_1707_ran_scout,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+634,d9_review_1708_ran_sea_gannet,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+636,d9_review_1712_ran_sea_harrier84,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,AV-8A_Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+637,d9_review_1718_ran_sea_lynx_3,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+639,d9_review_1720_ran_sea_venom,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+640,d9_review_1721_ran_seakingmk50a,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+641,d9_review_1722_ran_seakingmk50ab,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+642,d9_review_1725_ran_sh-2g,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+643,d9_review_1727_ran_uh-60m,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+644,d9_review_1729_ran_wessex_has31a,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+646,d9_review_1730_ran_westlandseaking,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+647,d9_review_1731_rcaf_cf-18,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+648,d9_review_1733_rcaf_ch-124,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+649,d9_review_1734_rcaf_ch-124a,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+650,d9_review_1735_rcaf_cp-107_mk1,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,BombBay,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+650,d9_review_1735_rcaf_cp-107_mk1,로컬·게임 원본에서 참조 미확인,weaponsystem2.systemname,BombBay,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem2
+650,d9_review_1735_rcaf_cp-107_mk1,로컬·게임 원본에서 참조 미확인,weaponsystem3.systemname,WingHardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem3

@@ -141,6 +141,19 @@
           "sha256": "0e046ec650bbb85eec78cfc8a666cea2b038a8de7fb3f7323d577fa3926d91a0"
         }
       ]
+    },
+    {
+      "kind": "static_group_audit",
+      "name": "DCM90s_Group13_Checkpoint.zip",
+      "bytes": 858484,
+      "sha256": "aa393d417c9d5fb2e2c2f536ee37476f72d8e1fedf9680cad6ba55e6faab3c66",
+      "files": [
+        {
+          "path": "checkpoints/DCM90s_Group13_Checkpoint.zip",
+          "bytes": 858484,
+          "sha256": "aa393d417c9d5fb2e2c2f536ee37476f72d8e1fedf9680cad6ba55e6faab3c66"
+        }
+      ]
     }
   ],
   "open_items": [
@@ -167,14 +180,20 @@
       "status": "정적 검수·한글 작업본 완료, 시나리오·캠페인 50종 각각 미검증",
       "path": "fieldtests/group11/README.md"
     },
-    "next_group": 13,
-    "next_ordinal": 601,
-    "next_id": "d9_review_1662_raaf_p-3b",
+    "next_group": 14,
+    "next_ordinal": 651,
+    "next_id": "d9_review_1736_rcaf_cp-107_mk1_early",
     "group12": {
       "ordinal_start": 551,
       "ordinal_end": 600,
       "status": "등록 50종, 설치 유닛 INI 99/100 일치, 한글 작업본 98건. AP-3C 설치 지문과 50종 실기 대기",
       "path": "fieldtests/group12/README.md"
+    },
+    "group13": {
+      "ordinal_start": 601,
+      "ordinal_end": 650,
+      "status": "50종 정적 검수, 한글 129항목·재질 파일 4개 수정. 설치 지문 5개·기본 미리보기 10종·게임 실기 대기",
+      "path": "fieldtests/group13/README.md"
     }
   }
 }

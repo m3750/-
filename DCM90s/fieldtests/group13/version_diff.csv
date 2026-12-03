@@ -1,0 +1,11 @@
+﻿설치ID,이전 보관본,이후 보관본,섹션,필드,이전 값,이후 값
+d9_review_1677_raf_tornado_gr1b,4.4 설치 자료 · tools/unit27.tsv,4.7.0 배포 목록,sensorsystem2,systemname,eu_ARI_23274,ARI_23274
+d9_review_1678_raf_tornado_gr4,4.4 설치 자료 · tools/unit27.tsv,4.7.0 배포 목록,sensorsystem2,systemname,eu_ARI_23274,ARI_23274
+d9_review_1702_ran_s-70b-2_seahawk,4.4 설치 자료 · tools/unit27.tsv,4.7.0 배포 목록,rear_flap,material,dcm90s_seahawk_flap_mat.ini,usn_sh-2f_mat_MainTex
+d9_review_1702_ran_s-70b-2_seahawk,4.4 설치 자료 · tools/unit27.tsv,4.7.0 배포 목록,rear_flap,resourcesmaterialfolder,aircraft/materials/,
+d9_review_1702_ran_s-70b-2_seahawk,4.4 설치 자료 · tools/unit27.tsv,4.7.0 배포 목록,sonarbuoy_launcher,material,dcm90s_seahawk_black_mat.ini,black
+d9_review_1702_ran_s-70b-2_seahawk,4.4 설치 자료 · tools/unit27.tsv,4.7.0 배포 목록,sonarbuoy_launcher,resourcesmaterialfolder,aircraft/materials/,aircraft/
+d9_review_1703_ran_s-70b-2_seahawk_late,4.4 설치 자료 · tools/unit27.tsv,4.7.0 배포 목록,rear_flap,material,dcm90s_seahawk_flap_mat.ini,usn_sh-2f_mat_MainTex
+d9_review_1703_ran_s-70b-2_seahawk_late,4.4 설치 자료 · tools/unit27.tsv,4.7.0 배포 목록,rear_flap,resourcesmaterialfolder,aircraft/materials/,
+d9_review_1703_ran_s-70b-2_seahawk_late,4.4 설치 자료 · tools/unit27.tsv,4.7.0 배포 목록,sonarbuoy_launcher,material,dcm90s_seahawk_black_mat.ini,black
+d9_review_1703_ran_s-70b-2_seahawk_late,4.4 설치 자료 · tools/unit27.tsv,4.7.0 배포 목록,sonarbuoy_launcher,resourcesmaterialfolder,aircraft/materials/,aircraft/

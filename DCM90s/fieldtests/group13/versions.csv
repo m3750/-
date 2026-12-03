@@ -1,0 +1,10 @@
+﻿순번,설치ID,설치 상대경로,보관 판본,SHA256,바이트,PC 판정
+614,d9_review_1677_raf_tornado_gr1b,aircraft/d9_review_1677_raf_tornado_gr1b.ini,4.7.0 배포 목록,58c4564184eda977f9a9a2025377bd154fc9d10104b3ad8be23603a7c601e264,40163,PC 지문 대기
+614,d9_review_1677_raf_tornado_gr1b,aircraft/d9_review_1677_raf_tornado_gr1b.ini,4.4 설치 자료 · tools/unit27.tsv,03cf5ea104d5e76e22047b49654bcba5486f9e188a6f255c51e6e78d68505cf0,40166,PC 지문 대기
+615,d9_review_1678_raf_tornado_gr4,aircraft/d9_review_1678_raf_tornado_gr4.ini,4.7.0 배포 목록,9b2f48544a477806662a34197fbebb3bb5afd3db3f35d2d8e1b8761568d6a7e7,42805,PC 지문 대기
+615,d9_review_1678_raf_tornado_gr4,aircraft/d9_review_1678_raf_tornado_gr4.ini,4.4 설치 자료 · tools/unit27.tsv,29464a4e668b8596b8ac6930b207728c3105c2d4836fa74c406f5078723c9219,42808,PC 지문 대기
+629,d9_review_1702_ran_s-70b-2_seahawk,aircraft/d9_review_1702_ran_s-70b-2_seahawk.ini,4.7.0 배포 목록,5215a7527a1b59b504eff60728256f43ec8a60eed3a5705eeb4c205f8a564d80,17783,PC 지문 대기
+629,d9_review_1702_ran_s-70b-2_seahawk,aircraft/d9_review_1702_ran_s-70b-2_seahawk.ini,4.4 설치 자료 · tools/unit27.tsv,f92c864c9851fdc2dc02195468f572f363444426b525ce6496593da27da83623,17866,PC 지문 대기
+630,d9_review_1703_ran_s-70b-2_seahawk_late,aircraft/d9_review_1703_ran_s-70b-2_seahawk_late.ini,4.7.0 배포 목록,c5a5d9605d94868ee653d5350260f2a7ac673246cad101769c93fefa09a8cf30,19088,PC 지문 대기
+630,d9_review_1703_ran_s-70b-2_seahawk_late,aircraft/d9_review_1703_ran_s-70b-2_seahawk_late.ini,4.4 설치 자료 · tools/unit27.tsv,7f8eb0348d9ecf3402729afaa5584198a8a56a04709c94f80fe324fbab14ccb1,19171,PC 지문 대기
+646,d9_review_1730_ran_westlandseaking,aircraft/d9_review_1730_ran_westlandseaking.ini,4.7.0 배포 목록,483848d27d74f4beb2662d43b5d7cfa2acedf814c27109b771189fd8253fa53a,20966,PC 지문 대기
