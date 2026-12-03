@@ -1,14 +1,14 @@
 {
   "master_sha256": "464b42eee64fd1a5fdd2452c8ec81f9a4ec2bff13df324307531c556c10b1150",
-  "checked_through": 350,
-  "next_ordinal": 351,
-  "next_id": "d9_review_1340_fr_ec_665_had-e",
+  "checked_through": 400,
+  "next_ordinal": 401,
+  "next_id": "d9_review_1403_gre_m2k-5_bg",
   "groups_total": 35,
-  "group_checked": 7,
-  "queued_evidence": 18769,
-  "remaining_units": 1358,
+  "group_checked": 8,
+  "queued_evidence": 21443,
+  "remaining_units": 1308,
   "group_count_method": "원래 채택 순서. 별도 유닛 재조사는 그룹 진도를 올리지 않음.",
-  "group_next": 8,
+  "group_next": 9,
   "master_units": 1708,
   "repository": "https://github.com/m3750/-/tree/main/DCM90s",
   "archives": [
@@ -60,7 +60,7 @@
       ]
     },
     {
-      "kind": "group_checkpoint",
+      "kind": "previous_group_checkpoint",
       "name": "DCM90s_Group07_Checkpoint.zip",
       "sha256": "b1fd121564c34b0ab3ebbdfb852bd149b2c7777a3c8f117577fc9e174a7cf96f",
       "bytes": 10566571,
@@ -77,16 +77,37 @@
           "sha256": "0974543e962d44fddc93e3dd777b9ed79ebeddf89e792925f1140b16edd935ea"
         }
       ]
+    },
+    {
+      "kind": "group_checkpoint",
+      "name": "DCM90s_Group08_Checkpoint.zip",
+      "sha256": "bf4d1513bbbd7af85ef19769cf8259f3e052db437afa63767a806ac65a3d07c6",
+      "bytes": 9049044,
+      "library": "https://chatgpt.com/library?file_id=libfile_fde3_f-27efa5eed42c819198b38754b9a5145e_a32f9317dbc48191aff4860d3a148d47&account_id=personal",
+      "files": [
+        {
+          "path": "checkpoints/DCM90s_Group08_Checkpoint.zip.001",
+          "bytes": 8388608,
+          "sha256": "f242b7e04293d2bf9fb3976c6914f891d4ad59e4c2f51de9bc01e5461eea7289"
+        },
+        {
+          "path": "checkpoints/DCM90s_Group08_Checkpoint.zip.002",
+          "bytes": 660436,
+          "sha256": "311dd556182735968c2664bf5a509478e68f318d5bb6ce22f96438ae1a36e0fb"
+        }
+      ]
     }
   ],
   "open_items": [
     "바쿠 원본 텍스처 5개 실물 대기. 동일 메시 기본 재질 후보는 게임 화면 미검증.",
     "알래스카 CGN-42는 기존 ships 번들과 미리보기 확인. 별개의 CGV는 설치 ID 확인 대기.",
-    "누적확인목록은 그룹 07 ZIP에 있습니다. 이전 그룹 ZIP과 바쿠·알래스카 후속 기록은 archives에 있습니다.",
+    "누적확인목록은 그룹 08 ZIP에 있습니다. 이전 그룹 ZIP과 바쿠·알래스카 후속 기록은 archives에 있습니다.",
     "독일 시 링스 5번째 장착점 수정본 3개 구성의 게임 화면 확인 대기.",
     "토네이도 IDS 2종 및 벨기에·독일 NH90의 12월 2일 설치본 차이 4건은 현재 설치 파일 대조 대기.",
     "덴마크 MH-60R 상속 경로는 공급 사본 3개가 있어 실제 적용본 대기.",
     "브레게 알리제 기본형·ALM형의 소노부이 장착점 이름 수정 후 두 기체의 세 구성 인게임 확인 대기.",
-    "샤를 드골 2018~2027년형과 2027년 개장안은 12월 2일 당시 설치본 지문이 없어 차이 원인 미확인. 7번 그룹 ZIP에 기준 파일·원본 후보 지문과 함재기 편대 근거 보관."
+    "샤를 드골 2018~2027년형과 2027년 개장안은 12월 2일 당시 설치본 지문이 없어 차이 원인 미확인. 7번 그룹 ZIP에 기준 파일·원본 후보 지문과 함재기 편대 근거 보관.",
+    "라팔 M 초기·후기형의 12번 장착점 연결 수정 후 8개 구성에서 포드 표시 확인 대기.",
+    "독일 F-4F 계열 3종 18·19번 장착점 6행 중 4행은 선택 가능 CAS 구성, 2행은 선택 목록 외. 8번 ZIP에 공급 원본과 대조 기록 보관."
   ]
 }
