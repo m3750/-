@@ -1,0 +1,139 @@
+﻿순번,설치ID,언어표,섹션,키,수정 전,수정 후,근거
+701,d9_review_1799_rnaf_f-16am,aircraft_names,d9_review_1799_rnaf_f-16am,defaultdescription,,노르웨이 공군 제332비행대의 F-16AM이다. F-16A에 수명 중간 개량을 적용한 형식이다.,공급판 영문 설명 및 통합 기종·편대 대조
+701,d9_review_1799_rnaf_f-16am,aircraft_names,d9_review_1799_rnaf_f-16am,squadron1,노르웨이 공군 332 비행대,노르웨이 공군 제332비행대,편대 번호·도색 보존
+702,d9_review_1800_rnn_ah-12a,aircraft_names,d9_review_1800_rnn_ah-12a,defaultdescription,,네덜란드 해군이 AH-12A라는 명칭으로 운용한 와스프 함재헬기다. 제860비행대 편성으로 등장한다.,공급판 영문 설명 및 통합 기종·편대 대조
+702,d9_review_1800_rnn_ah-12a,aircraft_names,d9_review_1800_rnn_ah-12a,squadron1,네덜란드 해군 860 비행대,네덜란드 해군 제860비행대,편대 번호·도색 보존
+703,d9_review_1801_rnn_sh-14a,aircraft_names,d9_review_1801_rnn_sh-14a,defaultdescription,,네덜란드 해군 제860비행대의 UH-14A 링스 함재헬기다.,공급판 영문 설명 및 통합 기종·편대 대조
+703,d9_review_1801_rnn_sh-14a,aircraft_names,d9_review_1801_rnn_sh-14a,squadron1,네덜란드 해군 860 비행대,네덜란드 해군 제860비행대,편대 번호·도색 보존
+704,d9_review_1804_rnzaf_a-4_kahu,aircraft_names,d9_review_1804_rnzaf_a-4_kahu,defaultdescription,,뉴질랜드 공군의 A-4K 카후는 항공전자장비를 개량한 스카이호크다. 제75비행대의 초기·후기 도색과 제2비행대가 들어 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+704,d9_review_1804_rnzaf_a-4_kahu,aircraft_names,d9_review_1804_rnzaf_a-4_kahu,squadron1,뉴질랜드 공군 75 비행대 초기,뉴질랜드 공군 제75비행대 초기,편대 번호·도색 보존
+704,d9_review_1804_rnzaf_a-4_kahu,aircraft_names,d9_review_1804_rnzaf_a-4_kahu,squadron2,뉴질랜드 공군 2 비행대,뉴질랜드 공군 제2비행대,편대 번호·도색 보존
+704,d9_review_1804_rnzaf_a-4_kahu,aircraft_names,d9_review_1804_rnzaf_a-4_kahu,squadron3,뉴질랜드 공군 75 비행대 후기,뉴질랜드 공군 제75비행대 후기,편대 번호·도색 보존
+705,d9_review_1806_rnzaf_a-4k,aircraft_names,d9_review_1806_rnzaf_a-4k,defaultdescription,,뉴질랜드 공군의 A-4K 스카이호크다. 카후 개량 이전의 형식으로 제75비행대의 초기·후기 편성을 선택할 수 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+705,d9_review_1806_rnzaf_a-4k,aircraft_names,d9_review_1806_rnzaf_a-4k,squadron1,뉴질랜드 공군 75 비행대 초기,뉴질랜드 공군 제75비행대 초기,편대 번호·도색 보존
+705,d9_review_1806_rnzaf_a-4k,aircraft_names,d9_review_1806_rnzaf_a-4k,squadron2,뉴질랜드 공군 75 비행대 후기,뉴질랜드 공군 제75비행대 후기,편대 번호·도색 보존
+706,d9_review_1807_rnzaf_f-16a,aircraft_names,d9_review_1807_rnzaf_f-16a,defaultdescription,,뉴질랜드 공군의 F-16A 블록 15 도입안을 게임의 전시 연구 기체로 구현했다.,공급판 영문 설명 및 통합 기종·편대 대조
+707,d9_review_1809_rnzaf_p8,aircraft_names,d9_review_1809_rnzaf_p8,defaultdescription,,뉴질랜드 공군 제5비행대의 P-8A 포세이돈 해상초계기다. 보잉 737 계열 여객기를 바탕으로 개발됐다.,공급판 영문 설명 및 통합 기종·편대 대조
+707,d9_review_1809_rnzaf_p8,aircraft_names,d9_review_1809_rnzaf_p8,squadron1,뉴질랜드 공군 5 비행대,뉴질랜드 공군 제5비행대,편대 번호·도색 보존
+708,d9_review_1810_rnzn_sh-2gi,aircraft_names,d9_review_1810_rnzn_sh-2gi,defaultdescription,,뉴질랜드 제6비행대의 SH-2G(I) 슈퍼 시스프라이트다. 해상 초계와 함상 운용을 맡는 헬기다.,공급판 영문 설명 및 통합 기종·편대 대조
+708,d9_review_1810_rnzn_sh-2gi,aircraft_names,d9_review_1810_rnzn_sh-2gi,squadron1,뉴질랜드 공군 6 비행대,뉴질랜드 공군 제6비행대,편대 번호·도색 보존
+709,d9_review_1812_roc_ah-1w,aircraft_names,d9_review_1812_roc_ah-1w,defaultdescription,,대만 육군 소속으로 편성하는 AH-1W 슈퍼 코브라 공격헬기다.,확인된 대표명·편대·분류로 작성
+710,d9_review_1813_roc_ah-64e,aircraft_names,d9_review_1813_roc_ah-64e,defaultdescription,,대만 육군 제601여단 소속 AH-64E 아파치 공격헬기다.,확인된 대표명·편대·분류로 작성
+711,d9_review_1815_roc_c-130h,aircraft_names,d9_review_1815_roc_c-130h,defaultdescription,,대만 공군이 공수와 물자 수송에 쓰는 C-130H 허큘리스다. 기체번호 1319와 1314가 등록되어 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+712,d9_review_1816_roc_e-2k,aircraft_names,d9_review_1816_roc_e-2k,defaultdescription,,대만 공군이 지상 기지에서 운용하는 E-2K 호크아이 2000 조기경보기다. 기체번호로 구분한 다섯 항목이 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+713,d9_review_1817_roc_ec-130,aircraft_names,d9_review_1817_roc_ec-130,defaultdescription,,C-130을 기반으로 전자 신호 수집과 전자전 임무를 맡는 대만 공군 기체다. 기체번호는 1351이다.,공급판 영문 설명 및 통합 기종·편대 대조
+714,d9_review_1818_roc_f-16a_mlu,aircraft_names,d9_review_1818_roc_f-16a_mlu,defaultdescription,,대만 공군 F-16A 블록 20의 단좌 초기형이다. 게임에는 일곱 비행대가 등록되어 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+714,d9_review_1818_roc_f-16a_mlu,aircraft_names,d9_review_1818_roc_f-16a_mlu,squadron1,대만 공군 21 비행대,대만 공군 제21비행대,편대 번호·도색 보존
+714,d9_review_1818_roc_f-16a_mlu,aircraft_names,d9_review_1818_roc_f-16a_mlu,squadron2,대만 공군 22 비행대,대만 공군 제22비행대,편대 번호·도색 보존
+714,d9_review_1818_roc_f-16a_mlu,aircraft_names,d9_review_1818_roc_f-16a_mlu,squadron3,대만 공군 23 비행대,대만 공군 제23비행대,편대 번호·도색 보존
+714,d9_review_1818_roc_f-16a_mlu,aircraft_names,d9_review_1818_roc_f-16a_mlu,squadron4,대만 공군 17 비행대,대만 공군 제17비행대,편대 번호·도색 보존
+714,d9_review_1818_roc_f-16a_mlu,aircraft_names,d9_review_1818_roc_f-16a_mlu,squadron5,대만 공군 26 비행대,대만 공군 제26비행대,편대 번호·도색 보존
+714,d9_review_1818_roc_f-16a_mlu,aircraft_names,d9_review_1818_roc_f-16a_mlu,squadron6,대만 공군 27 비행대,대만 공군 제27비행대,편대 번호·도색 보존
+714,d9_review_1818_roc_f-16a_mlu,aircraft_names,d9_review_1818_roc_f-16a_mlu,squadron7,대만 공군 12 비행대,대만 공군 제12비행대,편대 번호·도색 보존
+715,d9_review_1819_roc_f-16a_mlu_2007,aircraft_names,d9_review_1819_roc_f-16a_mlu_2007,defaultdescription,,대만 공군의 단좌 F-16A 블록 20 가운데 2007년 구성을 반영한 후기형이다.,공급판 영문 설명 및 통합 기종·편대 대조
+715,d9_review_1819_roc_f-16a_mlu_2007,aircraft_names,d9_review_1819_roc_f-16a_mlu_2007,squadron1,대만 공군 21 비행대,대만 공군 제21비행대,편대 번호·도색 보존
+715,d9_review_1819_roc_f-16a_mlu_2007,aircraft_names,d9_review_1819_roc_f-16a_mlu_2007,squadron2,대만 공군 22 비행대,대만 공군 제22비행대,편대 번호·도색 보존
+715,d9_review_1819_roc_f-16a_mlu_2007,aircraft_names,d9_review_1819_roc_f-16a_mlu_2007,squadron3,대만 공군 23 비행대,대만 공군 제23비행대,편대 번호·도색 보존
+715,d9_review_1819_roc_f-16a_mlu_2007,aircraft_names,d9_review_1819_roc_f-16a_mlu_2007,squadron4,대만 공군 17 비행대,대만 공군 제17비행대,편대 번호·도색 보존
+715,d9_review_1819_roc_f-16a_mlu_2007,aircraft_names,d9_review_1819_roc_f-16a_mlu_2007,squadron5,대만 공군 26 비행대,대만 공군 제26비행대,편대 번호·도색 보존
+715,d9_review_1819_roc_f-16a_mlu_2007,aircraft_names,d9_review_1819_roc_f-16a_mlu_2007,squadron6,대만 공군 27 비행대,대만 공군 제27비행대,편대 번호·도색 보존
+715,d9_review_1819_roc_f-16a_mlu_2007,aircraft_names,d9_review_1819_roc_f-16a_mlu_2007,squadron7,대만 공군 12 비행대,대만 공군 제12비행대,편대 번호·도색 보존
+716,d9_review_1820_roc_f-16b_mlu,aircraft_names,d9_review_1820_roc_f-16b_mlu,defaultdescription,,대만 공군의 복좌 F-16B 블록 20 초기형이다. 앞뒤로 조종석을 배치한 형식이다.,공급판 영문 설명 및 통합 기종·편대 대조
+716,d9_review_1820_roc_f-16b_mlu,aircraft_names,d9_review_1820_roc_f-16b_mlu,squadron1,대만 공군 21 비행대,대만 공군 제21비행대,편대 번호·도색 보존
+716,d9_review_1820_roc_f-16b_mlu,aircraft_names,d9_review_1820_roc_f-16b_mlu,squadron2,대만 공군 22 비행대,대만 공군 제22비행대,편대 번호·도색 보존
+716,d9_review_1820_roc_f-16b_mlu,aircraft_names,d9_review_1820_roc_f-16b_mlu,squadron3,대만 공군 23 비행대,대만 공군 제23비행대,편대 번호·도색 보존
+716,d9_review_1820_roc_f-16b_mlu,aircraft_names,d9_review_1820_roc_f-16b_mlu,squadron4,대만 공군 17 비행대,대만 공군 제17비행대,편대 번호·도색 보존
+716,d9_review_1820_roc_f-16b_mlu,aircraft_names,d9_review_1820_roc_f-16b_mlu,squadron5,대만 공군 26 비행대,대만 공군 제26비행대,편대 번호·도색 보존
+716,d9_review_1820_roc_f-16b_mlu,aircraft_names,d9_review_1820_roc_f-16b_mlu,squadron6,대만 공군 27 비행대,대만 공군 제27비행대,편대 번호·도색 보존
+716,d9_review_1820_roc_f-16b_mlu,aircraft_names,d9_review_1820_roc_f-16b_mlu,squadron7,대만 공군 12 비행대,대만 공군 제12비행대,편대 번호·도색 보존
+717,d9_review_1821_roc_f-16b_mlu_2007,aircraft_names,d9_review_1821_roc_f-16b_mlu_2007,defaultdescription,,대만 공군의 복좌 F-16B 블록 20 후기형이다. 공급 모드가 2007년 구성으로 구분한 기체다.,공급판 영문 설명 및 통합 기종·편대 대조
+717,d9_review_1821_roc_f-16b_mlu_2007,aircraft_names,d9_review_1821_roc_f-16b_mlu_2007,squadron1,대만 공군 21 비행대,대만 공군 제21비행대,편대 번호·도색 보존
+717,d9_review_1821_roc_f-16b_mlu_2007,aircraft_names,d9_review_1821_roc_f-16b_mlu_2007,squadron2,대만 공군 22 비행대,대만 공군 제22비행대,편대 번호·도색 보존
+717,d9_review_1821_roc_f-16b_mlu_2007,aircraft_names,d9_review_1821_roc_f-16b_mlu_2007,squadron3,대만 공군 23 비행대,대만 공군 제23비행대,편대 번호·도색 보존
+717,d9_review_1821_roc_f-16b_mlu_2007,aircraft_names,d9_review_1821_roc_f-16b_mlu_2007,squadron4,대만 공군 17 비행대,대만 공군 제17비행대,편대 번호·도색 보존
+717,d9_review_1821_roc_f-16b_mlu_2007,aircraft_names,d9_review_1821_roc_f-16b_mlu_2007,squadron5,대만 공군 26 비행대,대만 공군 제26비행대,편대 번호·도색 보존
+717,d9_review_1821_roc_f-16b_mlu_2007,aircraft_names,d9_review_1821_roc_f-16b_mlu_2007,squadron6,대만 공군 27 비행대,대만 공군 제27비행대,편대 번호·도색 보존
+717,d9_review_1821_roc_f-16b_mlu_2007,aircraft_names,d9_review_1821_roc_f-16b_mlu_2007,squadron7,대만 공군 12 비행대,대만 공군 제12비행대,편대 번호·도색 보존
+718,d9_review_1822_roc_f-16v,aircraft_names,d9_review_1822_roc_f-16v,defaultdescription,,대만 공군의 기존 단좌 기체를 F-16V 사양으로 개량한 형식이다. 도감에서 신조 블록 70과 별도로 선택한다.,공급판 영문 설명 및 통합 기종·편대 대조
+718,d9_review_1822_roc_f-16v,aircraft_names,d9_review_1822_roc_f-16v,squadron1,대만 공군 21 비행대,대만 공군 제21비행대,편대 번호·도색 보존
+718,d9_review_1822_roc_f-16v,aircraft_names,d9_review_1822_roc_f-16v,squadron2,대만 공군 22 비행대,대만 공군 제22비행대,편대 번호·도색 보존
+718,d9_review_1822_roc_f-16v,aircraft_names,d9_review_1822_roc_f-16v,squadron3,대만 공군 23 비행대,대만 공군 제23비행대,편대 번호·도색 보존
+718,d9_review_1822_roc_f-16v,aircraft_names,d9_review_1822_roc_f-16v,squadron4,대만 공군 17 비행대,대만 공군 제17비행대,편대 번호·도색 보존
+718,d9_review_1822_roc_f-16v,aircraft_names,d9_review_1822_roc_f-16v,squadron5,대만 공군 26 비행대,대만 공군 제26비행대,편대 번호·도색 보존
+718,d9_review_1822_roc_f-16v,aircraft_names,d9_review_1822_roc_f-16v,squadron6,대만 공군 27 비행대,대만 공군 제27비행대,편대 번호·도색 보존
+718,d9_review_1822_roc_f-16v,aircraft_names,d9_review_1822_roc_f-16v,squadron7,대만 공군 12 비행대,대만 공군 제12비행대,편대 번호·도색 보존
+719,d9_review_1823_roc_f-16v_noslep,aircraft_names,d9_review_1823_roc_f-16v_noslep,defaultdescription,,대만 공군의 신조 단좌 F-16C 블록 70이다. 제7전술전투비행단 소속 비행대 도색 세 가지가 들어 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+719,d9_review_1823_roc_f-16v_noslep,aircraft_names,d9_review_1823_roc_f-16v_noslep,squadron1,대만 공군 제7전술전투비행단 44 비행대 도색,대만 공군 제7전술전투비행단 제44비행대 도색,편대 번호·도색 보존
+719,d9_review_1823_roc_f-16v_noslep,aircraft_names,d9_review_1823_roc_f-16v_noslep,squadron2,대만 공군 제7전술전투비행단 45 비행대 도색,대만 공군 제7전술전투비행단 제45비행대 도색,편대 번호·도색 보존
+719,d9_review_1823_roc_f-16v_noslep,aircraft_names,d9_review_1823_roc_f-16v_noslep,squadron3,대만 공군 제7전술전투비행단 46 비행대 도색,대만 공군 제7전술전투비행단 제46비행대 도색,편대 번호·도색 보존
+720,d9_review_1824_roc_f-16v_twoseat,aircraft_names,d9_review_1824_roc_f-16v_twoseat,defaultdescription,,대만 공군의 복좌 F-16V 개량형이다. 승무원 두 명이 탑승하며 게임에는 일곱 비행대가 등록되어 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+720,d9_review_1824_roc_f-16v_twoseat,aircraft_names,d9_review_1824_roc_f-16v_twoseat,squadron1,대만 공군 21 비행대,대만 공군 제21비행대,편대 번호·도색 보존
+720,d9_review_1824_roc_f-16v_twoseat,aircraft_names,d9_review_1824_roc_f-16v_twoseat,squadron2,대만 공군 22 비행대,대만 공군 제22비행대,편대 번호·도색 보존
+720,d9_review_1824_roc_f-16v_twoseat,aircraft_names,d9_review_1824_roc_f-16v_twoseat,squadron3,대만 공군 23 비행대,대만 공군 제23비행대,편대 번호·도색 보존
+720,d9_review_1824_roc_f-16v_twoseat,aircraft_names,d9_review_1824_roc_f-16v_twoseat,squadron4,대만 공군 17 비행대,대만 공군 제17비행대,편대 번호·도색 보존
+720,d9_review_1824_roc_f-16v_twoseat,aircraft_names,d9_review_1824_roc_f-16v_twoseat,squadron5,대만 공군 26 비행대,대만 공군 제26비행대,편대 번호·도색 보존
+720,d9_review_1824_roc_f-16v_twoseat,aircraft_names,d9_review_1824_roc_f-16v_twoseat,squadron6,대만 공군 27 비행대,대만 공군 제27비행대,편대 번호·도색 보존
+720,d9_review_1824_roc_f-16v_twoseat,aircraft_names,d9_review_1824_roc_f-16v_twoseat,squadron7,대만 공군 12 비행대,대만 공군 제12비행대,편대 번호·도색 보존
+721,d9_review_1825_roc_f-16v_twoseat_new,aircraft_names,d9_review_1825_roc_f-16v_twoseat_new,defaultdescription,,대만 공군의 신조 복좌 F-16D 블록 70이다. 제7전술전투비행단 소속으로 편성한다.,공급판 영문 설명 및 통합 기종·편대 대조
+722,d9_review_1826_roc_idf,aircraft_names,d9_review_1826_roc_idf,defaultdescription,,대만 공군의 F-CK-1A 징궈다. 대만이 개발한 쌍발 다목적 전투기의 단좌형이다.,공급판 영문 설명 및 통합 기종·편대 대조
+722,d9_review_1826_roc_idf,aircraft_names,d9_review_1826_roc_idf,squadron1,대만 공군 1 비행대,대만 공군 제1비행대,편대 번호·도색 보존
+722,d9_review_1826_roc_idf,aircraft_names,d9_review_1826_roc_idf,squadron2,대만 공군 3 비행대,대만 공군 제3비행대,편대 번호·도색 보존
+722,d9_review_1826_roc_idf,aircraft_names,d9_review_1826_roc_idf,squadron3,대만 공군 9 비행대,대만 공군 제9비행대,편대 번호·도색 보존
+722,d9_review_1826_roc_idf,aircraft_names,d9_review_1826_roc_idf,squadron4,대만 공군 7 비행대,대만 공군 제7비행대,편대 번호·도색 보존
+722,d9_review_1826_roc_idf,aircraft_names,d9_review_1826_roc_idf,squadron5,대만 공군 8 비행대,대만 공군 제8비행대,편대 번호·도색 보존
+722,d9_review_1826_roc_idf,aircraft_names,d9_review_1826_roc_idf,squadron6,대만 공군 28 비행대,대만 공군 제28비행대,편대 번호·도색 보존
+723,d9_review_1827_roc_idf_twoseat,aircraft_names,d9_review_1827_roc_idf_twoseat,defaultdescription,,대만 공군의 F-CK-1B 징궈는 좌석 두 개를 앞뒤로 배치한 복좌형이다. 게임에는 여섯 비행대가 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+723,d9_review_1827_roc_idf_twoseat,aircraft_names,d9_review_1827_roc_idf_twoseat,squadron1,대만 공군 1 비행대,대만 공군 제1비행대,편대 번호·도색 보존
+723,d9_review_1827_roc_idf_twoseat,aircraft_names,d9_review_1827_roc_idf_twoseat,squadron2,대만 공군 3 비행대,대만 공군 제3비행대,편대 번호·도색 보존
+723,d9_review_1827_roc_idf_twoseat,aircraft_names,d9_review_1827_roc_idf_twoseat,squadron3,대만 공군 9 비행대,대만 공군 제9비행대,편대 번호·도색 보존
+723,d9_review_1827_roc_idf_twoseat,aircraft_names,d9_review_1827_roc_idf_twoseat,squadron4,대만 공군 7 비행대,대만 공군 제7비행대,편대 번호·도색 보존
+723,d9_review_1827_roc_idf_twoseat,aircraft_names,d9_review_1827_roc_idf_twoseat,squadron5,대만 공군 8 비행대,대만 공군 제8비행대,편대 번호·도색 보존
+723,d9_review_1827_roc_idf_twoseat,aircraft_names,d9_review_1827_roc_idf_twoseat,squadron6,대만 공군 28 비행대,대만 공군 제28비행대,편대 번호·도색 보존
+724,d9_review_1829_roc_mh_md500,aircraft_names,d9_review_1829_roc_mh_md500,defaultdescription,,대만 해군이 운용하는 MD 500 디펜더의 경량 대잠헬기 형식이다.,공급판 영문 설명 및 통합 기종·편대 대조
+725,d9_review_1830_roc_p3c,aircraft_names,d9_review_1830_roc_p3c,defaultdescription,,대만 공군의 P-3C 오라이언 해상초계기다. 해군과 협력해 해상 감시를 맡으며 기체번호별 편성이 등록되어 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+726,d9_review_1833_roc_sh_s70c,aircraft_names,d9_review_1833_roc_sh_s70c,defaultdescription,,대만 해군의 S-70C(M)-2 썬더호크 II다. 함상 대잠 초계에 쓰는 S-70 계열 헬기다.,공급판 영문 설명 및 통합 기종·편대 대조
+727,d9_review_1834_roc_tbe5_trainer,aircraft_names,d9_review_1834_roc_tbe5_trainer,defaultdescription,,대만의 T-5 브레이브 이글은 복좌 징궈 계열에서 파생된 고등훈련기다. 게임에는 초기 훈련대와 비행훈련부대가 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+728,d9_review_1835_rok_f-50_ph,aircraft_names,d9_review_1835_rok_f-50_ph,defaultdescription,,필리핀 공군 제6비행대의 FA-50PH다. 한국항공우주산업의 FA-50 계열을 기반으로 한 경전투기다.,공급판 영문 설명 및 통합 기종·편대 대조
+728,d9_review_1835_rok_f-50_ph,aircraft_names,d9_review_1835_rok_f-50_ph,squadron1,필리핀 공군 6 비행대,필리핀 공군 제6비행대,편대 번호·도색 보존
+729,d9_review_1836_rok_f15k,aircraft_names,d9_review_1836_rok_f15k,defaultdescription,,대한민국 공군의 F-15K 슬램 이글이다. 게임에서는 한국 공군 소속 F-15K 편대로 등장한다.,확인된 대표명·편대·분류로 작성
+730,d9_review_1837_rok_f35a,aircraft_names,d9_review_1837_rok_f35a,defaultdescription,,대한민국 공군이 운용하는 F-35A 라이트닝 II 전투기다.,확인된 대표명·편대·분류로 작성
+731,d9_review_1838_rok_f4e,aircraft_names,d9_review_1838_rok_f4e,defaultdescription,,대한민국 공군 소속 F-4E 팬텀 II 전투기다.,확인된 대표명·편대·분류로 작성
+732,d9_review_1839_rok_f5e,aircraft_names,d9_review_1839_rok_f5e,defaultdescription,,대한민국 공군의 F-5E 타이거 II 경전투기다.,확인된 대표명·편대·분류로 작성
+733,d9_review_183_fr_ss_agosta_89,vessel_names,d9_review_183_fr_ss_agosta_89,defaultdescription,,프랑스 해군 아고스타급 초계잠수함이다. 게임에는 S620부터 S623까지 네 척이 등록되어 있다.,확인된 대표명·편대·분류로 작성
+733,d9_review_183_fr_ss_agosta_89,vessel_names,d9_review_183_fr_ss_agosta_89,default,Agosta급,아고스타급,공급판 함급명·세부 형식
+733,d9_review_183_fr_ss_agosta_89,unit_class_names,displayclassnames,d9_review_183_fr_ss_agosta_89,Agosta급,아고스타급,도감 함급 표기 일치
+733,d9_review_183_fr_ss_agosta_89,vessel_names,d9_review_183_fr_ss_agosta_89,type,"SS,Patrol Submarine","SS,초계잠수함",함종 코드와 한글 분류
+733,d9_review_183_fr_ss_agosta_89,vessel_names,d9_review_183_fr_ss_agosta_89,variant1,"S620 Agosta,Agosta","S620 아고스타,아고스타",원본 함명과 함번·단축명
+733,d9_review_183_fr_ss_agosta_89,vessel_names,d9_review_183_fr_ss_agosta_89,variant2,"S621 Bévéziers,Bévéziers","S621 베베지에,베베지에",원본 함명과 함번·단축명
+733,d9_review_183_fr_ss_agosta_89,vessel_names,d9_review_183_fr_ss_agosta_89,variant3,"S622 La Praya,La Praya","S622 라 프라야,라 프라야",원본 함명과 함번·단축명
+733,d9_review_183_fr_ss_agosta_89,vessel_names,d9_review_183_fr_ss_agosta_89,variant4,"S623 Ouessant,Ouessant","S623 우에상,우에상",원본 함명과 함번·단축명
+734,d9_review_1840_rok_fa50,aircraft_names,d9_review_1840_rok_fa50,defaultdescription,,대한민국 공군 소속으로 편성하는 FA-50 경전투기다. 필리핀의 FA-50PH와 별도 유닛이다.,확인된 대표명·편대·분류로 작성
+735,d9_review_1841_rok_kf16,aircraft_names,d9_review_1841_rok_kf16,defaultdescription,,대한민국 공군 소속으로 편성하는 KF-16 전투기다.,확인된 대표명·편대·분류로 작성
+736,d9_review_1842_rok_kf21,aircraft_names,d9_review_1842_rok_kf21,defaultdescription,,대한민국 공군의 KF-21 보라매 전투기다. 도감에는 한국 공군 편대로 등록되어 있다.,확인된 대표명·편대·분류로 작성
+737,d9_review_1843_rok_kuh1,aircraft_names,d9_review_1843_rok_kuh1,defaultdescription,,대한민국 육군의 KUH-1 수리온이다. 병력과 물자 수송에 쓰이는 기동헬기다.,공급판 영문 설명 및 통합 기종·편대 대조
+738,d9_review_1844_rok_mh60,aircraft_names,d9_review_1844_rok_mh60,defaultdescription,,대한민국 해군이 운용하는 MH-60R 시호크 해상작전헬기다.,공급판 영문 설명 및 통합 기종·편대 대조
+739,d9_review_1845_rok_mk99,aircraft_names,d9_review_1845_rok_mk99,defaultdescription,,대한민국 해군의 시 링스 Mk.99 함재헬기다. 제627비행대와 제629비행대가 들어 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+739,d9_review_1845_rok_mk99,aircraft_names,d9_review_1845_rok_mk99,squadron1,대한민국 해군 627 비행대,대한민국 해군 제627비행대,편대 번호·도색 보존
+739,d9_review_1845_rok_mk99,aircraft_names,d9_review_1845_rok_mk99,squadron2,대한민국 해군 629 비행대,대한민국 해군 제629비행대,편대 번호·도색 보존
+740,d9_review_1846_rok_mk99_a,aircraft_names,d9_review_1846_rok_mk99_a,defaultdescription,,대한민국 해군 시 링스 Mk.99의 개량형 Mk.99A다. 제627비행대와 제629비행대 편성으로 등장한다.,공급판 영문 설명 및 통합 기종·편대 대조
+740,d9_review_1846_rok_mk99_a,aircraft_names,d9_review_1846_rok_mk99_a,squadron1,대한민국 해군 627 비행대,대한민국 해군 제627비행대,편대 번호·도색 보존
+740,d9_review_1846_rok_mk99_a,aircraft_names,d9_review_1846_rok_mk99_a,squadron2,대한민국 해군 629 비행대,대한민국 해군 제629비행대,편대 번호·도색 보존
+741,d9_review_1847_rok_p-3c,aircraft_names,d9_review_1847_rok_p-3c,defaultdescription,,대한민국 해군의 P-3C 오라이언 해상초계기다.,확인된 대표명·편대·분류로 작성
+742,d9_review_1848_rok_t-50_idn,aircraft_names,d9_review_1848_rok_t-50_idn,defaultdescription,,인도네시아 공군 제15비행대의 T-50i 골든이글이다. 한국의 T-50 계열을 도입한 고등훈련기다.,공급판 영문 설명 및 통합 기종·편대 대조
+742,d9_review_1848_rok_t-50_idn,aircraft_names,d9_review_1848_rok_t-50_idn,squadron1,인도네시아 공군 15 비행대,인도네시아 공군 제15비행대,편대 번호·도색 보존
+743,d9_review_1849_rok_uh60,aircraft_names,d9_review_1849_rok_uh60,defaultdescription,,대한민국 육군의 UH-60P 블랙호크 기동헬기다.,공급판 영문 설명 및 통합 기종·편대 대조
+744,d9_review_1850_rs_a330_mrtt,aircraft_names,d9_review_1850_rs_a330_mrtt,defaultdescription,,사우디아라비아 공군이 운용하는 A330 MRTT다. 민간 A330을 바탕으로 만든 공중급유·수송기다.,공급판 영문 설명 및 통합 기종·편대 대조
+745,d9_review_1851_rsaf_f-15c,aircraft_names,d9_review_1851_rsaf_f-15c,defaultdescription,,사우디아라비아 공군의 F-15C 이글이다. 게임에는 제5비행대와 제13비행대가 등록되어 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+746,d9_review_1857_schiebel_s100_early,aircraft_names,d9_review_1857_schiebel_s100_early,defaultdescription,,독일 해군의 S-100 캠콥터 함상 시험형이다. 게임에서는 전시 연구로 도입하는 무인 회전익기다.,확인된 대표명·편대·분류로 작성
+747,d9_review_1858_se_jas-39,aircraft_names,d9_review_1858_se_jas-39,defaultdescription,,스웨덴 공군 소속 JAS 39C 그리펜이다. 이 항목은 MS20 사양의 기체를 다룬다.,공급판 영문 설명 및 통합 기종·편대 대조
+748,d9_review_1859_sing_a330_mrtt,aircraft_names,d9_review_1859_sing_a330_mrtt,defaultdescription,,싱가포르 공군의 A330 MRTT 공중급유·수송기다. 광동체 여객기 A330을 기반으로 한다.,공급판 영문 설명 및 통합 기종·편대 대조
+749,d9_review_185_fr_ssbn_redoutable,vessel_names,d9_review_185_fr_ssbn_redoutable,defaultdescription,,프랑스 해군 르 루두타블급 탄도미사일 잠수함의 M20형이다. 게임에는 르 루두타블을 포함해 다섯 척이 들어 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+749,d9_review_185_fr_ssbn_redoutable,vessel_names,d9_review_185_fr_ssbn_redoutable,default,Le Redoutable급 (M20),르 루두타블급 (M20),공급판 함급명·세부 형식
+749,d9_review_185_fr_ssbn_redoutable,unit_class_names,displayclassnames,d9_review_185_fr_ssbn_redoutable,Le Redoutable급 (M20),르 루두타블급 (M20),도감 함급 표기 일치
+749,d9_review_185_fr_ssbn_redoutable,vessel_names,d9_review_185_fr_ssbn_redoutable,type,"SSBN,Ballistic Missile Submarine","SSBN,탄도미사일 잠수함",함종 코드와 한글 분류
+749,d9_review_185_fr_ssbn_redoutable,vessel_names,d9_review_185_fr_ssbn_redoutable,variant1,"Le Redoutable S611,Le Redoutable","르 루두타블 S611,르 루두타블",원본 함명과 함번·단축명
+749,d9_review_185_fr_ssbn_redoutable,vessel_names,d9_review_185_fr_ssbn_redoutable,variant2,"Le Terrible S612,Le Terrible","르 테리블 S612,르 테리블",원본 함명과 함번·단축명
+749,d9_review_185_fr_ssbn_redoutable,vessel_names,d9_review_185_fr_ssbn_redoutable,variant3,"Le Foudroyant S610,Le Foudroyant","르 푸드루아양 S610,르 푸드루아양",원본 함명과 함번·단축명
+749,d9_review_185_fr_ssbn_redoutable,vessel_names,d9_review_185_fr_ssbn_redoutable,variant4,"L'Indomptable S613,L'Indomptable","랭동타블 S613,랭동타블",원본 함명과 함번·단축명
+749,d9_review_185_fr_ssbn_redoutable,vessel_names,d9_review_185_fr_ssbn_redoutable,variant5,"Le Tonnant S614,Le Tonnant","르 토낭 S614,르 토낭",원본 함명과 함번·단축명
+750,d9_review_1860_sov_be12,aircraft_names,d9_review_1860_sov_be12,defaultdescription,,소련 해군의 Be-12 차이카 해상초계기다. 게임에서는 베트남 해군형과 별도로 편성한다.,확인된 대표명·편대·분류로 작성

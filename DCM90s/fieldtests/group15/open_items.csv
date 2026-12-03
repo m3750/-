@@ -1,0 +1,161 @@
+﻿순번,설치ID,항목,상태,대상,후속 대조
+701,d9_review_1799_rnaf_f-16am,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1799_rnaf_f-16am.png,인게임 도감 표시 확인
+701,d9_review_1799_rnaf_f-16am,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1799_rnaf_f-16am_1.png
+702,d9_review_1800_rnn_ah-12a,재질,선언 경로 사본 대기,asm_pylons.material / asm_pylons.ini,3410241885/aircraft/gre_ab212/asm_pylons.ini | 3455404959/aircraft/Retired/idn_wasp/asm_pylons.ini | 3455404959/aircraft/Retired/rnzn_wasp/asm_pylons.ini | 3455404959/aircraft/ran_scout/asm_pylons.ini | 3491248180/aircraft/rn_wasp/asm_pylons.ini | 3505420313/aircraft/mm_ab212/asm_pylons.ini | 3574957049/aircraft/ran_wasp/asm_pylons.ini | 3630495619/aircraft/spa_ab212/asm_pylons.ini | 3657177519/aircraft/rn_wasp/asm_pylons.ini
+704,d9_review_1804_rnzaf_a-4_kahu,설치파일,없음,aircraft/rnzaf_a-4_kahu/textures/rnzaf_a-4_kahu_albedo.png,설치본 대조
+704,d9_review_1804_rnzaf_a-4_kahu,설치파일,없음,aircraft/rnzaf_a-4_kahu/textures/rnzaf_a-4_kahu_normal.png,설치본 대조
+704,d9_review_1804_rnzaf_a-4_kahu,설치파일,없음,aircraft/rnzaf_a-4_kahu/textures/rnzaf_a-4_kahu_specsmooth.png,설치본 대조
+704,d9_review_1804_rnzaf_a-4_kahu,설치파일,없음,weapons/usn_lau7_adu299/usn_lau7_adu299_green_nm.png,설치본 대조
+704,d9_review_1804_rnzaf_a-4_kahu,설치파일,없음,weapons/usn_lau7_adu299/usn_lau7_adu299_green_spec.png,설치본 대조
+704,d9_review_1804_rnzaf_a-4_kahu,설치파일,없음,weapons/usn_lau7_adu299/usn_lau7_adu299_green_tx.png,설치본 대조
+704,d9_review_1804_rnzaf_a-4_kahu,텍스처,PC 검사에서 누락 · 원본 PNG 실물 대기,aircraft/rnzaf_a-4k/rnzaf_a-4_kahu_mat.ini/_maintex / aircraft/rnzaf_a-4_kahu/textures/rnzaf_a-4_kahu_albedo.png,3455404959/aircraft/rnzaf_a-4_kahu/Textures/rnzaf_a-4_kahu_albedo.png | 3802137932/aircraft/rnzaf_a-4_kahu/Textures/rnzaf_a-4_kahu_albedo.png / 3455404959/aircraft/rnzaf_a-4k/rnzaf_a-4_kahu_mat.ini 74959be5efac4d65d012ad6d6e2258b0580515dd062d1f7f144bbf987647a67a | 3802137932/aircraft/rnzaf_a-4k/rnzaf_a-4_kahu_mat.ini 74959be5efac4d65d012ad6d6e2258b0580515dd062d1f7f144bbf987647a67a
+704,d9_review_1804_rnzaf_a-4_kahu,텍스처,PC 검사에서 누락 · 원본 PNG 실물 대기,aircraft/rnzaf_a-4k/rnzaf_a-4_kahu_mat.ini/_spectex / aircraft/rnzaf_a-4_kahu/textures/rnzaf_a-4_kahu_specsmooth.png,3455404959/aircraft/rnzaf_a-4_kahu/Textures/rnzaf_a-4_kahu_specsmooth.png | 3802137932/aircraft/rnzaf_a-4_kahu/Textures/rnzaf_a-4_kahu_specsmooth.png / 3455404959/aircraft/rnzaf_a-4k/rnzaf_a-4_kahu_mat.ini 74959be5efac4d65d012ad6d6e2258b0580515dd062d1f7f144bbf987647a67a | 3802137932/aircraft/rnzaf_a-4k/rnzaf_a-4_kahu_mat.ini 74959be5efac4d65d012ad6d6e2258b0580515dd062d1f7f144bbf987647a67a
+704,d9_review_1804_rnzaf_a-4_kahu,텍스처,PC 검사에서 누락 · 원본 PNG 실물 대기,aircraft/rnzaf_a-4k/rnzaf_a-4_kahu_mat.ini/_bumpmap / aircraft/rnzaf_a-4_kahu/textures/rnzaf_a-4_kahu_normal.png,3455404959/aircraft/rnzaf_a-4_kahu/Textures/rnzaf_a-4_kahu_normal.png | 3802137932/aircraft/rnzaf_a-4_kahu/Textures/rnzaf_a-4_kahu_normal.png / 3455404959/aircraft/rnzaf_a-4k/rnzaf_a-4_kahu_mat.ini 74959be5efac4d65d012ad6d6e2258b0580515dd062d1f7f144bbf987647a67a | 3802137932/aircraft/rnzaf_a-4k/rnzaf_a-4_kahu_mat.ini 74959be5efac4d65d012ad6d6e2258b0580515dd062d1f7f144bbf987647a67a
+704,d9_review_1804_rnzaf_a-4_kahu,텍스처,PC 검사에서 누락 · 원본 PNG 실물 대기,weapons/usn_lau7_adu299/usn_lau7_adu299_green_mat.ini/_maintex / weapons/usn_lau7_adu299/usn_lau7_adu299_green_tx.png,3455404959/weapons/usn_lau7_adu299/usn_lau7_adu299_green_tx.png | 3574957049/weapons/usn_lau7_adu299/usn_lau7_adu299_green_tx.png | 3802137932/weapons/usn_lau7_adu299/usn_lau7_adu299_green_tx.png / 3455404959/weapons/usn_lau7_adu299/usn_lau7_adu299_green_mat.ini 96a4e1b20a02807a5da78668033db0b8b5babf2854919a6c03f220efe7f5f921 | 3574957049/weapons/usn_lau7_adu299/usn_lau7_adu299_green_mat.ini 96a4e1b20a02807a5da78668033db0b8b5babf2854919a6c03f220efe7f5f921 | 3802137932/weapons/usn_lau7_adu299/usn_lau7_adu299_green_mat.ini 96a4e1b20a02807a5da78668033db0b8b5babf2854919a6c03f220efe7f5f921
+704,d9_review_1804_rnzaf_a-4_kahu,텍스처,PC 검사에서 누락 · 원본 PNG 실물 대기,weapons/usn_lau7_adu299/usn_lau7_adu299_green_mat.ini/_spectex / weapons/usn_lau7_adu299/usn_lau7_adu299_green_spec.png,3455404959/weapons/usn_lau7_adu299/usn_lau7_adu299_green_spec.png | 3574957049/weapons/usn_lau7_adu299/usn_lau7_adu299_green_spec.png | 3802137932/weapons/usn_lau7_adu299/usn_lau7_adu299_green_spec.png / 3455404959/weapons/usn_lau7_adu299/usn_lau7_adu299_green_mat.ini 96a4e1b20a02807a5da78668033db0b8b5babf2854919a6c03f220efe7f5f921 | 3574957049/weapons/usn_lau7_adu299/usn_lau7_adu299_green_mat.ini 96a4e1b20a02807a5da78668033db0b8b5babf2854919a6c03f220efe7f5f921 | 3802137932/weapons/usn_lau7_adu299/usn_lau7_adu299_green_mat.ini 96a4e1b20a02807a5da78668033db0b8b5babf2854919a6c03f220efe7f5f921
+704,d9_review_1804_rnzaf_a-4_kahu,텍스처,PC 검사에서 누락 · 원본 PNG 실물 대기,weapons/usn_lau7_adu299/usn_lau7_adu299_green_mat.ini/_bumpmap / weapons/usn_lau7_adu299/usn_lau7_adu299_green_nm.png,3455404959/weapons/usn_lau7_adu299/usn_lau7_adu299_green_nm.png | 3574957049/weapons/usn_lau7_adu299/usn_lau7_adu299_green_nm.png | 3802137932/weapons/usn_lau7_adu299/usn_lau7_adu299_green_nm.png / 3455404959/weapons/usn_lau7_adu299/usn_lau7_adu299_green_mat.ini 96a4e1b20a02807a5da78668033db0b8b5babf2854919a6c03f220efe7f5f921 | 3574957049/weapons/usn_lau7_adu299/usn_lau7_adu299_green_mat.ini 96a4e1b20a02807a5da78668033db0b8b5babf2854919a6c03f220efe7f5f921 | 3802137932/weapons/usn_lau7_adu299/usn_lau7_adu299_green_mat.ini 96a4e1b20a02807a5da78668033db0b8b5babf2854919a6c03f220efe7f5f921
+705,d9_review_1806_rnzaf_a-4k,설치파일,없음,aircraft/rnzaf_a-4k/textures/rnzaf_a-4k_albedo.png,설치본 대조
+705,d9_review_1806_rnzaf_a-4k,설치파일,없음,aircraft/rnzaf_a-4k/textures/rnzaf_a-4k_normal.png,설치본 대조
+705,d9_review_1806_rnzaf_a-4k,설치파일,없음,aircraft/rnzaf_a-4k/textures/rnzaf_a-4k_specsmooth.png,설치본 대조
+705,d9_review_1806_rnzaf_a-4k,텍스처,PC 검사에서 누락 · 원본 PNG 실물 대기,aircraft/rnzaf_a-4k/rnzaf_a-4k_mat.ini/_maintex / aircraft/rnzaf_a-4k/textures/rnzaf_a-4k_albedo.png,3455404959/aircraft/rnzaf_a-4k/Textures/rnzaf_a-4k_albedo.png | 3802137932/aircraft/rnzaf_a-4k/Textures/rnzaf_a-4k_albedo.png / 3455404959/aircraft/rnzaf_a-4k/rnzaf_a-4k_mat.ini b780df472c645e2291ae74e1197ea66f744c75fc1f4701c679915c5ec575602c | 3802137932/aircraft/rnzaf_a-4k/rnzaf_a-4k_mat.ini b780df472c645e2291ae74e1197ea66f744c75fc1f4701c679915c5ec575602c
+705,d9_review_1806_rnzaf_a-4k,텍스처,PC 검사에서 누락 · 원본 PNG 실물 대기,aircraft/rnzaf_a-4k/rnzaf_a-4k_mat.ini/_spectex / aircraft/rnzaf_a-4k/textures/rnzaf_a-4k_specsmooth.png,3455404959/aircraft/rnzaf_a-4k/Textures/rnzaf_a-4k_specsmooth.png | 3802137932/aircraft/rnzaf_a-4k/Textures/rnzaf_a-4k_specsmooth.png / 3455404959/aircraft/rnzaf_a-4k/rnzaf_a-4k_mat.ini b780df472c645e2291ae74e1197ea66f744c75fc1f4701c679915c5ec575602c | 3802137932/aircraft/rnzaf_a-4k/rnzaf_a-4k_mat.ini b780df472c645e2291ae74e1197ea66f744c75fc1f4701c679915c5ec575602c
+705,d9_review_1806_rnzaf_a-4k,텍스처,PC 검사에서 누락 · 원본 PNG 실물 대기,aircraft/rnzaf_a-4k/rnzaf_a-4k_mat.ini/_bumpmap / aircraft/rnzaf_a-4k/textures/rnzaf_a-4k_normal.png,3455404959/aircraft/rnzaf_a-4k/Textures/rnzaf_a-4k_normal.png | 3802137932/aircraft/rnzaf_a-4k/Textures/rnzaf_a-4k_normal.png / 3455404959/aircraft/rnzaf_a-4k/rnzaf_a-4k_mat.ini b780df472c645e2291ae74e1197ea66f744c75fc1f4701c679915c5ec575602c | 3802137932/aircraft/rnzaf_a-4k/rnzaf_a-4k_mat.ini b780df472c645e2291ae74e1197ea66f744c75fc1f4701c679915c5ec575602c
+707,d9_review_1809_rnzaf_p8,텍스처,정확한 텍스처 경로 미확인,aircraft/raaf_p8/upgrade/cockpit_texture_mat.ini/_bumpmap / aircraft/raaf_p8/upgrade/wedge_paint_defaultmaterial_normal.png,다른 경로의 동명 후보 3499239964/aircraft/E7A_Wedgetail/wedge_paint_DefaultMaterial_Normal.png / 3820759806/aircraft/raaf_p8/Upgrade/Cockpit_texture_mat.ini 1f11e0307e2ad05947b31e994d6c74c5036ae8630b28049d3d2bb1ba0490416f
+709,d9_review_1812_roc_ah-1w,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1812_roc_ah-1w.png,인게임 도감 표시 확인
+709,d9_review_1812_roc_ah-1w,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1812_roc_ah-1w_1.png
+710,d9_review_1813_roc_ah-64e,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1813_roc_ah-64e.png,인게임 도감 표시 확인
+710,d9_review_1813_roc_ah-64e,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1813_roc_ah-64e_1.png
+711,d9_review_1815_roc_c-130h,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1815_roc_c-130h.png,인게임 도감 표시 확인
+711,d9_review_1815_roc_c-130h,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1815_roc_c-130h_1.png
+711,d9_review_1815_roc_c-130h,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron2,ui/profiles/d9_review_1815_roc_c-130h_2.png
+712,d9_review_1816_roc_e-2k,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1816_roc_e-2k.png,인게임 도감 표시 확인
+712,d9_review_1816_roc_e-2k,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1816_roc_e-2k_1.png
+712,d9_review_1816_roc_e-2k,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron2,ui/profiles/d9_review_1816_roc_e-2k_2.png
+712,d9_review_1816_roc_e-2k,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron3,ui/profiles/d9_review_1816_roc_e-2k_3.png
+712,d9_review_1816_roc_e-2k,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron4,ui/profiles/d9_review_1816_roc_e-2k_4.png
+712,d9_review_1816_roc_e-2k,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron5,ui/profiles/d9_review_1816_roc_e-2k_5.png
+713,d9_review_1817_roc_ec-130,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1817_roc_ec-130.png,인게임 도감 표시 확인
+713,d9_review_1817_roc_ec-130,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1817_roc_ec-130_1.png
+714,d9_review_1818_roc_f-16a_mlu,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1818_roc_f-16a_mlu.png,인게임 도감 표시 확인
+714,d9_review_1818_roc_f-16a_mlu,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1818_roc_f-16a_mlu_1.png
+714,d9_review_1818_roc_f-16a_mlu,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron2,ui/profiles/d9_review_1818_roc_f-16a_mlu_2.png
+714,d9_review_1818_roc_f-16a_mlu,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron3,ui/profiles/d9_review_1818_roc_f-16a_mlu_3.png
+714,d9_review_1818_roc_f-16a_mlu,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron4,ui/profiles/d9_review_1818_roc_f-16a_mlu_4.png
+714,d9_review_1818_roc_f-16a_mlu,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron5,ui/profiles/d9_review_1818_roc_f-16a_mlu_5.png
+714,d9_review_1818_roc_f-16a_mlu,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron6,ui/profiles/d9_review_1818_roc_f-16a_mlu_6.png
+714,d9_review_1818_roc_f-16a_mlu,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron7,ui/profiles/d9_review_1818_roc_f-16a_mlu_7.png
+715,d9_review_1819_roc_f-16a_mlu_2007,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1819_roc_f-16a_mlu_2007.png,인게임 도감 표시 확인
+715,d9_review_1819_roc_f-16a_mlu_2007,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1819_roc_f-16a_mlu_2007_1.png
+715,d9_review_1819_roc_f-16a_mlu_2007,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron2,ui/profiles/d9_review_1819_roc_f-16a_mlu_2007_2.png
+715,d9_review_1819_roc_f-16a_mlu_2007,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron3,ui/profiles/d9_review_1819_roc_f-16a_mlu_2007_3.png
+715,d9_review_1819_roc_f-16a_mlu_2007,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron4,ui/profiles/d9_review_1819_roc_f-16a_mlu_2007_4.png
+715,d9_review_1819_roc_f-16a_mlu_2007,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron5,ui/profiles/d9_review_1819_roc_f-16a_mlu_2007_5.png
+715,d9_review_1819_roc_f-16a_mlu_2007,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron6,ui/profiles/d9_review_1819_roc_f-16a_mlu_2007_6.png
+715,d9_review_1819_roc_f-16a_mlu_2007,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron7,ui/profiles/d9_review_1819_roc_f-16a_mlu_2007_7.png
+716,d9_review_1820_roc_f-16b_mlu,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1820_roc_f-16b_mlu.png,인게임 도감 표시 확인
+716,d9_review_1820_roc_f-16b_mlu,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1820_roc_f-16b_mlu_1.png
+716,d9_review_1820_roc_f-16b_mlu,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron2,ui/profiles/d9_review_1820_roc_f-16b_mlu_2.png
+716,d9_review_1820_roc_f-16b_mlu,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron3,ui/profiles/d9_review_1820_roc_f-16b_mlu_3.png
+716,d9_review_1820_roc_f-16b_mlu,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron4,ui/profiles/d9_review_1820_roc_f-16b_mlu_4.png
+716,d9_review_1820_roc_f-16b_mlu,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron5,ui/profiles/d9_review_1820_roc_f-16b_mlu_5.png
+716,d9_review_1820_roc_f-16b_mlu,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron6,ui/profiles/d9_review_1820_roc_f-16b_mlu_6.png
+716,d9_review_1820_roc_f-16b_mlu,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron7,ui/profiles/d9_review_1820_roc_f-16b_mlu_7.png
+717,d9_review_1821_roc_f-16b_mlu_2007,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1821_roc_f-16b_mlu_2007.png,인게임 도감 표시 확인
+717,d9_review_1821_roc_f-16b_mlu_2007,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1821_roc_f-16b_mlu_2007_1.png
+717,d9_review_1821_roc_f-16b_mlu_2007,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron2,ui/profiles/d9_review_1821_roc_f-16b_mlu_2007_2.png
+717,d9_review_1821_roc_f-16b_mlu_2007,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron3,ui/profiles/d9_review_1821_roc_f-16b_mlu_2007_3.png
+717,d9_review_1821_roc_f-16b_mlu_2007,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron4,ui/profiles/d9_review_1821_roc_f-16b_mlu_2007_4.png
+717,d9_review_1821_roc_f-16b_mlu_2007,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron5,ui/profiles/d9_review_1821_roc_f-16b_mlu_2007_5.png
+717,d9_review_1821_roc_f-16b_mlu_2007,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron6,ui/profiles/d9_review_1821_roc_f-16b_mlu_2007_6.png
+717,d9_review_1821_roc_f-16b_mlu_2007,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron7,ui/profiles/d9_review_1821_roc_f-16b_mlu_2007_7.png
+718,d9_review_1822_roc_f-16v,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1822_roc_f-16v.png,인게임 도감 표시 확인
+718,d9_review_1822_roc_f-16v,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1822_roc_f-16v_1.png
+718,d9_review_1822_roc_f-16v,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron2,ui/profiles/d9_review_1822_roc_f-16v_2.png
+718,d9_review_1822_roc_f-16v,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron3,ui/profiles/d9_review_1822_roc_f-16v_3.png
+718,d9_review_1822_roc_f-16v,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron4,ui/profiles/d9_review_1822_roc_f-16v_4.png
+718,d9_review_1822_roc_f-16v,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron5,ui/profiles/d9_review_1822_roc_f-16v_5.png
+718,d9_review_1822_roc_f-16v,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron6,ui/profiles/d9_review_1822_roc_f-16v_6.png
+718,d9_review_1822_roc_f-16v,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron7,ui/profiles/d9_review_1822_roc_f-16v_7.png
+719,d9_review_1823_roc_f-16v_noslep,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1823_roc_f-16v_noslep.png,인게임 도감 표시 확인
+719,d9_review_1823_roc_f-16v_noslep,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1823_roc_f-16v_noslep_1.png
+719,d9_review_1823_roc_f-16v_noslep,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron2,ui/profiles/d9_review_1823_roc_f-16v_noslep_2.png
+719,d9_review_1823_roc_f-16v_noslep,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron3,ui/profiles/d9_review_1823_roc_f-16v_noslep_3.png
+720,d9_review_1824_roc_f-16v_twoseat,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1824_roc_f-16v_twoseat.png,인게임 도감 표시 확인
+720,d9_review_1824_roc_f-16v_twoseat,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1824_roc_f-16v_twoseat_1.png
+720,d9_review_1824_roc_f-16v_twoseat,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron2,ui/profiles/d9_review_1824_roc_f-16v_twoseat_2.png
+720,d9_review_1824_roc_f-16v_twoseat,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron3,ui/profiles/d9_review_1824_roc_f-16v_twoseat_3.png
+720,d9_review_1824_roc_f-16v_twoseat,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron4,ui/profiles/d9_review_1824_roc_f-16v_twoseat_4.png
+720,d9_review_1824_roc_f-16v_twoseat,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron5,ui/profiles/d9_review_1824_roc_f-16v_twoseat_5.png
+720,d9_review_1824_roc_f-16v_twoseat,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron6,ui/profiles/d9_review_1824_roc_f-16v_twoseat_6.png
+720,d9_review_1824_roc_f-16v_twoseat,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron7,ui/profiles/d9_review_1824_roc_f-16v_twoseat_7.png
+721,d9_review_1825_roc_f-16v_twoseat_new,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1825_roc_f-16v_twoseat_new.png,인게임 도감 표시 확인
+721,d9_review_1825_roc_f-16v_twoseat_new,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1825_roc_f-16v_twoseat_new_1.png
+722,d9_review_1826_roc_idf,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1826_roc_idf.png,인게임 도감 표시 확인
+722,d9_review_1826_roc_idf,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1826_roc_idf_1.png
+722,d9_review_1826_roc_idf,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron2,ui/profiles/d9_review_1826_roc_idf_2.png
+722,d9_review_1826_roc_idf,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron3,ui/profiles/d9_review_1826_roc_idf_3.png
+722,d9_review_1826_roc_idf,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron4,ui/profiles/d9_review_1826_roc_idf_4.png
+722,d9_review_1826_roc_idf,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron5,ui/profiles/d9_review_1826_roc_idf_5.png
+722,d9_review_1826_roc_idf,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron6,ui/profiles/d9_review_1826_roc_idf_6.png
+723,d9_review_1827_roc_idf_twoseat,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1827_roc_idf_twoseat.png,인게임 도감 표시 확인
+723,d9_review_1827_roc_idf_twoseat,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1827_roc_idf_twoseat_1.png
+723,d9_review_1827_roc_idf_twoseat,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron2,ui/profiles/d9_review_1827_roc_idf_twoseat_2.png
+723,d9_review_1827_roc_idf_twoseat,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron3,ui/profiles/d9_review_1827_roc_idf_twoseat_3.png
+723,d9_review_1827_roc_idf_twoseat,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron4,ui/profiles/d9_review_1827_roc_idf_twoseat_4.png
+723,d9_review_1827_roc_idf_twoseat,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron5,ui/profiles/d9_review_1827_roc_idf_twoseat_5.png
+723,d9_review_1827_roc_idf_twoseat,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron6,ui/profiles/d9_review_1827_roc_idf_twoseat_6.png
+724,d9_review_1829_roc_mh_md500,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1829_roc_mh_md500.png,인게임 도감 표시 확인
+724,d9_review_1829_roc_mh_md500,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1829_roc_mh_md500_1.png
+725,d9_review_1830_roc_p3c,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1830_roc_p3c.png,인게임 도감 표시 확인
+725,d9_review_1830_roc_p3c,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1830_roc_p3c_1.png
+725,d9_review_1830_roc_p3c,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron2,ui/profiles/d9_review_1830_roc_p3c_2.png
+725,d9_review_1830_roc_p3c,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron3,ui/profiles/d9_review_1830_roc_p3c_3.png
+725,d9_review_1830_roc_p3c,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron4,ui/profiles/d9_review_1830_roc_p3c_4.png
+725,d9_review_1830_roc_p3c,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron5,ui/profiles/d9_review_1830_roc_p3c_5.png
+725,d9_review_1830_roc_p3c,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron6,ui/profiles/d9_review_1830_roc_p3c_6.png
+725,d9_review_1830_roc_p3c,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron7,ui/profiles/d9_review_1830_roc_p3c_7.png
+725,d9_review_1830_roc_p3c,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron8,ui/profiles/d9_review_1830_roc_p3c_8.png
+725,d9_review_1830_roc_p3c,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron9,ui/profiles/d9_review_1830_roc_p3c_9.png
+725,d9_review_1830_roc_p3c,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron10,ui/profiles/d9_review_1830_roc_p3c_10.png
+725,d9_review_1830_roc_p3c,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron11,ui/profiles/d9_review_1830_roc_p3c_11.png
+725,d9_review_1830_roc_p3c,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron12,ui/profiles/d9_review_1830_roc_p3c_12.png
+726,d9_review_1833_roc_sh_s70c,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1833_roc_sh_s70c.png,인게임 도감 표시 확인
+726,d9_review_1833_roc_sh_s70c,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1833_roc_sh_s70c_1.png
+727,d9_review_1834_roc_tbe5_trainer,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1834_roc_tbe5_trainer.png,인게임 도감 표시 확인
+727,d9_review_1834_roc_tbe5_trainer,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1834_roc_tbe5_trainer_1.png
+727,d9_review_1834_roc_tbe5_trainer,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron2,ui/profiles/d9_review_1834_roc_tbe5_trainer_2.png
+728,d9_review_1835_rok_f-50_ph,텍스처,정확한 텍스처 경로 미확인,assets/models/vechicle/aircraft/f-50/textures/usaf_f-5a_mat.ini/_spectex / aircraft/usaf_f-5a/usaf_f-5a_spec.png, / 3752415457/assets/models/vechicle/aircraft/f-50/textures/usaf_f-5a_mat.ini 353059da3d571fb96fab062783247e2b48355cd95e7c899f1149b059c9c77885
+728,d9_review_1835_rok_f-50_ph,텍스처,정확한 텍스처 경로 미확인,assets/models/vechicle/aircraft/f-50/textures/usaf_f-5a_mat.ini/_bumpmap / aircraft/usaf_f-5a/usaf_f-5a_nm.png, / 3752415457/assets/models/vechicle/aircraft/f-50/textures/usaf_f-5a_mat.ini 353059da3d571fb96fab062783247e2b48355cd95e7c899f1149b059c9c77885
+729,d9_review_1836_rok_f15k,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1836_rok_f15k.png,인게임 도감 표시 확인
+729,d9_review_1836_rok_f15k,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1836_rok_f15k_1.png
+730,d9_review_1837_rok_f35a,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1837_rok_f35a.png,인게임 도감 표시 확인
+730,d9_review_1837_rok_f35a,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1837_rok_f35a_1.png
+731,d9_review_1838_rok_f4e,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1838_rok_f4e.png,인게임 도감 표시 확인
+731,d9_review_1838_rok_f4e,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1838_rok_f4e_1.png
+732,d9_review_1839_rok_f5e,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1839_rok_f5e.png,인게임 도감 표시 확인
+732,d9_review_1839_rok_f5e,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1839_rok_f5e_1.png
+734,d9_review_1840_rok_fa50,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1840_rok_fa50.png,인게임 도감 표시 확인
+734,d9_review_1840_rok_fa50,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1840_rok_fa50_1.png
+735,d9_review_1841_rok_kf16,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1841_rok_kf16.png,인게임 도감 표시 확인
+735,d9_review_1841_rok_kf16,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1841_rok_kf16_1.png
+736,d9_review_1842_rok_kf21,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1842_rok_kf21.png,인게임 도감 표시 확인
+736,d9_review_1842_rok_kf21,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1842_rok_kf21_1.png
+737,d9_review_1843_rok_kuh1,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1843_rok_kuh1.png,인게임 도감 표시 확인
+737,d9_review_1843_rok_kuh1,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1843_rok_kuh1_1.png
+737,d9_review_1843_rok_kuh1,재질,작업본 날개 재질 수정 · 화면 대기,blade_1.material / ko_mat.ini,aircraft/rok_uh60/h60_mat.ini / 5c7ca60a8f43b88ed0305b7aec6202bb4ad27e17d40f05333887db604ab32083
+737,d9_review_1843_rok_kuh1,텍스처,정확한 텍스처 경로 미확인,aircraft/rok_uh60/h60_mat.ini/_spectex / aircraft/rok_uh60/textures/sh60_spectex.png,다른 경로의 동명 후보 3642656500/aircraft/usn_mh-60r/sh60_SpecTex.png | 3695809489/aircraft/jmsdf_sh-60/sh60_SpecTex.png | 3737267013/aircraft/usn_mh-60r/sh60_SpecTex.png | 3737267013/aircraft/usn_sh-60b/sh60_SpecTex.png / 3789208859/aircraft/rok_uh60/h60_mat.ini 5c7ca60a8f43b88ed0305b7aec6202bb4ad27e17d40f05333887db604ab32083
+738,d9_review_1844_rok_mh60,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1844_rok_mh60.png,인게임 도감 표시 확인
+738,d9_review_1844_rok_mh60,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1844_rok_mh60_1.png
+741,d9_review_1847_rok_p-3c,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1847_rok_p-3c.png,인게임 도감 표시 확인
+741,d9_review_1847_rok_p-3c,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1847_rok_p-3c_1.png
+742,d9_review_1848_rok_t-50_idn,텍스처,정확한 텍스처 경로 미확인,assets/models/vechicle/aircraft/t-50/textures/usaf_f-5a_mat.ini/_spectex / aircraft/usaf_f-5a/usaf_f-5a_spec.png, / 3657177519/assets/models/vechicle/aircraft/t-50/textures/usaf_f-5a_mat.ini c7e1269597cb781fba6b2a20e1a1240dc9b0dec1cc4e480aced35b3883723868
+742,d9_review_1848_rok_t-50_idn,텍스처,정확한 텍스처 경로 미확인,assets/models/vechicle/aircraft/t-50/textures/usaf_f-5a_mat.ini/_bumpmap / aircraft/usaf_f-5a/usaf_f-5a_nm.png, / 3657177519/assets/models/vechicle/aircraft/t-50/textures/usaf_f-5a_mat.ini c7e1269597cb781fba6b2a20e1a1240dc9b0dec1cc4e480aced35b3883723868
+743,d9_review_1849_rok_uh60,텍스처,정확한 텍스처 경로 미확인,aircraft/rok_uh60/h60_mat.ini/_spectex / aircraft/rok_uh60/textures/sh60_spectex.png,다른 경로의 동명 후보 3642656500/aircraft/usn_mh-60r/sh60_SpecTex.png | 3695809489/aircraft/jmsdf_sh-60/sh60_SpecTex.png | 3737267013/aircraft/usn_mh-60r/sh60_SpecTex.png | 3737267013/aircraft/usn_sh-60b/sh60_SpecTex.png / 3789208859/aircraft/rok_uh60/h60_mat.ini 5c7ca60a8f43b88ed0305b7aec6202bb4ad27e17d40f05333887db604ab32083
+745,d9_review_1851_rsaf_f-15c,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1851_rsaf_f-15c.png,인게임 도감 표시 확인
+745,d9_review_1851_rsaf_f-15c,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1851_rsaf_f-15c_1.png
+745,d9_review_1851_rsaf_f-15c,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron2,ui/profiles/d9_review_1851_rsaf_f-15c_2.png
+746,d9_review_1857_schiebel_s100_early,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1857_schiebel_s100_early.png,인게임 도감 표시 확인
+746,d9_review_1857_schiebel_s100_early,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1857_schiebel_s100_early_1.png
+748,d9_review_1859_sing_a330_mrtt,텍스처,정확한 텍스처 경로 미확인,assets/models/aircraft/a330mrtt/ecran_g-d_f35_mat.ini/_spectex / assets/models/aircraft/a330mrtt/textures/f35_g-d_spec.png, / 3758943352/assets/models/aircraft/a330mrtt/ecran_g-d_f35_mat.ini 62b790eaf8e8afa4f4240b6c33394cc05be722fbe0f87e7993a55b6aacdddb24
+750,d9_review_1860_sov_be12,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1860_sov_be12.png,인게임 도감 표시 확인
+750,d9_review_1860_sov_be12,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1860_sov_be12_1.png

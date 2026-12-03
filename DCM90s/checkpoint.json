@@ -167,6 +167,32 @@
           "sha256": "40585e81fcb277c5fe1f68631a5aa19340450cb751e8dd54d82381a8750d0090"
         }
       ]
+    },
+    {
+      "kind": "static_group_audit",
+      "name": "DCM90s_Group15_Checkpoint.zip",
+      "bytes": 761229,
+      "sha256": "408a55fd881975a1a1e2efc88308392fe5cc98fa86f49d1f5277a6e391244944",
+      "files": [
+        {
+          "path": "checkpoints/DCM90s_Group15_Checkpoint.zip",
+          "bytes": 761229,
+          "sha256": "408a55fd881975a1a1e2efc88308392fe5cc98fa86f49d1f5277a6e391244944"
+        }
+      ]
+    },
+    {
+      "kind": "static_group_audit",
+      "name": "DCM90s_Group16_Checkpoint.zip",
+      "bytes": 777622,
+      "sha256": "f403ba234d4191f6ec61347faa5bb38db845bf989dae401cea5dda5507ff5a91",
+      "files": [
+        {
+          "path": "checkpoints/DCM90s_Group16_Checkpoint.zip",
+          "bytes": 777622,
+          "sha256": "f403ba234d4191f6ec61347faa5bb38db845bf989dae401cea5dda5507ff5a91"
+        }
+      ]
     }
   ],
   "open_items": [
@@ -193,9 +219,9 @@
       "status": "정적 검수·한글 작업본 완료, 시나리오·캠페인 50종 각각 미검증",
       "path": "fieldtests/group11/README.md"
     },
-    "next_group": 15,
-    "next_ordinal": 701,
-    "next_id": "d9_review_1799_rnaf_f-16am",
+    "next_group": 17,
+    "next_ordinal": 801,
+    "next_id": "d9_review_1914_uae_m2k_ead",
     "group12": {
       "ordinal_start": 551,
       "ordinal_end": 600,
@@ -214,7 +240,29 @@
       "status": "50종 등록, 설치 INI 96/100 일치. 한글 108항목, 그래픽 9파일 작업본. 판본 4파일 · 기본 미리보기 16종 · 시나리오·캠페인 실기 대기",
       "path": "fieldtests/group14/README.md"
     },
-    "remaining_units": 1008,
-    "remaining_groups": 21
+    "remaining_units": 908,
+    "remaining_groups": 19,
+    "group15": {
+      "ordinal_start": 701,
+      "ordinal_end": 750,
+      "status": "50종 등록, 유닛 INI 100/100 일치, 한글 138항목. 시나리오·캠페인 실기 대기",
+      "path": "fieldtests/group15/README.md"
+    },
+    "group16": {
+      "ordinal_start": 751,
+      "ordinal_end": 800,
+      "status": "50종 등록, 유닛 INI 100/100 일치, 한글 88항목. 시나리오·캠페인 실기 대기",
+      "path": "fieldtests/group16/README.md"
+    },
+    "midpoint16": {
+      "scope": [
+        14,
+        15,
+        16
+      ],
+      "units": 150,
+      "path": "fieldtests/mid16/README.md",
+      "pc_files": 13
+    }
   }
 }

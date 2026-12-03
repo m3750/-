@@ -1,0 +1,44 @@
+﻿순번,설치ID,기존 검사 결과,섹션·키,참조,본체 유형,재검수 판정,공급원본 선언 대조,근거
+751,d9_review_1860_sov_be12_vietnam,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,BombBay1,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+751,d9_review_1860_sov_be12_vietnam,로컬·게임 원본에서 참조 미확인,weaponsystem2.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem2
+752,d9_review_1861_sov_be12n,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,BombBay1,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+752,d9_review_1861_sov_be12n,로컬·게임 원본에서 참조 미확인,weaponsystem2.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem2
+753,d9_review_1862_sov_mi24d,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+753,d9_review_1862_sov_mi24d,로컬·게임 원본에서 참조 미확인,weaponsystem2.systemname,sov_mi24d_yakb,CIWS,공급 INI 내부 정의 확인,일치,systems/sov_mi24d_weapons.ini 42f48d925ce53fe0b2577547de2c6e7c8833415346322acf242897815c8a4e39
+753,d9_review_1862_sov_mi24d,로컬·게임 원본에서 참조 미확인,weaponsystem3.systemname,sov_mi24d_aso2v_l,Chaff,공급 INI 내부 정의 확인,일치,systems/sov_mi24d_weapons.ini 42f48d925ce53fe0b2577547de2c6e7c8833415346322acf242897815c8a4e39
+753,d9_review_1862_sov_mi24d,로컬·게임 원본에서 참조 미확인,weaponsystem4.systemname,sov_mi24d_aso2v_r,Chaff,공급 INI 내부 정의 확인,일치,systems/sov_mi24d_weapons.ini 42f48d925ce53fe0b2577547de2c6e7c8833415346322acf242897815c8a4e39
+755,d9_review_1864_sov_yak28p,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+756,d9_review_1865_sov_yak28pp,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+758,d9_review_1867_sp_ec_665_had-e,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+763,d9_review_1872_spa_ab212,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+764,d9_review_1874_spa_ah-1g,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,,상속 본체 확인 대기,대조 대기,weaponsystem1
+765,d9_review_1875_spa_av-8a,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,AV-8A_Hardpoint,,상속 본체 확인 대기,대조 대기,weaponsystem1
+766,d9_review_1876_spa_av-8b,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,AV-8B_Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+767,d9_review_1877_spa_av-8b_plus,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,AV-8BP_Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+768,d9_review_1878_spa_ef2000,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+769,d9_review_1879_spa_f-18a,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+771,d9_review_1880_spa_f-18m,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+772,d9_review_1881_spa_f-4c,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+773,d9_review_1882_spa_f104g,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+774,d9_review_1883_spa_f1c,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+775,d9_review_1884_spa_f1e,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+776,d9_review_1885_spa_md500,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+777,d9_review_1886_spa_mirage_iii,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,,상속 본체 확인 대기,대조 대기,weaponsystem1
+778,d9_review_1887_spa_p-3a,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,BombBay,Hardpoint,상속 장착점 선언 확인,일치,weaponsystem1
+778,d9_review_1887_spa_p-3a,로컬·게임 원본에서 참조 미확인,weaponsystem2.systemname,WingHardpoint,Hardpoint,상속 장착점 선언 확인,일치,weaponsystem2
+779,d9_review_1888_spa_s-55,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+780,d9_review_1889_spa_sh-3d,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,상속 장착점 선언 확인,일치,weaponsystem1
+782,d9_review_1890_spa_sh-3d_aew,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,상속 장착점 선언 확인,일치,weaponsystem1
+783,d9_review_1892_spa_sh-60b,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+784,d9_review_1893_spa_sh-60b_block1,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+785,d9_review_1897_sv22_2024_osprey,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,SV22_2024_RearRampLauncher,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+786,d9_review_1898_sw_aj-37,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+786,d9_review_1898_sw_aj-37,로컬·게임 원본에서 참조 미확인,weaponsystem4.associatedmagazine,WeaponMagazineChaff,Chaff,참조한 섹션 없음 · 공급본에서도 동일,일치,weaponsystem4
+789,d9_review_1900_sw_hkp4b,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+790,d9_review_1901_sw_hkp4c,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+792,d9_review_1905_tuaf_f-16c,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+794,d9_review_1908_tw_m2k-5di,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+795,d9_review_1909_tw_m2k-5ei,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+798,d9_review_1911_uae_m2k-9,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+799,d9_review_1912_uae_m2k-9_dad,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1
+800,d9_review_1913_uae_m2k_dad,로컬·게임 원본에서 참조 미확인,weaponsystem1.systemname,Hardpoint,Hardpoint,본체 장착점 선언 확인,일치,weaponsystem1

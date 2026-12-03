@@ -1,0 +1,89 @@
+﻿순번,설치ID,언어표,섹션,키,수정 전,수정 후,근거
+751,d9_review_1860_sov_be12_vietnam,aircraft_names,d9_review_1860_sov_be12_vietnam,defaultdescription,,베트남 해군 소속으로 편성하는 Be-12 차이카다. 소련 해군형과 같은 계열의 해상초계기다.,확인된 대표명·편대·분류로 작성
+752,d9_review_1861_sov_be12n,aircraft_names,d9_review_1861_sov_be12n,defaultdescription,,소련 해군 소속 Be-12N 차이카 해상초계기다. 도감에는 기본 Be-12와 별도 형식으로 등록되어 있다.,확인된 대표명·편대·분류로 작성
+753,d9_review_1862_sov_mi24d,aircraft_names,d9_review_1862_sov_mi24d,defaultdescription,,소련군의 Mi-24D 하인드다. 게임에 소련군 소속 공격헬기로 등록되어 있다.,확인된 대표명·편대·분류로 작성
+754,d9_review_1863_sov_mi26,aircraft_names,d9_review_1863_sov_mi26,defaultdescription,,소련 공군의 대형 수송헬기 Mi-26 헤일로다.,확인된 대표명·편대·분류로 작성
+755,d9_review_1864_sov_yak28p,aircraft_names,d9_review_1864_sov_yak28p,defaultdescription,,소련 방공군 소속으로 편성하는 Yak-28P 파이어바 요격기다.,확인된 대표명·편대·분류로 작성
+756,d9_review_1865_sov_yak28pp,aircraft_names,d9_review_1865_sov_yak28pp,defaultdescription,,소련 공군의 Yak-28PP 브루어다. Yak-28 계열 가운데 전자전 임무를 맡는 형식이다.,확인된 대표명·편대·분류로 작성
+757,d9_review_1866_sp_a330_mrtt,aircraft_names,d9_review_1866_sp_a330_mrtt,defaultdescription,,스페인 공군 제45비행단의 A330 MRTT다. 민간 여객기 A330을 기반으로 공중급유와 수송에 맞게 개조한 항공기다.,공급판 영문 설명 및 통합 기종·편대 대조
+758,d9_review_1867_sp_ec_665_had-e,aircraft_names,d9_review_1867_sp_ec_665_had-e,defaultdescription,,스페인 육군의 EC665 타이거 HAD-E 공격헬기다. 게임에는 BHELA I 소속으로 등록되어 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+759,d9_review_1868_sp_nh90_mspt,aircraft_names,d9_review_1868_sp_nh90_mspt,defaultdescription,,스페인 해군 제14비행대의 NH90 MSPT다. 해군에서 병력과 물자를 수송하는 NH90 계열 헬기다.,확인된 대표명·편대·분류로 작성
+760,d9_review_1869_sp_nh90_tth,aircraft_names,d9_review_1869_sp_nh90_tth,defaultdescription,,스페인 육군이 운용하는 NH90 TTH 카이만 전술수송헬기다. 게임에서는 BHELMA III 소속으로 편성한다.,확인된 대표명·편대·분류로 작성
+761,d9_review_186_fr_ssbn_redoutable_m4,vessel_names,d9_review_186_fr_ssbn_redoutable_m4,defaultdescription,,프랑스 해군 르 루두타블급 잠수함의 M4형이다. 랭플렉시블과 같은 사양으로 개량한 동급 함정들이 함께 등록되어 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+761,d9_review_186_fr_ssbn_redoutable_m4,vessel_names,d9_review_186_fr_ssbn_redoutable_m4,default,Le Redoutable급 (M4),르 루두타블급 (M4),공급판 함급명·세부 형식
+761,d9_review_186_fr_ssbn_redoutable_m4,unit_class_names,displayclassnames,d9_review_186_fr_ssbn_redoutable_m4,Le Redoutable급 (M4),르 루두타블급 (M4),도감 함급 표기 일치
+761,d9_review_186_fr_ssbn_redoutable_m4,vessel_names,d9_review_186_fr_ssbn_redoutable_m4,type,"SSBN,Ballistic Missile Submarine","SSBN,탄도미사일 잠수함",함종 코드와 한글 분류
+761,d9_review_186_fr_ssbn_redoutable_m4,vessel_names,d9_review_186_fr_ssbn_redoutable_m4,variant1,"L'Inflexible S615,L'Inflexible","랭플렉시블 S615,랭플렉시블",원본 함명과 함번·단축명
+761,d9_review_186_fr_ssbn_redoutable_m4,vessel_names,d9_review_186_fr_ssbn_redoutable_m4,variant2,"Le Tonnant S614,Le Tonnant","르 토낭 S614,르 토낭",원본 함명과 함번·단축명
+761,d9_review_186_fr_ssbn_redoutable_m4,vessel_names,d9_review_186_fr_ssbn_redoutable_m4,variant3,"L'Indomptable S613,L'Indomptable","랭동타블 S613,랭동타블",원본 함명과 함번·단축명
+761,d9_review_186_fr_ssbn_redoutable_m4,vessel_names,d9_review_186_fr_ssbn_redoutable_m4,variant4,"Le Terrible S612,Le Terrible","르 테리블 S612,르 테리블",원본 함명과 함번·단축명
+761,d9_review_186_fr_ssbn_redoutable_m4,vessel_names,d9_review_186_fr_ssbn_redoutable_m4,variant5,"Le Foudroyant S610,Le Foudroyant","르 푸드루아양 S610,르 푸드루아양",원본 함명과 함번·단축명
+762,d9_review_1870_spa_a400m_airdroop-para,aircraft_names,d9_review_1870_spa_a400m_airdroop-para,defaultdescription,,스페인 공군 제31비행단의 A400M 아틀라스다. 유럽에서 개발한 4발 터보프롭 수송기다.,공급판 영문 설명 및 통합 기종·편대 대조
+763,d9_review_1872_spa_ab212,aircraft_names,d9_review_1872_spa_ab212,defaultdescription,,스페인 해군 제3비행대의 AB-212 대잠헬기다. 청색과 회색 도색을 선택할 수 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+764,d9_review_1874_spa_ah-1g,aircraft_names,d9_review_1874_spa_ah-1g,defaultdescription,,스페인 해군 제7비행대의 AH-1G 코브라 공격헬기다.,공급판 영문 설명 및 통합 기종·편대 대조
+765,d9_review_1875_spa_av-8a,aircraft_names,d9_review_1875_spa_av-8a,defaultdescription,,스페인 해군 제8비행대의 AV-8S 마타도르다. 초기 해리어 계열의 함재 수직이착륙기다.,공급판 영문 설명 및 통합 기종·편대 대조
+766,d9_review_1876_spa_av-8b,aircraft_names,d9_review_1876_spa_av-8b,defaultdescription,,스페인 해군 제9비행대가 운용하는 AV-8B 해리어 II다. AV-8S의 뒤를 이은 2세대 함재 공격기다.,공급판 영문 설명 및 통합 기종·편대 대조
+767,d9_review_1877_spa_av-8b_plus,aircraft_names,d9_review_1877_spa_av-8b_plus,defaultdescription,,스페인 해군 제9비행대의 AV-8B 플러스다. 해리어 II 계열에서 기수 부분을 연장한 개량형이다.,공급판 영문 설명 및 통합 기종·편대 대조
+768,d9_review_1878_spa_ef2000,aircraft_names,d9_review_1878_spa_ef2000,defaultdescription,,스페인 공군의 C.16 유로파이터 타이푼이다. 제111·113·142비행대 편성이 등록되어 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+769,d9_review_1879_spa_f-18a,aircraft_names,d9_review_1879_spa_f-18a,defaultdescription,,스페인 공군에서 C.15로 부르는 EF-18 호넷이다. 게임에는 다섯 비행대의 편성이 들어 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+770,d9_review_187_fr_ssbn_snle_3g,vessel_names,d9_review_187_fr_ssbn_snle_3g,defaultdescription,,공급 모드가 프랑스 해군의 차세대 탄도미사일 잠수함 사업인 SNLE 3G를 구현한 유닛이다. 이 항목의 네 척은 모드에 등록된 편성이다.,공급판 영문 설명 및 통합 기종·편대 대조
+770,d9_review_187_fr_ssbn_snle_3g,vessel_names,d9_review_187_fr_ssbn_snle_3g,default,인빈서블급,랭뱅시블급 (SNLE 3G),공급판 함급명·세부 형식
+770,d9_review_187_fr_ssbn_snle_3g,unit_class_names,displayclassnames,d9_review_187_fr_ssbn_snle_3g,인빈서블급,랭뱅시블급 (SNLE 3G),도감 함급 표기 일치
+770,d9_review_187_fr_ssbn_snle_3g,vessel_names,d9_review_187_fr_ssbn_snle_3g,type,"SSBN,Ballistic Missile Submarine","SSBN,탄도미사일 잠수함",함종 코드와 한글 분류
+770,d9_review_187_fr_ssbn_snle_3g,vessel_names,d9_review_187_fr_ssbn_snle_3g,variant1,"S620 L'인빈서블,L'인빈서블","S620 랭뱅시블,랭뱅시블",원본 함명과 함번·단축명
+770,d9_review_187_fr_ssbn_snle_3g,vessel_names,d9_review_187_fr_ssbn_snle_3g,variant2,"S621 L'Intrépide,L'Intrépide","S621 랭트레피드,랭트레피드",원본 함명과 함번·단축명
+770,d9_review_187_fr_ssbn_snle_3g,vessel_names,d9_review_187_fr_ssbn_snle_3g,variant3,"S622 L'Implacable,L'Implacable","S622 랭플라카블,랭플라카블",원본 함명과 함번·단축명
+770,d9_review_187_fr_ssbn_snle_3g,vessel_names,d9_review_187_fr_ssbn_snle_3g,variant4,"S623 Le Redoutable,Le Redoutable","S623 르 루두타블,르 루두타블",원본 함명과 함번·단축명
+771,d9_review_1880_spa_f-18m,aircraft_names,d9_review_1880_spa_f-18m,defaultdescription,,스페인 공군의 C.15M은 EF-18 호넷의 수명 중간 개량형이다. 제121·122·151·152비행대가 등록되어 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+772,d9_review_1881_spa_f-4c,aircraft_names,d9_review_1881_spa_f-4c,defaultdescription,,스페인 공군의 F-4C 팬텀 II 전투기다. 게임에는 제121비행대와 제122비행대가 들어 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+773,d9_review_1882_spa_f104g,aircraft_names,d9_review_1882_spa_f104g,defaultdescription,,스페인 공군 제161비행대의 F-104G 스타파이터다. 가느다란 동체와 짧은 날개가 특징인 단발 제트기다.,공급판 영문 설명 및 통합 기종·편대 대조
+774,d9_review_1883_spa_f1c,aircraft_names,d9_review_1883_spa_f1c,defaultdescription,,스페인 공군 미라주 F1CE는 미라주 F1 계열의 요격기다. 제141비행대와 제142비행대가 등록되어 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+775,d9_review_1884_spa_f1e,aircraft_names,d9_review_1884_spa_f1e,defaultdescription,,스페인 공군 제462비행대의 미라주 F1EE다. 공급 모드는 항법 장비와 공중급유 기능을 갖춘 다목적 형식으로 구분한다.,공급판 영문 설명 및 통합 기종·편대 대조
+776,d9_review_1885_spa_md500,aircraft_names,d9_review_1885_spa_md500,defaultdescription,,스페인 해군 제6비행대의 휴스 500 대잠헬기다. 청색과 회색 도색이 들어 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+777,d9_review_1886_spa_mirage_iii,aircraft_names,d9_review_1886_spa_mirage_iii,defaultdescription,,"스페인 공군의 미라주 IIIEE다. 다목적 임무에 맞춘 미라주 III 계열로, 제111·112비행대와 제11비행단 후기 편성이 있다.",공급판 영문 설명 및 통합 기종·편대 대조
+778,d9_review_1887_spa_p-3a,aircraft_names,d9_review_1887_spa_p-3a,defaultdescription,,스페인 공군 제22그룹이 운용하는 P-3A 오라이언 해상초계기다.,공급판 영문 설명 및 통합 기종·편대 대조
+779,d9_review_1888_spa_s-55,aircraft_names,d9_review_1888_spa_s-55,defaultdescription,,스페인 해군 제2비행대의 S-55B 헬기다. 해상과 육상에서 수송·연락·구조 임무를 맡았다.,공급판 영문 설명 및 통합 기종·편대 대조
+780,d9_review_1889_spa_sh-3d,aircraft_names,d9_review_1889_spa_sh-3d,defaultdescription,,스페인 해군 제5비행대의 SH-3D 시킹 대잠헬기다. 청색과 회색 도색으로 나뉜다.,공급판 영문 설명 및 통합 기종·편대 대조
+781,d9_review_188_fr_ssbn_triomphant,vessel_names,d9_review_188_fr_ssbn_triomphant,defaultdescription,,"프랑스 해군의 르 트리옹팡급 탄도미사일 잠수함이다. 르 루두타블급을 계승한 함급으로, 도감에는 네 척이 등록되어 있다.",공급판 영문 설명 및 통합 기종·편대 대조
+781,d9_review_188_fr_ssbn_triomphant,vessel_names,d9_review_188_fr_ssbn_triomphant,default,Triomphant급,르 트리옹팡급,공급판 함급명·세부 형식
+781,d9_review_188_fr_ssbn_triomphant,unit_class_names,displayclassnames,d9_review_188_fr_ssbn_triomphant,Triomphant급,르 트리옹팡급,도감 함급 표기 일치
+781,d9_review_188_fr_ssbn_triomphant,vessel_names,d9_review_188_fr_ssbn_triomphant,type,"SSBN,Ballistic Missile Submarine","SSBN,탄도미사일 잠수함",함종 코드와 한글 분류
+781,d9_review_188_fr_ssbn_triomphant,vessel_names,d9_review_188_fr_ssbn_triomphant,variant1,"S616 Le Triomphant,Le Triomphant","S616 르 트리옹팡,르 트리옹팡",원본 함명과 함번·단축명
+781,d9_review_188_fr_ssbn_triomphant,vessel_names,d9_review_188_fr_ssbn_triomphant,variant2,"S617 Le Téméraire,Le Téméraire","S617 르 테메레르,르 테메레르",원본 함명과 함번·단축명
+781,d9_review_188_fr_ssbn_triomphant,vessel_names,d9_review_188_fr_ssbn_triomphant,variant3,"S618 Le Vigilant,Le Vigilant","S618 르 비질랑,르 비질랑",원본 함명과 함번·단축명
+781,d9_review_188_fr_ssbn_triomphant,vessel_names,d9_review_188_fr_ssbn_triomphant,variant4,"S619 Le Terrible,Le Terrible","S619 르 테리블,르 테리블",원본 함명과 함번·단축명
+782,d9_review_1890_spa_sh-3d_aew,aircraft_names,d9_review_1890_spa_sh-3d_aew,defaultdescription,,스페인 해군 제5비행대의 SH-3D 시킹 조기경보형이다. 해상 감시와 함대 조기경보 지원을 맡는다.,공급판 영문 설명 및 통합 기종·편대 대조
+783,d9_review_1892_spa_sh-60b,aircraft_names,d9_review_1892_spa_sh-60b,defaultdescription,,스페인 해군 제10비행대의 SH-60B 시호크 초기형이다. 호위함에서 운용하는 LAMPS III 계열의 해상작전헬기다.,공급판 영문 설명 및 통합 기종·편대 대조
+784,d9_review_1893_spa_sh-60b_block1,aircraft_names,d9_review_1893_spa_sh-60b_block1,defaultdescription,,스페인 해군 제10비행대의 SH-60B 블록 I 코어 B다. 시호크 초기형과 구분해 편성하는 개량형이다.,공급판 영문 설명 및 통합 기종·편대 대조
+785,d9_review_1897_sv22_2024_osprey,aircraft_names,d9_review_1897_sv22_2024_osprey,defaultdescription,,미 해군의 SV-22 오스프리를 모드에서 전시 연구 기체로 구현했다. V-22 틸트로터를 바탕으로 한 함재 대잠형 구상이다.,공급판 영문 설명 및 통합 기종·편대 대조
+786,d9_review_1898_sw_aj-37,aircraft_names,d9_review_1898_sw_aj-37,defaultdescription,,스웨덴 공군 AJ 37 비겐은 카나드와 델타익을 갖춘 단좌 제트기다. 이 항목은 비겐 계열의 공격형을 다룬다.,공급판 영문 설명 및 통합 기종·편대 대조
+787,d9_review_1899_sw_hkp4a,aircraft_names,d9_review_1899_sw_hkp4a,defaultdescription,,스웨덴 공군의 HKP 4A는 앞뒤에 회전날개를 갖춘 헬기다. 공군형과 해군형이 별도 유닛으로 등록되어 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+788,d9_review_189_fr_ssn_rubis,vessel_names,d9_review_189_fr_ssn_rubis,defaultdescription,,프랑스 해군의 뤼비급 원자력 공격잠수함이다. 이 항목에는 아메티스트와 페를이 등록되어 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+788,d9_review_189_fr_ssn_rubis,vessel_names,d9_review_189_fr_ssn_rubis,default,Rubis급,뤼비급,공급판 함급명·세부 형식
+788,d9_review_189_fr_ssn_rubis,unit_class_names,displayclassnames,d9_review_189_fr_ssn_rubis,Rubis급,뤼비급,도감 함급 표기 일치
+788,d9_review_189_fr_ssn_rubis,vessel_names,d9_review_189_fr_ssn_rubis,variant1,"Améthyste S605,Améthyste","아메티스트 S605,아메티스트",원본 함명과 함번·단축명
+788,d9_review_189_fr_ssn_rubis,vessel_names,d9_review_189_fr_ssn_rubis,variant2,"Perle S606,Perle","페를 S606,페를",원본 함명과 함번·단축명
+789,d9_review_1900_sw_hkp4b,aircraft_names,d9_review_1900_sw_hkp4b,defaultdescription,,스웨덴 해군이 운용한 탠덤 로터 헬기 HKP 4B다. 도감에서 공군의 4A와 구분해 선택한다.,공급판 영문 설명 및 통합 기종·편대 대조
+790,d9_review_1901_sw_hkp4c,aircraft_names,d9_review_1901_sw_hkp4c,defaultdescription,,스웨덴 해군의 HKP 4C다. 게임에는 같은 계열의 4B와 별도 형식으로 등록되어 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+791,d9_review_1904_thai_a330_mrtt,aircraft_names,d9_review_1904_thai_a330_mrtt,defaultdescription,,태국 공군의 A330 MRTT+ 도입을 게임에서 전시 연구 항목으로 구현했다.,공급판 영문 설명 및 통합 기종·편대 대조
+792,d9_review_1905_tuaf_f-16c,aircraft_names,d9_review_1905_tuaf_f-16c,defaultdescription,,튀르키예 공군의 F-16C 현대화형이다. 게임에는 제141비행대를 포함해 일곱 비행대의 도색이 등록되어 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+792,d9_review_1905_tuaf_f-16c,aircraft_names,d9_review_1905_tuaf_f-16c,squadron1,튀르키예 공군 141 비행대 도색,튀르키예 공군 제141비행대 도색,편대 번호·도색 보존
+792,d9_review_1905_tuaf_f-16c,aircraft_names,d9_review_1905_tuaf_f-16c,squadron2,튀르키예 공군 142 비행대 도색,튀르키예 공군 제142비행대 도색,편대 번호·도색 보존
+792,d9_review_1905_tuaf_f-16c,aircraft_names,d9_review_1905_tuaf_f-16c,squadron3,튀르키예 공군 161 비행대 도색,튀르키예 공군 제161비행대 도색,편대 번호·도색 보존
+792,d9_review_1905_tuaf_f-16c,aircraft_names,d9_review_1905_tuaf_f-16c,squadron4,튀르키예 공군 162 비행대 도색,튀르키예 공군 제162비행대 도색,편대 번호·도색 보존
+792,d9_review_1905_tuaf_f-16c,aircraft_names,d9_review_1905_tuaf_f-16c,squadron5,튀르키예 공군 191 비행대 도색,튀르키예 공군 제191비행대 도색,편대 번호·도색 보존
+792,d9_review_1905_tuaf_f-16c,aircraft_names,d9_review_1905_tuaf_f-16c,squadron6,튀르키예 공군 181 비행대 도색,튀르키예 공군 제181비행대 도색,편대 번호·도색 보존
+792,d9_review_1905_tuaf_f-16c,aircraft_names,d9_review_1905_tuaf_f-16c,squadron7,튀르키예 공군 182 비행대 도색,튀르키예 공군 제182비행대 도색,편대 번호·도색 보존
+793,d9_review_1906_tur_a400m_airdroop-para,aircraft_names,d9_review_1906_tur_a400m_airdroop-para,defaultdescription,,튀르키예 공군 제221비행대의 A400M 아틀라스다. 병력과 화물을 나르는 4발 터보프롭 수송기다.,공급판 영문 설명 및 통합 기종·편대 대조
+794,d9_review_1908_tw_m2k-5di,aircraft_names,d9_review_1908_tw_m2k-5di,defaultdescription,,대만 공군의 복좌 미라주 2000-5DI다. 제41·42전술전투단과 제48전환훈련대 편성이 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+795,d9_review_1909_tw_m2k-5ei,aircraft_names,d9_review_1909_tw_m2k-5ei,defaultdescription,,대만 공군의 단좌 미라주 2000-5EI다. 제41·42전술전투단과 제48전환훈련대 도색이 등록되어 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+796,d9_review_190_fr_ssn_suffren,vessel_names,d9_review_190_fr_ssn_suffren,defaultdescription,,"프랑스 해군의 쉬프랑급 원자력 공격잠수함이다. 통합 모드에는 쉬프랑, 뒤게트루앵, 투르빌, 드 그라스 네 척이 들어 있다.",공급판 영문 설명 및 통합 기종·편대 대조
+796,d9_review_190_fr_ssn_suffren,vessel_names,d9_review_190_fr_ssn_suffren,default,Suffren급,쉬프랑급,공급판 함급명·세부 형식
+796,d9_review_190_fr_ssn_suffren,unit_class_names,displayclassnames,d9_review_190_fr_ssn_suffren,Suffren급,쉬프랑급,도감 함급 표기 일치
+796,d9_review_190_fr_ssn_suffren,vessel_names,d9_review_190_fr_ssn_suffren,variant1,"S635 Suffren,Suffren","S635 쉬프랑,쉬프랑",원본 함명과 함번·단축명
+796,d9_review_190_fr_ssn_suffren,vessel_names,d9_review_190_fr_ssn_suffren,variant2,"S636 Duguay-Trouin,Duguay-Trouin","S636 뒤게트루앵,뒤게트루앵",원본 함명과 함번·단축명
+796,d9_review_190_fr_ssn_suffren,vessel_names,d9_review_190_fr_ssn_suffren,variant4,"S638 De Grasse,De Grasse","S638 드 그라스,드 그라스",원본 함명과 함번·단축명
+797,d9_review_1910_uae_a330_mrtt,aircraft_names,d9_review_1910_uae_a330_mrtt,defaultdescription,,아랍에미리트 공군의 A330 MRTT 공중급유·수송기다. A330 광동체 여객기를 군용으로 개조한 형식이다.,공급판 영문 설명 및 통합 기종·편대 대조
+798,d9_review_1911_uae_m2k-9,aircraft_names,d9_review_1911_uae_m2k-9,defaultdescription,,아랍에미리트 공군의 미라주 2000-9 전투기다. 게임에서는 회색과 사막 도색을 선택할 수 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+799,d9_review_1912_uae_m2k-9_dad,aircraft_names,d9_review_1912_uae_m2k-9_dad,defaultdescription,,아랍에미리트 공군의 복좌 미라주 2000-9DAD다. 회색과 사막 도색이 등록되어 있다.,공급판 영문 설명 및 통합 기종·편대 대조
+800,d9_review_1913_uae_m2k_dad,aircraft_names,d9_review_1913_uae_m2k_dad,defaultdescription,,아랍에미리트 공군의 미라주 2000DAD 복좌형이다. 도감에는 2000-9DAD와 별도 기종으로 등록되어 있다.,공급판 영문 설명 및 통합 기종·편대 대조

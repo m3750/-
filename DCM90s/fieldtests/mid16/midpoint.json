@@ -1,0 +1,37 @@
+{
+  "groups": [
+    {
+      "group": 14,
+      "units": 50,
+      "matching_ini": 96,
+      "translations": 108,
+      "base_preview": 34,
+      "variants": 73,
+      "variant_preview": 52
+    },
+    {
+      "group": 15,
+      "units": 50,
+      "matching_ini": 100,
+      "translations": 138,
+      "base_preview": 17,
+      "variants": 128,
+      "variant_preview": 29
+    },
+    {
+      "group": 16,
+      "units": 50,
+      "matching_ini": 100,
+      "translations": 88,
+      "base_preview": 43,
+      "variants": 93,
+      "variant_preview": 84
+    }
+  ],
+  "unique_units": 150,
+  "translation_keys": 334,
+  "review_ini_paths": 11,
+  "duplicate_texture_paths": 30,
+  "pc_file_targets": 13,
+  "remaining": 908
+}

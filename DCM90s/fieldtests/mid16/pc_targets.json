@@ -1,0 +1,224 @@
+[
+  {
+    "group": 14,
+    "ordinal": 656,
+    "unit": "d9_review_1741_rcaf_cp-140_early",
+    "path": "aircraft/d9_review_1741_rcaf_cp-140_early.ini",
+    "previous": "기준과 다름",
+    "sources": [],
+    "versions": {
+      "0960324e8eb56b7b46318d7547658f83daefcb964a24fadc8584452a16fe92af": "4.7.0 배포 목록",
+      "ea98037d3437f4309dc5e1a22caf79b7109b6f3799183dd79cf18a69f4f7968a": "4.4 설치 자료 · tools/unit27.tsv"
+    }
+  },
+  {
+    "group": 14,
+    "ordinal": 684,
+    "unit": "d9_review_1781_rn_sea_king_aew",
+    "path": "aircraft/d9_review_1781_rn_sea_king_aew_squadrons.ini",
+    "previous": "기준과 다름",
+    "sources": [],
+    "versions": {
+      "024e5e9d98368a040cccdd77ed820568dc9197f0adfec193b65c2789d175c45c": "4.7.0 배포 목록",
+      "d94e25ef437287e2b95fdbd2526094c4974017be87e31988f902d66f30527f8e": "4.4 설치 자료 · tools/unit27.tsv"
+    }
+  },
+  {
+    "group": 14,
+    "ordinal": 687,
+    "unit": "d9_review_1784_rn_sea_king_hc4",
+    "path": "aircraft/d9_review_1784_rn_sea_king_hc4_squadrons.ini",
+    "previous": "기준과 다름",
+    "sources": [],
+    "versions": {
+      "6b85ac53bf85e3094fe7944225caa2ecd041b8c81ec560586a16bf3969e45aa7": "4.7.0 배포 목록",
+      "c9c04b6db658b2fe53df962d40b6afc0a6269fdff22b65858cee43f7739b8241": "4.4 설치 자료 · tools/unit27.tsv"
+    }
+  },
+  {
+    "group": 14,
+    "ordinal": 691,
+    "unit": "d9_review_178_fr_lhd_mistral",
+    "path": "vessels/d9_review_178_fr_lhd_mistral.ini",
+    "previous": "기준과 다름",
+    "sources": [],
+    "versions": {
+      "0dd964a3c65c008b3f7fabbc43299234c224741e24ef753cac7e60d25cd0e20a": "4.7.0 배포 목록",
+      "f15aa829320bb5e8a84da1d8344073c496a195bcd764eb181e890e84c796cf9f": "4.4 설치 자료 · tools/changes1901.tsv"
+    }
+  },
+  {
+    "group": 15,
+    "ordinal": 704,
+    "unit": "d9_review_1804_rnzaf_a-4_kahu",
+    "path": "aircraft/rnzaf_a-4_kahu/textures/rnzaf_a-4_kahu_albedo.png",
+    "previous": "없음",
+    "sources": [
+      [
+        "3455404959",
+        "aircraft/rnzaf_a-4_kahu/Textures/rnzaf_a-4_kahu_albedo.png"
+      ],
+      [
+        "3802137932",
+        "aircraft/rnzaf_a-4_kahu/Textures/rnzaf_a-4_kahu_albedo.png"
+      ]
+    ],
+    "versions": {}
+  },
+  {
+    "group": 15,
+    "ordinal": 704,
+    "unit": "d9_review_1804_rnzaf_a-4_kahu",
+    "path": "aircraft/rnzaf_a-4_kahu/textures/rnzaf_a-4_kahu_normal.png",
+    "previous": "없음",
+    "sources": [
+      [
+        "3455404959",
+        "aircraft/rnzaf_a-4_kahu/Textures/rnzaf_a-4_kahu_normal.png"
+      ],
+      [
+        "3802137932",
+        "aircraft/rnzaf_a-4_kahu/Textures/rnzaf_a-4_kahu_normal.png"
+      ]
+    ],
+    "versions": {}
+  },
+  {
+    "group": 15,
+    "ordinal": 704,
+    "unit": "d9_review_1804_rnzaf_a-4_kahu",
+    "path": "aircraft/rnzaf_a-4_kahu/textures/rnzaf_a-4_kahu_specsmooth.png",
+    "previous": "없음",
+    "sources": [
+      [
+        "3455404959",
+        "aircraft/rnzaf_a-4_kahu/Textures/rnzaf_a-4_kahu_specsmooth.png"
+      ],
+      [
+        "3802137932",
+        "aircraft/rnzaf_a-4_kahu/Textures/rnzaf_a-4_kahu_specsmooth.png"
+      ]
+    ],
+    "versions": {}
+  },
+  {
+    "group": 15,
+    "ordinal": 704,
+    "unit": "d9_review_1804_rnzaf_a-4_kahu",
+    "path": "weapons/usn_lau7_adu299/usn_lau7_adu299_green_nm.png",
+    "previous": "없음",
+    "sources": [
+      [
+        "3455404959",
+        "weapons/usn_lau7_adu299/usn_lau7_adu299_green_nm.png"
+      ],
+      [
+        "3574957049",
+        "weapons/usn_lau7_adu299/usn_lau7_adu299_green_nm.png"
+      ],
+      [
+        "3802137932",
+        "weapons/usn_lau7_adu299/usn_lau7_adu299_green_nm.png"
+      ]
+    ],
+    "versions": {}
+  },
+  {
+    "group": 15,
+    "ordinal": 704,
+    "unit": "d9_review_1804_rnzaf_a-4_kahu",
+    "path": "weapons/usn_lau7_adu299/usn_lau7_adu299_green_spec.png",
+    "previous": "없음",
+    "sources": [
+      [
+        "3455404959",
+        "weapons/usn_lau7_adu299/usn_lau7_adu299_green_spec.png"
+      ],
+      [
+        "3574957049",
+        "weapons/usn_lau7_adu299/usn_lau7_adu299_green_spec.png"
+      ],
+      [
+        "3802137932",
+        "weapons/usn_lau7_adu299/usn_lau7_adu299_green_spec.png"
+      ]
+    ],
+    "versions": {}
+  },
+  {
+    "group": 15,
+    "ordinal": 704,
+    "unit": "d9_review_1804_rnzaf_a-4_kahu",
+    "path": "weapons/usn_lau7_adu299/usn_lau7_adu299_green_tx.png",
+    "previous": "없음",
+    "sources": [
+      [
+        "3455404959",
+        "weapons/usn_lau7_adu299/usn_lau7_adu299_green_tx.png"
+      ],
+      [
+        "3574957049",
+        "weapons/usn_lau7_adu299/usn_lau7_adu299_green_tx.png"
+      ],
+      [
+        "3802137932",
+        "weapons/usn_lau7_adu299/usn_lau7_adu299_green_tx.png"
+      ]
+    ],
+    "versions": {}
+  },
+  {
+    "group": 15,
+    "ordinal": 705,
+    "unit": "d9_review_1806_rnzaf_a-4k",
+    "path": "aircraft/rnzaf_a-4k/textures/rnzaf_a-4k_albedo.png",
+    "previous": "없음",
+    "sources": [
+      [
+        "3455404959",
+        "aircraft/rnzaf_a-4k/Textures/rnzaf_a-4k_albedo.png"
+      ],
+      [
+        "3802137932",
+        "aircraft/rnzaf_a-4k/Textures/rnzaf_a-4k_albedo.png"
+      ]
+    ],
+    "versions": {}
+  },
+  {
+    "group": 15,
+    "ordinal": 705,
+    "unit": "d9_review_1806_rnzaf_a-4k",
+    "path": "aircraft/rnzaf_a-4k/textures/rnzaf_a-4k_normal.png",
+    "previous": "없음",
+    "sources": [
+      [
+        "3455404959",
+        "aircraft/rnzaf_a-4k/Textures/rnzaf_a-4k_normal.png"
+      ],
+      [
+        "3802137932",
+        "aircraft/rnzaf_a-4k/Textures/rnzaf_a-4k_normal.png"
+      ]
+    ],
+    "versions": {}
+  },
+  {
+    "group": 15,
+    "ordinal": 705,
+    "unit": "d9_review_1806_rnzaf_a-4k",
+    "path": "aircraft/rnzaf_a-4k/textures/rnzaf_a-4k_specsmooth.png",
+    "previous": "없음",
+    "sources": [
+      [
+        "3455404959",
+        "aircraft/rnzaf_a-4k/Textures/rnzaf_a-4k_specsmooth.png"
+      ],
+      [
+        "3802137932",
+        "aircraft/rnzaf_a-4k/Textures/rnzaf_a-4k_specsmooth.png"
+      ]
+    ],
+    "versions": {}
+  }
+]
