@@ -1,0 +1,4 @@
+﻿설치ID,설치 상대경로,보관 판본,섹션,필드,원문,공급 모드,원본 파일명,원본 SHA256
+d9_review_178_fr_lhd_mistral,vessels/d9_review_178_fr_lhd_mistral.ini,4.4 설치 자료 · tools/changes1901.tsv,weaponmagazinem2,ammunition1,fr_cal_127x99mm,3736147136,ammunition/fr_cal_127x99mm.ini,eed92a3b05f9b5585a3f11e28fbec74ef6ca98f82ffc567ac74f20d179e24baf
+d9_review_178_fr_lhd_mistral,vessels/d9_review_178_fr_lhd_mistral.ini,4.7.0 배포 목록,weaponmagazinem2,ammunition1,"fr_cal_12,7x99mm",3567228449,"ammunition/fr_cal_12,7x99mm.ini",f040fb61a560ad7b7d3c1cdf5743ab981dacd328c53d71c1e2e8ee1d89d0f1dd
+d9_review_178_fr_lhd_mistral,vessels/d9_review_178_fr_lhd_mistral.ini,4.7.0 배포 목록,weaponmagazinem2,ammunition1,"fr_cal_12,7x99mm",3567256221,"ammunition/fr_cal_12,7x99mm.ini",2faf6c712c0ac05da908a92b4d9c6432ff0e952b0bc04e3dc1fa8a722dbe192a

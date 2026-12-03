@@ -154,6 +154,19 @@
           "sha256": "aa393d417c9d5fb2e2c2f536ee37476f72d8e1fedf9680cad6ba55e6faab3c66"
         }
       ]
+    },
+    {
+      "kind": "static_group_audit",
+      "name": "DCM90s_Group14_Checkpoint.zip",
+      "bytes": 823035,
+      "sha256": "40585e81fcb277c5fe1f68631a5aa19340450cb751e8dd54d82381a8750d0090",
+      "files": [
+        {
+          "path": "checkpoints/DCM90s_Group14_Checkpoint.zip",
+          "bytes": 823035,
+          "sha256": "40585e81fcb277c5fe1f68631a5aa19340450cb751e8dd54d82381a8750d0090"
+        }
+      ]
     }
   ],
   "open_items": [
@@ -180,9 +193,9 @@
       "status": "정적 검수·한글 작업본 완료, 시나리오·캠페인 50종 각각 미검증",
       "path": "fieldtests/group11/README.md"
     },
-    "next_group": 14,
-    "next_ordinal": 651,
-    "next_id": "d9_review_1736_rcaf_cp-107_mk1_early",
+    "next_group": 15,
+    "next_ordinal": 701,
+    "next_id": "d9_review_1799_rnaf_f-16am",
     "group12": {
       "ordinal_start": 551,
       "ordinal_end": 600,
@@ -194,6 +207,14 @@
       "ordinal_end": 650,
       "status": "50종 정적 검수, 한글 129항목·재질 파일 4개 수정. 설치 지문 5개·기본 미리보기 10종·게임 실기 대기",
       "path": "fieldtests/group13/README.md"
-    }
+    },
+    "group14": {
+      "ordinal_start": 651,
+      "ordinal_end": 700,
+      "status": "50종 등록, 설치 INI 96/100 일치. 한글 108항목, 그래픽 9파일 작업본. 판본 4파일 · 기본 미리보기 16종 · 시나리오·캠페인 실기 대기",
+      "path": "fieldtests/group14/README.md"
+    },
+    "remaining_units": 1008,
+    "remaining_groups": 21
   }
 }

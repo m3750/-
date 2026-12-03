@@ -1,0 +1,9 @@
+﻿순번,설치ID,설치 상대경로,보관 판본,SHA256,바이트,PC 판정
+656,d9_review_1741_rcaf_cp-140_early,aircraft/d9_review_1741_rcaf_cp-140_early.ini,4.7.0 배포 목록,0960324e8eb56b7b46318d7547658f83daefcb964a24fadc8584452a16fe92af,39566,PC 지문 대기
+656,d9_review_1741_rcaf_cp-140_early,aircraft/d9_review_1741_rcaf_cp-140_early.ini,4.4 설치 자료 · tools/unit27.tsv,ea98037d3437f4309dc5e1a22caf79b7109b6f3799183dd79cf18a69f4f7968a,39557,PC 지문 대기
+684,d9_review_1781_rn_sea_king_aew,aircraft/d9_review_1781_rn_sea_king_aew_squadrons.ini,4.7.0 배포 목록,024e5e9d98368a040cccdd77ed820568dc9197f0adfec193b65c2789d175c45c,643,PC 지문 대기
+684,d9_review_1781_rn_sea_king_aew,aircraft/d9_review_1781_rn_sea_king_aew_squadrons.ini,4.4 설치 자료 · tools/unit27.tsv,d94e25ef437287e2b95fdbd2526094c4974017be87e31988f902d66f30527f8e,665,PC 지문 대기
+687,d9_review_1784_rn_sea_king_hc4,aircraft/d9_review_1784_rn_sea_king_hc4_squadrons.ini,4.7.0 배포 목록,6b85ac53bf85e3094fe7944225caa2ecd041b8c81ec560586a16bf3969e45aa7,1206,PC 지문 대기
+687,d9_review_1784_rn_sea_king_hc4,aircraft/d9_review_1784_rn_sea_king_hc4_squadrons.ini,4.4 설치 자료 · tools/unit27.tsv,c9c04b6db658b2fe53df962d40b6afc0a6269fdff22b65858cee43f7739b8241,1250,PC 지문 대기
+691,d9_review_178_fr_lhd_mistral,vessels/d9_review_178_fr_lhd_mistral.ini,4.7.0 배포 목록,0dd964a3c65c008b3f7fabbc43299234c224741e24ef753cac7e60d25cd0e20a,42535,PC 지문 대기
+691,d9_review_178_fr_lhd_mistral,vessels/d9_review_178_fr_lhd_mistral.ini,4.4 설치 자료 · tools/changes1901.tsv,f15aa829320bb5e8a84da1d8344073c496a195bcd764eb181e890e84c796cf9f,42534,PC 지문 대기

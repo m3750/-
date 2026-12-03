@@ -1,0 +1,109 @@
+﻿순번,설치ID,언어표,섹션,키,수정 전,수정 후,근거
+651,d9_review_1736_rcaf_cp-107_mk1_early,aircraft_names,d9_review_1736_rcaf_cp-107_mk1_early,defaultdescription,,브리스틀 브리타니아 여객기를 바탕으로 캐나다가 개발한 장거리 해상초계기다. 이 항목은 CL-28이라는 명칭을 쓰던 아거스 Mk.I 초기형을 다룬다.,공급판 기체·함선 설명 한국어 요약
+651,d9_review_1736_rcaf_cp-107_mk1_early,aircraft_names,d9_review_1736_rcaf_cp-107_mk1_early,default,캐나다 CL-28 아거스 Mk.I 초기,캐나다 CL-28 아거스 Mk.I 초기형,대표명 한글 정리
+651,d9_review_1736_rcaf_cp-107_mk1_early,unit_class_names,displayclassnames,d9_review_1736_rcaf_cp-107_mk1_early,캐나다 CL-28 아거스 Mk.I 초기,캐나다 CL-28 아거스 Mk.I 초기형,도감 함급·기종 표기 일치
+652,d9_review_1737_rcaf_cp-107_mk1_late,aircraft_names,d9_review_1737_rcaf_cp-107_mk1_late,defaultdescription,,캐나다 공군의 장거리 해상초계기 아거스 Mk.I 후기형이다. 피스톤 엔진 네 기를 갖춘 아거스는 긴 체공 시간을 살려 해상 초계 임무를 수행했다.,공급판 기체·함선 설명 한국어 요약
+652,d9_review_1737_rcaf_cp-107_mk1_late,aircraft_names,d9_review_1737_rcaf_cp-107_mk1_late,default,캐나다 CP-107 아거스 Mk.I 후기,캐나다 CP-107 아거스 Mk.I 후기형,대표명 한글 정리
+652,d9_review_1737_rcaf_cp-107_mk1_late,unit_class_names,displayclassnames,d9_review_1737_rcaf_cp-107_mk1_late,캐나다 CP-107 아거스 Mk.I 후기,캐나다 CP-107 아거스 Mk.I 후기형,도감 함급·기종 표기 일치
+653,d9_review_1738_rcaf_cp-107_mk2,aircraft_names,d9_review_1738_rcaf_cp-107_mk2,defaultdescription,,캐나다 공군의 CP-107 아거스 Mk.II 해상초계기다. 제404·405·407·415비행대가 각각 편대로 등록되어 있다.,공급판 기체·함선 설명 한국어 요약
+653,d9_review_1738_rcaf_cp-107_mk2,aircraft_names,d9_review_1738_rcaf_cp-107_mk2,squadron1,캐나다 공군 404 비행대,캐나다 공군 제404비행대,편대 번호·형식 유지
+653,d9_review_1738_rcaf_cp-107_mk2,aircraft_names,d9_review_1738_rcaf_cp-107_mk2,squadron2,캐나다 공군 405 비행대,캐나다 공군 제405비행대,편대 번호·형식 유지
+653,d9_review_1738_rcaf_cp-107_mk2,aircraft_names,d9_review_1738_rcaf_cp-107_mk2,squadron3,캐나다 공군 407 비행대,캐나다 공군 제407비행대,편대 번호·형식 유지
+653,d9_review_1738_rcaf_cp-107_mk2,aircraft_names,d9_review_1738_rcaf_cp-107_mk2,squadron4,캐나다 공군 415 비행대,캐나다 공군 제415비행대,편대 번호·형식 유지
+654,d9_review_1739_rcaf_cp-107_mk2_early,aircraft_names,d9_review_1739_rcaf_cp-107_mk2_early,defaultdescription,,캐나다 공군 아거스 Mk.II의 초기형이다. 이 기체의 편대는 CL-28 명칭과 1959~1967년의 운용 기간으로 설정되어 있다.,공급판 기체·함선 설명 한국어 요약
+654,d9_review_1739_rcaf_cp-107_mk2_early,aircraft_names,d9_review_1739_rcaf_cp-107_mk2_early,default,캐나다 CL-28 아거스 Mk.II 초기,캐나다 CL-28 아거스 Mk.II 초기형,대표명 한글 정리
+654,d9_review_1739_rcaf_cp-107_mk2_early,unit_class_names,displayclassnames,d9_review_1739_rcaf_cp-107_mk2_early,캐나다 CL-28 아거스 Mk.II 초기,캐나다 CL-28 아거스 Mk.II 초기형,도감 함급·기종 표기 일치
+655,d9_review_1740_rcaf_cp-107_mk2_late,aircraft_names,d9_review_1740_rcaf_cp-107_mk2_late,defaultdescription,,CP-107 명칭을 쓰는 캐나다 공군 아거스 Mk.II 후기형이다. 게임에서는 1974~1982년의 편대로 편성한다.,공급판 기체·함선 설명 한국어 요약
+655,d9_review_1740_rcaf_cp-107_mk2_late,aircraft_names,d9_review_1740_rcaf_cp-107_mk2_late,default,캐나다 CP-107 아거스 Mk.II 후기,캐나다 CP-107 아거스 Mk.II 후기형,대표명 한글 정리
+655,d9_review_1740_rcaf_cp-107_mk2_late,unit_class_names,displayclassnames,d9_review_1740_rcaf_cp-107_mk2_late,캐나다 CP-107 아거스 Mk.II 후기,캐나다 CP-107 아거스 Mk.II 후기형,도감 함급·기종 표기 일치
+656,d9_review_1741_rcaf_cp-140_early,aircraft_names,d9_review_1741_rcaf_cp-140_early,defaultdescription,,"아거스를 대체한 캐나다의 해상초계기다. P-3 오라이언 계열 기체를 기반으로 한 CP-140 오로라 초기형으로, 제405·407비행대가 등록되어 있다.",공급판 기체·함선 설명 한국어 요약
+656,d9_review_1741_rcaf_cp-140_early,aircraft_names,d9_review_1741_rcaf_cp-140_early,default,캐나다 CP-140 오로라 초기,캐나다 CP-140 오로라 초기형,대표명 한글 정리
+656,d9_review_1741_rcaf_cp-140_early,unit_class_names,displayclassnames,d9_review_1741_rcaf_cp-140_early,캐나다 CP-140 오로라 초기,캐나다 CP-140 오로라 초기형,도감 함급·기종 표기 일치
+656,d9_review_1741_rcaf_cp-140_early,aircraft_names,d9_review_1741_rcaf_cp-140_early,squadron1,캐나다 공군 405 비행대,캐나다 공군 제405비행대,편대 번호·형식 유지
+656,d9_review_1741_rcaf_cp-140_early,aircraft_names,d9_review_1741_rcaf_cp-140_early,squadron2,캐나다 공군 407 비행대,캐나다 공군 제407비행대,편대 번호·형식 유지
+657,d9_review_1742_rcaf_cp-140_late,aircraft_names,d9_review_1742_rcaf_cp-140_late,defaultdescription,,캐나다의 CP-140 오로라 후기형이다. 제404·405·407·415비행대 편성으로 해상초계 임무에 등장한다.,공급판 기체·함선 설명 한국어 요약
+657,d9_review_1742_rcaf_cp-140_late,aircraft_names,d9_review_1742_rcaf_cp-140_late,default,캐나다 CP-140 오로라 후기,캐나다 CP-140 오로라 후기형,대표명 한글 정리
+657,d9_review_1742_rcaf_cp-140_late,unit_class_names,displayclassnames,d9_review_1742_rcaf_cp-140_late,캐나다 CP-140 오로라 후기,캐나다 CP-140 오로라 후기형,도감 함급·기종 표기 일치
+657,d9_review_1742_rcaf_cp-140_late,aircraft_names,d9_review_1742_rcaf_cp-140_late,squadron1,캐나다 공군 404 비행대,캐나다 공군 제404비행대,편대 번호·형식 유지
+657,d9_review_1742_rcaf_cp-140_late,aircraft_names,d9_review_1742_rcaf_cp-140_late,squadron2,캐나다 공군 405 비행대,캐나다 공군 제405비행대,편대 번호·형식 유지
+657,d9_review_1742_rcaf_cp-140_late,aircraft_names,d9_review_1742_rcaf_cp-140_late,squadron3,캐나다 공군 407 비행대,캐나다 공군 제407비행대,편대 번호·형식 유지
+657,d9_review_1742_rcaf_cp-140_late,aircraft_names,d9_review_1742_rcaf_cp-140_late,squadron4,캐나다 공군 415 비행대,캐나다 공군 제415비행대,편대 번호·형식 유지
+658,d9_review_1743_rcaf_cp-140a,aircraft_names,d9_review_1743_rcaf_cp-140a,defaultdescription,,CP-140A 아크투루스는 캐나다가 훈련과 정찰에 운용한 오라이언 계열 기체다. 게임에서는 제404비행대 소속으로 편성한다.,공급판 기체·함선 설명 한국어 요약
+658,d9_review_1743_rcaf_cp-140a,aircraft_names,d9_review_1743_rcaf_cp-140a,squadron1,캐나다 공군 404 비행대 아크투루스,캐나다 공군 제404비행대 아크투루스,편대 번호·형식 유지
+659,d9_review_1749_rmn_sea_lynx_3,aircraft_names,d9_review_1749_rmn_sea_lynx_3,defaultdescription,,말레이시아 해군 제501비행대 소속으로 등록된 링스 계열 함재헬기다.,공급판 기체·함선 설명 한국어 요약
+659,d9_review_1749_rmn_sea_lynx_3,aircraft_names,d9_review_1749_rmn_sea_lynx_3,squadron1,말레이시아 해군 501 비행대,말레이시아 해군 제501비행대,편대 번호·형식 유지
+660,d9_review_174_fr_ffg_lafayette_modernized,vessel_names,d9_review_174_fr_ffg_lafayette_modernized,defaultdescription,,"프랑스 해군 라파예트급 호위함의 개량형이다. 이 항목에는 라파예트(F710), 쿠르베(F712), 아코니트(F713)가 들어 있다.",공급판 기체·함선 설명 한국어 요약
+660,d9_review_174_fr_ffg_lafayette_modernized,vessel_names,d9_review_174_fr_ffg_lafayette_modernized,default,La Fayette급 modernized,라파예트급 개량형,대표명 한글 정리
+660,d9_review_174_fr_ffg_lafayette_modernized,unit_class_names,displayclassnames,d9_review_174_fr_ffg_lafayette_modernized,La Fayette급 modernized,라파예트급 개량형,도감 함급·기종 표기 일치
+660,d9_review_174_fr_ffg_lafayette_modernized,vessel_names,d9_review_174_fr_ffg_lafayette_modernized,variant1,"La Fayette F710,La Fayette","라파예트 F710,라파예트",공급 원본의 함명·함번·단축명
+660,d9_review_174_fr_ffg_lafayette_modernized,vessel_names,d9_review_174_fr_ffg_lafayette_modernized,variant2,"Courbet F712,Courbet","쿠르베 F712,쿠르베",공급 원본의 함명·함번·단축명
+660,d9_review_174_fr_ffg_lafayette_modernized,vessel_names,d9_review_174_fr_ffg_lafayette_modernized,variant3,"Aconit F713,Aconit","아코니트 F713,아코니트",공급 원본의 함명·함번·단축명
+661,d9_review_1750_rn_aw159,aircraft_names,d9_review_1750_rn_aw159,defaultdescription,,영국 해군 제825비행대의 와일드캣 HMA.2다. 링스 계열을 계승한 AW159의 해상 운용형이다.,공급판 기체·함선 설명 한국어 요약
+661,d9_review_1750_rn_aw159,aircraft_names,d9_review_1750_rn_aw159,squadron1,영국 해군 825 비행대,영국 해군 제825비행대,편대 번호·형식 유지
+662,d9_review_1751_rn_buccaneer_s1,aircraft_names,d9_review_1751_rn_buccaneer_s1,defaultdescription,,버캐니어 S.1은 영국 해군의 쌍발 함재 공격기다. 이 항목은 버캐니어 계열의 초기형을 다룬다.,공급판 기체·함선 설명 한국어 요약
+663,d9_review_1752_rn_buccaneer_s2,aircraft_names,d9_review_1752_rn_buccaneer_s2,defaultdescription,,영국 해군에서 운용한 버캐니어 S.2 함재 공격기다. 제800·801·809비행대의 편성이 들어 있다.,공급판 기체·함선 설명 한국어 요약
+663,d9_review_1752_rn_buccaneer_s2,aircraft_names,d9_review_1752_rn_buccaneer_s2,squadron1,영국 해군 800 비행대,영국 해군 제800비행대,편대 번호·형식 유지
+663,d9_review_1752_rn_buccaneer_s2,aircraft_names,d9_review_1752_rn_buccaneer_s2,squadron2,영국 해군 801 비행대,영국 해군 제801비행대,편대 번호·형식 유지
+663,d9_review_1752_rn_buccaneer_s2,aircraft_names,d9_review_1752_rn_buccaneer_s2,squadron3,영국 해군 809 비행대,영국 해군 제809비행대,편대 번호·형식 유지
+664,d9_review_1753_rn_buccaneer_s2b,aircraft_names,d9_review_1753_rn_buccaneer_s2b,defaultdescription,,영국 공군의 버캐니어 S.2B 공격기다. 게임에서는 제12·15·16비행대 소속으로 등장한다.,공급판 기체·함선 설명 한국어 요약
+664,d9_review_1753_rn_buccaneer_s2b,aircraft_names,d9_review_1753_rn_buccaneer_s2b,squadron1,영국 공군 12 비행대,영국 공군 제12비행대,편대 번호·형식 유지
+664,d9_review_1753_rn_buccaneer_s2b,aircraft_names,d9_review_1753_rn_buccaneer_s2b,squadron2,영국 공군 15 비행대,영국 공군 제15비행대,편대 번호·형식 유지
+664,d9_review_1753_rn_buccaneer_s2b,aircraft_names,d9_review_1753_rn_buccaneer_s2b,squadron3,영국 공군 16 비행대,영국 공군 제16비행대,편대 번호·형식 유지
+665,d9_review_1754_rn_canberra,aircraft_names,d9_review_1754_rn_canberra,defaultdescription,,아르헨티나 공군 소속으로 등록된 캔버라 B.62 폭격기다.,확인된 대표명·편대·분류로 작성
+666,d9_review_1755_rn_f-35b,aircraft_names,d9_review_1755_rn_f-35b,defaultdescription,,영국의 단거리 이륙·수직 착륙 전투기 F-35B 라이트닝이다. 해군 제809비행대와 공군 제617비행대를 선택할 수 있다.,공급판 기체·함선 설명 한국어 요약
+666,d9_review_1755_rn_f-35b,aircraft_names,d9_review_1755_rn_f-35b,squadron1,영국 해군 809 비행대,영국 해군 제809비행대,편대 번호·형식 유지
+666,d9_review_1755_rn_f-35b,aircraft_names,d9_review_1755_rn_f-35b,squadron2,영국 공군 617 비행대,영국 공군 제617비행대,편대 번호·형식 유지
+667,d9_review_1756_rn_frs1,aircraft_names,d9_review_1756_rn_frs1,defaultdescription,,"영국 해군의 함재 전투기 시해리어 FRS.1이다. 제800비행대의 초기 도색과 저시인성 도색, 제801·899비행대의 저시인성 도색이 들어 있다.",확인된 대표명·편대·분류로 작성
+667,d9_review_1756_rn_frs1,aircraft_names,d9_review_1756_rn_frs1,squadron1,영국 해군 800 초기 도색,영국 해군 제800비행대 초기 도색,aircraft/rn_frs1/800_nas/
+667,d9_review_1756_rn_frs1,aircraft_names,d9_review_1756_rn_frs1,squadron2,영국 해군 800 저시인성 도색,영국 해군 제800비행대 저시인성 도색,aircraft/rn_frs1/800_nas_loviz/
+667,d9_review_1756_rn_frs1,aircraft_names,d9_review_1756_rn_frs1,squadron3,영국 해군 801 저시인성 도색,영국 해군 제801비행대 저시인성 도색,aircraft/rn_frs1/801_nas_loviz/
+667,d9_review_1756_rn_frs1,aircraft_names,d9_review_1756_rn_frs1,squadron4,영국 해군 899 저시인성 도색,영국 해군 제899비행대 저시인성 도색,aircraft/rn_frs1/899_nas_loviz/
+668,d9_review_1758_rn_harrierii_gr5,aircraft_names,d9_review_1758_rn_harrierii_gr5,defaultdescription,,영국 공군이 운용한 2세대 해리어 II 계열의 초기 양산형 GR.5 공격기다.,공급판 기체·함선 설명 한국어 요약
+669,d9_review_1759_rn_harrierii_gr7,aircraft_names,d9_review_1759_rn_harrierii_gr7,defaultdescription,,해리어 II GR.7은 영국 공군의 단거리 이륙·수직 착륙 공격기다. GR.5에 이어 등장한 형식이다.,공급판 기체·함선 설명 한국어 요약
+670,d9_review_1761_rn_lynx_has2,aircraft_names,d9_review_1761_rn_lynx_has2,defaultdescription,,영국 해군의 시 링스 HAS.2다. 게임에서는 대잠헬기로 분류한다.,확인된 대표명·편대·분류로 작성
+671,d9_review_1761_rn_lynx_has2_argentina,aircraft_names,d9_review_1761_rn_lynx_has2_argentina,defaultdescription,,아르헨티나 해군 소속으로 편성하는 링스 Mk.23 대잠헬기다.,확인된 대표명·편대·분류로 작성
+672,d9_review_1763_rn_merlin_aew,aircraft_names,d9_review_1763_rn_merlin_aew,defaultdescription,,영국 해군의 멀린 크로스네스트는 함대를 지원하는 공중조기경보 헬기다. 멀린 대잠형에서 파생됐다.,공급판 기체·함선 설명 한국어 요약
+673,d9_review_1764_rn_merlin_hm1,aircraft_names,d9_review_1764_rn_merlin_hm1,defaultdescription,,멀린 HM.1은 영국 해군의 함재 대잠헬기다. 이 항목에는 영국 해군 편대 한 개가 등록되어 있다.,확인된 대표명·편대·분류로 작성
+674,d9_review_1765_rn_merlin_hm2,aircraft_names,d9_review_1765_rn_merlin_hm2,defaultdescription,,영국 해군의 멀린 HM.2 대잠헬기다. 통합 모드에서는 제820비행대로 편성한다.,확인된 대표명·편대·분류로 작성
+674,d9_review_1765_rn_merlin_hm2,aircraft_names,d9_review_1765_rn_merlin_hm2,squadron1,영국 해군 820 비행대,영국 해군 제820비행대,편대 번호·형식 유지
+675,d9_review_1768_rn_nimrod_aew3,aircraft_names,d9_review_1768_rn_nimrod_aew3,defaultdescription,,영국이 섀클턴 조기경보기의 후계기로 개발을 시도한 님로드 AEW.3다. 게임에서는 전시 연구로 도입하는 기체다.,공급판 기체·함선 설명 한국어 요약
+676,d9_review_1769_rn_nimrod_mr1,aircraft_names,d9_review_1769_rn_nimrod_mr1,defaultdescription,,영국 공군의 님로드 MR.1은 제트 추진 해상초계기다. 이 항목은 MR.2 개량 이전의 형식을 다룬다.,공급판 기체·함선 설명 한국어 요약
+677,d9_review_1770_rn_nimrod_mr2,aircraft_names,d9_review_1770_rn_nimrod_mr2,defaultdescription,,영국 공군의 해상초계기 님로드 MR.2다. 기존 MR.1의 해상 감시 장비를 개량한 형식이다.,공급판 기체·함선 설명 한국어 요약
+678,d9_review_1771_rn_nimrod_r1,aircraft_names,d9_review_1771_rn_nimrod_r1,defaultdescription,,영국 공군 제51비행대의 님로드 R.1이다. 해상초계형과 달리 전자 신호 수집을 맡은 정찰기다.,공급판 기체·함선 설명 한국어 요약
+678,d9_review_1771_rn_nimrod_r1,aircraft_names,d9_review_1771_rn_nimrod_r1,squadron1,영국 공군 51 비행대,영국 공군 제51비행대,편대 번호·형식 유지
+679,d9_review_1772_rn_phantom_fg1,aircraft_names,d9_review_1772_rn_phantom_fg1,defaultdescription,,팬텀 FG.1은 영국 해군이 운용한 함재 전투기다. 게임에서는 제892비행대로 편성한다.,공급판 기체·함선 설명 한국어 요약
+679,d9_review_1772_rn_phantom_fg1,aircraft_names,d9_review_1772_rn_phantom_fg1,squadron1,영국 해군 892 비행대,영국 해군 제892비행대,편대 번호·형식 유지
+680,d9_review_1773_rn_sea_gannet,aircraft_names,d9_review_1773_rn_sea_gannet,defaultdescription,,영국 해군의 가넷 AS.4는 항공모함에서 운용한 터보프롭 대잠초계기다. 승무원 세 명이 탑승한다.,공급판 기체·함선 설명 한국어 요약
+681,d9_review_1774_rn_sea_gannet_aew,aircraft_names,d9_review_1774_rn_sea_gannet_aew,defaultdescription,,가넷 AEW.3은 영국 해군의 함재 조기경보기다. 게임에는 제849비행대 소속으로 등장한다.,공급판 기체·함선 설명 한국어 요약
+681,d9_review_1774_rn_sea_gannet_aew,aircraft_names,d9_review_1774_rn_sea_gannet_aew,squadron1,영국 해군 849 비행대,영국 해군 제849비행대,편대 번호·형식 유지
+682,d9_review_1776_rn_sea_gannet_ecm,aircraft_names,d9_review_1776_rn_sea_gannet_ecm,defaultdescription,,가넷 ECM.6은 영국 해군의 가넷 계열 전자전기다. 이 항목에는 제831비행대가 등록되어 있다.,공급판 기체·함선 설명 한국어 요약
+682,d9_review_1776_rn_sea_gannet_ecm,aircraft_names,d9_review_1776_rn_sea_gannet_ecm,squadron1,영국 해군 831 비행대,영국 해군 제831비행대,편대 번호·형식 유지
+683,d9_review_1778_rn_sea_harrier2,aircraft_names,d9_review_1778_rn_sea_harrier2,defaultdescription,,영국 해군의 시해리어 FA.2는 FRS.1을 개량한 함재 전투기다. 제800·801비행대의 FA.2가 등록되어 있다.,공급판 기체·함선 설명 한국어 요약
+683,d9_review_1778_rn_sea_harrier2,aircraft_names,d9_review_1778_rn_sea_harrier2,squadron1,영국 해군 800 비행대 FA.2,영국 해군 제800비행대 FA.2,편대 번호·형식 유지
+683,d9_review_1778_rn_sea_harrier2,aircraft_names,d9_review_1778_rn_sea_harrier2,squadron2,영국 해군 801 비행대 FA.2,영국 해군 제801비행대 FA.2,편대 번호·형식 유지
+684,d9_review_1781_rn_sea_king_aew,aircraft_names,d9_review_1781_rn_sea_king_aew,defaultdescription,,영국 해군 제849비행대가 운용하는 시킹 AEW.5 조기경보헬기다.,공급판 기체·함선 설명 한국어 요약
+684,d9_review_1781_rn_sea_king_aew,aircraft_names,d9_review_1781_rn_sea_king_aew,squadron1,영국 해군 849 비행대,영국 해군 제849비행대,편대 번호·형식 유지
+685,d9_review_1782_rn_sea_king_has5,aircraft_names,d9_review_1782_rn_sea_king_has5,defaultdescription,,시킹 HAS.5는 영국 해군의 대잠헬기다. 게임에서는 영국 해군 편대 한 개로 구성된다.,확인된 대표명·편대·분류로 작성
+686,d9_review_1783_rn_sea_king_has6,aircraft_names,d9_review_1783_rn_sea_king_has6,defaultdescription,,영국 해군이 운용한 시킹 대잠헬기의 HAS.6 형식이다. 해상초계와 대잠 임무에 쓰이는 시킹 계열 기체다.,공급판 기체·함선 설명 한국어 요약
+687,d9_review_1784_rn_sea_king_hc4,aircraft_names,d9_review_1784_rn_sea_king_hc4,defaultdescription,,시킹 HC.4는 영국 해군의 수송헬기다. 편대 목록에는 제846·848비행대가 포함되어 있다.,공급판 기체·함선 설명 한국어 요약
+687,d9_review_1784_rn_sea_king_hc4,aircraft_names,d9_review_1784_rn_sea_king_hc4,squadron2,영국 해군 846 비행대,영국 해군 제846비행대,편대 번호·형식 유지
+687,d9_review_1784_rn_sea_king_hc4,aircraft_names,d9_review_1784_rn_sea_king_hc4,squadron3,영국 해군 848 비행대,영국 해군 제848비행대,편대 번호·형식 유지
+688,d9_review_1787_rn_sea_lynx_has3,aircraft_names,d9_review_1787_rn_sea_lynx_has3,defaultdescription,,영국 해군의 시 링스 HAS.3 대잠헬기다. 제815비행대와 제829비행대 도색이 등록되어 있다.,공급판 기체·함선 설명 한국어 요약
+688,d9_review_1787_rn_sea_lynx_has3,aircraft_names,d9_review_1787_rn_sea_lynx_has3,squadron1,영국 해군 815 비행대,영국 해군 제815비행대,편대 번호·형식 유지
+688,d9_review_1787_rn_sea_lynx_has3,aircraft_names,d9_review_1787_rn_sea_lynx_has3,squadron2,영국 해군 링스 비행대 도색,영국 해군 제829비행대 도색,"Sea Lynx HAS.3 829 NAS,Sea Lynx / 편대 설정 일치"
+689,d9_review_1788_rn_sea_lynx_mk8,aircraft_names,d9_review_1788_rn_sea_lynx_mk8,defaultdescription,,영국 해군 제815비행대의 시 링스 HMA.8이다. 링스 계열의 해상 운용형 다목적 헬기다.,공급판 기체·함선 설명 한국어 요약
+689,d9_review_1788_rn_sea_lynx_mk8,aircraft_names,d9_review_1788_rn_sea_lynx_mk8,squadron1,영국 해군 815 비행대,영국 해군 제815비행대,편대 번호·형식 유지
+690,d9_review_1789_rn_sea_vixen,aircraft_names,d9_review_1789_rn_sea_vixen,defaultdescription,,시 빅슨 FAW.2는 영국 해군의 복좌 함재 전투기다. 두 개의 꼬리동체를 갖춘 드 해빌런드 시 빅슨 계열에 속한다.,공급판 기체·함선 설명 한국어 요약
+691,d9_review_178_fr_lhd_mistral,vessel_names,d9_review_178_fr_lhd_mistral,defaultdescription,,"미스트랄급은 헬기와 상륙정을 운용하고 병력과 차량을 수송하는 프랑스 해군 강습상륙함이다. 미스트랄, 토네르, 딕스뮈드가 등록되어 있다.",공급판 기체·함선 설명 한국어 요약
+691,d9_review_178_fr_lhd_mistral,vessel_names,d9_review_178_fr_lhd_mistral,type,LHD,"LHD,강습상륙함",원본 함종 코드와 함종명
+691,d9_review_178_fr_lhd_mistral,vessel_names,d9_review_178_fr_lhd_mistral,variant2,"Tonnerre L9014,Tonnerre","토네르 L9014,토네르",공급 원본의 함명·함번·단축명
+691,d9_review_178_fr_lhd_mistral,vessel_names,d9_review_178_fr_lhd_mistral,variant3,"Dixmude L9015,Dixmude","딕스뮈드 L9015,딕스뮈드",공급 원본의 함명·함번·단축명
+692,d9_review_1792_rn_wasp,aircraft_names,d9_review_1792_rn_wasp,defaultdescription,,와스프 HAS.1은 영국 해군이 호위함에서도 운용할 수 있도록 개발한 소형 함재 대잠헬기다.,공급판 기체·함선 설명 한국어 요약
+693,d9_review_1793_rn_wasp_has1_brazil,aircraft_names,d9_review_1793_rn_wasp_has1_brazil,defaultdescription,,브라질 해군의 와스프 함재헬기다. 게임에서 브라질 편대의 운용 기간은 1966~1991년이다.,확인된 대표명·편대·분류로 작성
+694,d9_review_1793_rn_wasp_has1_indonesia,aircraft_names,d9_review_1793_rn_wasp_has1_indonesia,defaultdescription,,인도네시아 해군 소속 와스프 함재헬기다. 이 편대는 게임에서 1981~1998년으로 설정되어 있다.,확인된 대표명·편대·분류로 작성
+695,d9_review_1793_rn_wasp_has1_malaysia,aircraft_names,d9_review_1793_rn_wasp_has1_malaysia,defaultdescription,,말레이시아 해군에 배정된 와스프 함재헬기다. 게임의 편대 운용 기간은 1988~2001년이다.,확인된 대표명·편대·분류로 작성
+696,d9_review_1793_rn_wasp_has1_new_zealand,aircraft_names,d9_review_1793_rn_wasp_has1_new_zealand,defaultdescription,,뉴질랜드 해군의 와스프 함재헬기다. 게임에서는 1966~1998년의 뉴질랜드 편대로 등장한다.,확인된 대표명·편대·분류로 작성
+697,d9_review_1793_rn_wasp_has1_south_africa,aircraft_names,d9_review_1793_rn_wasp_has1_south_africa,defaultdescription,,남아프리카 공군의 와스프 헬기다. 게임에서 이 편대는 1963~1990년으로 설정되어 있다.,확인된 대표명·편대·분류로 작성
+698,d9_review_1795_rn_wessex_has1,aircraft_names,d9_review_1795_rn_wessex_has1,defaultdescription,,영국 해군의 웨식스 HAS.1이다. 게임의 웨식스 계열 가운데 대잠 임무용으로 등록된 형식이다.,확인된 대표명·편대·분류로 작성
+699,d9_review_1796_rn_wessex_has3,aircraft_names,d9_review_1796_rn_wessex_has3,defaultdescription,,웨식스 HAS.3은 영국 해군의 대잠헬기다. 편대 목록에서 HAS.1과 별도로 선택할 수 있다.,확인된 대표명·편대·분류로 작성
+700,d9_review_1797_rn_wessex_hu5,aircraft_names,d9_review_1797_rn_wessex_hu5,defaultdescription,,영국 해군이 운용하는 웨식스 HU.5 수송헬기다. 해상 대잠 임무를 맡는 HAS 계열과 구분해 편성한다.,확인된 대표명·편대·분류로 작성

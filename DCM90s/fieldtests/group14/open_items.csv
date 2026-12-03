@@ -1,0 +1,98 @@
+﻿순번,설치ID,항목,상태,대상,후속 대조
+651,d9_review_1736_rcaf_cp-107_mk1_early,텍스처,텍스처 폴더 수정 · 화면 확인 대기,aircraft/rcaf_cp-107/rcaf_cp-107_early_mat.ini/resourcesfolder / aircraft\rcaf_cp-107/rcaf_cp-107_mattextures/,aircraft/rcaf_cp-107/Τextures/
+652,d9_review_1737_rcaf_cp-107_mk1_late,텍스처,텍스처 폴더 수정 · 화면 확인 대기,aircraft/rcaf_cp-107/rcaf_cp-107_late_mat.ini/resourcesfolder / aircraft\rcaf_cp-107/rcaf_cp-107_mattextures/,aircraft/rcaf_cp-107/Τextures/
+653,d9_review_1738_rcaf_cp-107_mk2,텍스처,텍스처 폴더 수정 · 화면 확인 대기,aircraft/rcaf_cp-107/rcaf_cp-107_mat.ini/resourcesfolder / aircraft\rcaf_cp-107/rcaf_cp-107_mattextures/,aircraft/rcaf_cp-107/Τextures/
+654,d9_review_1739_rcaf_cp-107_mk2_early,텍스처,텍스처 폴더 수정 · 화면 확인 대기,aircraft/rcaf_cp-107/rcaf_cp-107_early_mat.ini/resourcesfolder / aircraft\rcaf_cp-107/rcaf_cp-107_mattextures/,aircraft/rcaf_cp-107/Τextures/
+655,d9_review_1740_rcaf_cp-107_mk2_late,텍스처,텍스처 폴더 수정 · 화면 확인 대기,aircraft/rcaf_cp-107/rcaf_cp-107_late_mat.ini/resourcesfolder / aircraft\rcaf_cp-107/rcaf_cp-107_mattextures/,aircraft/rcaf_cp-107/Τextures/
+656,d9_review_1741_rcaf_cp-140_early,설치파일,기준과 다름,aircraft/d9_review_1741_rcaf_cp-140_early.ini,설치본 대조
+659,d9_review_1749_rmn_sea_lynx_3,형식명,통합판 Mk.100 · 공급판 Mk.91A,말레이시아 슈퍼 링스 Mk.100,"Sea Lynx Mk.91A,Sea Lynx"
+659,d9_review_1749_rmn_sea_lynx_3,손상 재질,공급 목록에 개별 파일 없음,models.resourcesdamagematerial / sea_lynx_d_mat.ini,기본 게임 번들과 손상 외형 확인 대기
+661,d9_review_1750_rn_aw159,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1750_rn_aw159.png,인게임 도감 표시 확인
+661,d9_review_1750_rn_aw159,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1750_rn_aw159_1.png
+665,d9_review_1754_rn_canberra,변형·편대,공급 모드에서 대조할 원본 파일 미확보,aircraft/d9_review_1754_rn_canberra_squadrons.ini,통합본과 설치 기록은 별도 확인
+665,d9_review_1754_rn_canberra,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1754_rn_canberra.png,인게임 도감 표시 확인
+665,d9_review_1754_rn_canberra,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1754_rn_canberra_1.png
+666,d9_review_1755_rn_f-35b,상속,원본 확보 · 설치 로딩 대기,#!alias aircraft/usmc_f-35b.ini,"[['3737267013', 'aircraft/usmc_f-35b.ini']]"
+666,d9_review_1755_rn_f-35b,텍스처,다른 공급본의 같은 경로·값 확인,assets/lights/lights_aircraft_beacon_mat.ini/_maintex / assets/lights/textures/ship_lights_rgba.png,3575847216/assets/lights/textures/ship_lights_rgba.png | 3629144864/assets/lights/textures/ship_lights_rgba.png / 재질 3629144864 7e34e45076fe4a4721b458b17f18bf3ddd49c94c3e2f466bf51cbcd7055844fc
+666,d9_review_1755_rn_f-35b,텍스처,다른 공급본의 같은 경로·값 확인,assets/lights/lights_aircraft_beacon_mat.ini/_sequence / assets/lights/textures/NoSequence.png,3575847216/assets/lights/textures/NoSequence.png | 3629144864/assets/lights/textures/NoSequence.png | 3642656500/assets/lights/textures/NoSequence.png / 재질 3629144864 7e34e45076fe4a4721b458b17f18bf3ddd49c94c3e2f466bf51cbcd7055844fc
+666,d9_review_1755_rn_f-35b,텍스처,다른 공급본의 같은 경로·값 확인,assets/lights/lights_aircraft_position_night_mat.ini/_maintex / assets/lights/textures/ship_lights_rgba.png,3575847216/assets/lights/textures/ship_lights_rgba.png | 3629144864/assets/lights/textures/ship_lights_rgba.png / 재질 3629144864 49a9cb46f8a7ddc07a77f57e34e12b169aba2ae1de946e1b445505aebfce7e01
+666,d9_review_1755_rn_f-35b,텍스처,다른 공급본의 같은 경로·값 확인,assets/lights/lights_aircraft_position_night_mat.ini/_sequence / assets/lights/textures/NoSequence.png,3575847216/assets/lights/textures/NoSequence.png | 3629144864/assets/lights/textures/NoSequence.png | 3642656500/assets/lights/textures/NoSequence.png / 재질 3629144864 49a9cb46f8a7ddc07a77f57e34e12b169aba2ae1de946e1b445505aebfce7e01
+667,d9_review_1756_rn_frs1,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1756_rn_frs1.png,인게임 도감 표시 확인
+667,d9_review_1756_rn_frs1,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1756_rn_frs1_1.png
+667,d9_review_1756_rn_frs1,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron2,ui/profiles/d9_review_1756_rn_frs1_2.png
+667,d9_review_1756_rn_frs1,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron3,ui/profiles/d9_review_1756_rn_frs1_3.png
+667,d9_review_1756_rn_frs1,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron4,ui/profiles/d9_review_1756_rn_frs1_4.png
+668,d9_review_1758_rn_harrierii_gr5,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1758_rn_harrierii_gr5.png,인게임 도감 표시 확인
+668,d9_review_1758_rn_harrierii_gr5,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1758_rn_harrierii_gr5_1.png
+669,d9_review_1759_rn_harrierii_gr7,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1759_rn_harrierii_gr7.png,인게임 도감 표시 확인
+669,d9_review_1759_rn_harrierii_gr7,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1759_rn_harrierii_gr7_1.png
+671,d9_review_1761_rn_lynx_has2_argentina,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1761_rn_lynx_has2_argentina.png,인게임 도감 표시 확인
+671,d9_review_1761_rn_lynx_has2_argentina,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1761_rn_lynx_has2_argentina_1.png
+672,d9_review_1763_rn_merlin_aew,재질,공급본별 재질 경로 분리 · 화면 확인 대기,pilot.material / nh90_mat.ini,assets/models/aircraft/merlin/3687145109/NH90_mat.ini / 46e45b97c86639afdd08d8c1cf88abdfe3461861e235828146be803ddd357cbf
+672,d9_review_1763_rn_merlin_aew,재질,공급본별 재질 경로 분리 · 화면 확인 대기,gilet_pilot.material / nh90_mat.ini,assets/models/aircraft/merlin/3687145109/NH90_mat.ini / 46e45b97c86639afdd08d8c1cf88abdfe3461861e235828146be803ddd357cbf
+672,d9_review_1763_rn_merlin_aew,재질,공급본별 재질 경로 분리 · 화면 확인 대기,gilet_crew.material / nh90_mat.ini,assets/models/aircraft/merlin/3687145109/NH90_mat.ini / 46e45b97c86639afdd08d8c1cf88abdfe3461861e235828146be803ddd357cbf
+672,d9_review_1763_rn_merlin_aew,텍스처,공급 목록에서 경로 확인,ships/usn_cvn_nimitz/dark_gray_mat.ini/_maintex / ships/usn_cvn_nimitz/dark_gray_tx.png,3448133380/ships/usn_cvn_nimitz/dark_gray_tx.png | 3461044389/ships/usn_cvn_nimitz/dark_gray_tx.png | 3687145109/ships/usn_cvn_nimitz/dark_gray_tx.png / 재질 3687145109 3a655f6cd3badaf84b4f97a97b6fe79b952786cad997a9ec56dfbab56d638cd0
+672,d9_review_1763_rn_merlin_aew,텍스처,공급 목록에서 경로 확인,ships/usn_cvn_nimitz/dark_gray_mat.ini/_spectex / ships/usn_cvn_nimitz/base_spec.png,3448133380/ships/usn_cvn_nimitz/base_spec.png | 3461044389/ships/usn_cvn_nimitz/base_spec.png | 3687145109/ships/usn_cvn_nimitz/base_spec.png / 재질 3687145109 3a655f6cd3badaf84b4f97a97b6fe79b952786cad997a9ec56dfbab56d638cd0
+672,d9_review_1763_rn_merlin_aew,텍스처,공급 목록에서 경로 확인,ships/usn_cvn_nimitz/dark_gray_mat.ini/_bumpmap / ships/usn_cvn_nimitz/base_nm.png,3448133380/ships/usn_cvn_nimitz/base_nm.png | 3461044389/ships/usn_cvn_nimitz/base_nm.png | 3687145109/ships/usn_cvn_nimitz/base_nm.png / 재질 3687145109 3a655f6cd3badaf84b4f97a97b6fe79b952786cad997a9ec56dfbab56d638cd0
+672,d9_review_1763_rn_merlin_aew,텍스처,공급 목록에서 경로 확인,ships/usn_cvn_nimitz/plan_gray_mat.ini/_spectex / ships/usn_cvn_nimitz/base_spec.png,3448133380/ships/usn_cvn_nimitz/base_spec.png | 3461044389/ships/usn_cvn_nimitz/base_spec.png | 3687145109/ships/usn_cvn_nimitz/base_spec.png / 재질 3687145109 88e84826145a3836d15126782f5767476f040bcedb0656829b642c2342649f94
+672,d9_review_1763_rn_merlin_aew,텍스처,공급 목록에서 경로 확인,ships/usn_cvn_nimitz/plan_gray_mat.ini/_bumpmap / ships/usn_cvn_nimitz/base_nm.png,3448133380/ships/usn_cvn_nimitz/base_nm.png | 3461044389/ships/usn_cvn_nimitz/base_nm.png | 3687145109/ships/usn_cvn_nimitz/base_nm.png / 재질 3687145109 88e84826145a3836d15126782f5767476f040bcedb0656829b642c2342649f94
+673,d9_review_1764_rn_merlin_hm1,재질,공급본별 재질 경로 분리 · 화면 확인 대기,pilot.material / nh90_mat.ini,assets/models/aircraft/merlin/3599752717/NH90_mat.ini / 059cc442792adbe5b7d252a3489bb3eac8b960bd30a7fa0de40b24eeb0eb6c6c
+673,d9_review_1764_rn_merlin_hm1,재질,공급본별 재질 경로 분리 · 화면 확인 대기,crew.material / nh90_mat.ini,assets/models/aircraft/merlin/3599752717/NH90_mat.ini / 059cc442792adbe5b7d252a3489bb3eac8b960bd30a7fa0de40b24eeb0eb6c6c
+673,d9_review_1764_rn_merlin_hm1,재질,공급본별 재질 경로 분리 · 화면 확인 대기,gilet_pilot.material / nh90_mat.ini,assets/models/aircraft/merlin/3599752717/NH90_mat.ini / 059cc442792adbe5b7d252a3489bb3eac8b960bd30a7fa0de40b24eeb0eb6c6c
+673,d9_review_1764_rn_merlin_hm1,재질,공급본별 재질 경로 분리 · 화면 확인 대기,gilet_crew.material / nh90_mat.ini,assets/models/aircraft/merlin/3599752717/NH90_mat.ini / 059cc442792adbe5b7d252a3489bb3eac8b960bd30a7fa0de40b24eeb0eb6c6c
+674,d9_review_1765_rn_merlin_hm2,재질,공급본별 재질 경로 분리 · 화면 확인 대기,pilot.material / nh90_mat.ini,assets/models/aircraft/merlin/3599752717/NH90_mat.ini / 059cc442792adbe5b7d252a3489bb3eac8b960bd30a7fa0de40b24eeb0eb6c6c
+674,d9_review_1765_rn_merlin_hm2,재질,공급본별 재질 경로 분리 · 화면 확인 대기,crew.material / nh90_mat.ini,assets/models/aircraft/merlin/3599752717/NH90_mat.ini / 059cc442792adbe5b7d252a3489bb3eac8b960bd30a7fa0de40b24eeb0eb6c6c
+674,d9_review_1765_rn_merlin_hm2,재질,공급본별 재질 경로 분리 · 화면 확인 대기,gilet_pilot.material / nh90_mat.ini,assets/models/aircraft/merlin/3599752717/NH90_mat.ini / 059cc442792adbe5b7d252a3489bb3eac8b960bd30a7fa0de40b24eeb0eb6c6c
+674,d9_review_1765_rn_merlin_hm2,재질,공급본별 재질 경로 분리 · 화면 확인 대기,gilet_crew.material / nh90_mat.ini,assets/models/aircraft/merlin/3599752717/NH90_mat.ini / 059cc442792adbe5b7d252a3489bb3eac8b960bd30a7fa0de40b24eeb0eb6c6c
+684,d9_review_1781_rn_sea_king_aew,설치파일,기준과 다름,aircraft/d9_review_1781_rn_sea_king_aew_squadrons.ini,설치본 대조
+685,d9_review_1782_rn_sea_king_has5,변형·편대,공급 모드에서 대조할 원본 파일 미확보,aircraft/d9_review_1782_rn_sea_king_has5_squadrons.ini,통합본과 설치 기록은 별도 확인
+685,d9_review_1782_rn_sea_king_has5,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1782_rn_sea_king_has5.png,인게임 도감 표시 확인
+685,d9_review_1782_rn_sea_king_has5,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1782_rn_sea_king_has5_1.png
+687,d9_review_1784_rn_sea_king_hc4,설치파일,기준과 다름,aircraft/d9_review_1784_rn_sea_king_hc4_squadrons.ini,설치본 대조
+688,d9_review_1787_rn_sea_lynx_has3,재질,기존 참조 위치에 원본 재질 확보 · 화면 확인 대기,models.resourcesmaterial / sea_lynx_rn_has3_mat.ini,aircraft/nl_sea_lynx/sea_lynx_rn_has3_mat.ini / e4dc255fdd94ce98d70f22c17887835938f32389cf8dd391d225d8ea7c24b88c
+688,d9_review_1787_rn_sea_lynx_has3,손상 재질,공급 목록에 개별 파일 없음,models.resourcesdamagematerial / sea_lynx_d_mat.ini,기본 게임 번들과 손상 외형 확인 대기
+688,d9_review_1787_rn_sea_lynx_has3,재질,기존 참조 위치에 원본 재질 확보 · 화면 확인 대기,tail.material / sea_lynx_rn_has3_mat.ini,aircraft/nl_sea_lynx/sea_lynx_rn_has3_mat.ini / e4dc255fdd94ce98d70f22c17887835938f32389cf8dd391d225d8ea7c24b88c
+688,d9_review_1787_rn_sea_lynx_has3,재질,기존 참조 위치에 원본 재질 확보 · 화면 확인 대기,pylons.material / sea_lynx_rn_has3_mat.ini,aircraft/nl_sea_lynx/sea_lynx_rn_has3_mat.ini / e4dc255fdd94ce98d70f22c17887835938f32389cf8dd391d225d8ea7c24b88c
+688,d9_review_1787_rn_sea_lynx_has3,재질,기존 참조 위치에 원본 재질 확보 · 화면 확인 대기,rotor_hub.material / sea_lynx_rn_has3_mat.ini,aircraft/nl_sea_lynx/sea_lynx_rn_has3_mat.ini / e4dc255fdd94ce98d70f22c17887835938f32389cf8dd391d225d8ea7c24b88c
+688,d9_review_1787_rn_sea_lynx_has3,재질,기존 참조 위치에 원본 재질 확보 · 화면 확인 대기,blade_1.material / sea_lynx_rn_has3_mat.ini,aircraft/nl_sea_lynx/sea_lynx_rn_has3_mat.ini / e4dc255fdd94ce98d70f22c17887835938f32389cf8dd391d225d8ea7c24b88c
+688,d9_review_1787_rn_sea_lynx_has3,재질,기존 참조 위치에 원본 재질 확보 · 화면 확인 대기,blade_2.material / sea_lynx_rn_has3_mat.ini,aircraft/nl_sea_lynx/sea_lynx_rn_has3_mat.ini / e4dc255fdd94ce98d70f22c17887835938f32389cf8dd391d225d8ea7c24b88c
+688,d9_review_1787_rn_sea_lynx_has3,재질,기존 참조 위치에 원본 재질 확보 · 화면 확인 대기,blade_3.material / sea_lynx_rn_has3_mat.ini,aircraft/nl_sea_lynx/sea_lynx_rn_has3_mat.ini / e4dc255fdd94ce98d70f22c17887835938f32389cf8dd391d225d8ea7c24b88c
+688,d9_review_1787_rn_sea_lynx_has3,재질,기존 참조 위치에 원본 재질 확보 · 화면 확인 대기,blade_4.material / sea_lynx_rn_has3_mat.ini,aircraft/nl_sea_lynx/sea_lynx_rn_has3_mat.ini / e4dc255fdd94ce98d70f22c17887835938f32389cf8dd391d225d8ea7c24b88c
+688,d9_review_1787_rn_sea_lynx_has3,재질,기존 참조 위치에 원본 재질 확보 · 화면 확인 대기,tail_rotor.material / sea_lynx_rn_has3_mat.ini,aircraft/nl_sea_lynx/sea_lynx_rn_has3_mat.ini / e4dc255fdd94ce98d70f22c17887835938f32389cf8dd391d225d8ea7c24b88c
+689,d9_review_1788_rn_sea_lynx_mk8,손상 재질,공급 목록에 개별 파일 없음,models.resourcesdamagematerial / sea_lynx_d_mat.ini,기본 게임 번들과 손상 외형 확인 대기
+691,d9_review_178_fr_lhd_mistral,설치파일,기준과 다름,vessels/d9_review_178_fr_lhd_mistral.ini,설치본 대조
+691,d9_review_178_fr_lhd_mistral,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_178_fr_lhd_mistral.png,인게임 도감 표시 확인
+691,d9_review_178_fr_lhd_mistral,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,variant1,ui/profiles/d9_review_178_fr_lhd_mistral_1.png
+691,d9_review_178_fr_lhd_mistral,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,variant2,ui/profiles/d9_review_178_fr_lhd_mistral_2.png
+691,d9_review_178_fr_lhd_mistral,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,variant3,ui/profiles/d9_review_178_fr_lhd_mistral_3.png
+692,d9_review_1792_rn_wasp,손상 재질,공급 목록에 개별 파일 없음,models.resourcesdamagematerial / wasp_d_mat.ini,기본 게임 번들과 손상 외형 확인 대기
+692,d9_review_1792_rn_wasp,텍스처,공급 목록에서 경로 확인,aircraft/rn_wasp/cockpit.ini/_maintex / aircraft\rn_wasp\cockpittextures\Cockpit Textures.png,3491248180/aircraft/rn_wasp/cockpittextures/Cockpit Textures.png | 3657177519/aircraft/rn_wasp/cockpittextures/Cockpit Textures.png / 재질 3491248180 4503d7ec95dbe2218661d7931d0eed17905bd8ef228dd7ded92862aa58d38b2c
+692,d9_review_1792_rn_wasp,텍스처,공급 목록에서 경로 확인,aircraft/rn_wasp/cockpit.ini/_spectex / aircraft\rn_wasp\cockpittextures\Cockpit_spec.png,3491248180/aircraft/rn_wasp/cockpittextures/Cockpit_spec.png | 3657177519/aircraft/rn_wasp/cockpittextures/Cockpit_spec.png / 재질 3491248180 4503d7ec95dbe2218661d7931d0eed17905bd8ef228dd7ded92862aa58d38b2c
+692,d9_review_1792_rn_wasp,텍스처,공급 목록에서 경로 확인,aircraft/rn_wasp/cockpit.ini/_bumpmap / aircraft\rn_wasp\cockpittextures\Cockpit_normal.png,3491248180/aircraft/rn_wasp/cockpittextures/Cockpit_normal.png | 3657177519/aircraft/rn_wasp/cockpittextures/Cockpit_normal.png / 재질 3491248180 4503d7ec95dbe2218661d7931d0eed17905bd8ef228dd7ded92862aa58d38b2c
+692,d9_review_1792_rn_wasp,텍스처,공급 목록에서 경로 확인,aircraft/rn_wasp/wasp_mat.ini/_maintex / aircraft/rn_wasp/wasp_mattextures/Wasp_Texture.png,3491248180/aircraft/rn_wasp/wasp_mattextures/Wasp_Texture.png | 3657177519/aircraft/rn_wasp/wasp_mattextures/Wasp_Texture.png / 재질 3491248180 db849878aca8f3dbc59603585321c63b27a9b7425c4f42a6da3fded740171075
+692,d9_review_1792_rn_wasp,텍스처,공급 목록에서 경로 확인,aircraft/rn_wasp/wasp_mat.ini/_spectex / aircraft/rn_wasp/wasp_mattextures/Wasp_spec.png,3491248180/aircraft/rn_wasp/wasp_mattextures/Wasp_spec.png | 3657177519/aircraft/rn_wasp/wasp_mattextures/Wasp_spec.png / 재질 3491248180 db849878aca8f3dbc59603585321c63b27a9b7425c4f42a6da3fded740171075
+692,d9_review_1792_rn_wasp,텍스처,공급 목록에서 경로 확인,aircraft/rn_wasp/wasp_mat.ini/_bumpmap / aircraft/rn_wasp/wasp_mattextures/Normal_Map.png,3491248180/aircraft/rn_wasp/wasp_mattextures/Normal_Map.png | 3657177519/aircraft/rn_wasp/wasp_mattextures/Normal_Map.png / 재질 3491248180 db849878aca8f3dbc59603585321c63b27a9b7425c4f42a6da3fded740171075
+693,d9_review_1793_rn_wasp_has1_brazil,변형·편대,공급 모드에서 대조할 원본 파일 미확보,aircraft/d9_review_1793_rn_wasp_has1_brazil_squadrons.ini,통합본과 설치 기록은 별도 확인
+693,d9_review_1793_rn_wasp_has1_brazil,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1793_rn_wasp_has1_brazil.png,인게임 도감 표시 확인
+693,d9_review_1793_rn_wasp_has1_brazil,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1793_rn_wasp_has1_brazil_1.png
+694,d9_review_1793_rn_wasp_has1_indonesia,변형·편대,공급 모드에서 대조할 원본 파일 미확보,aircraft/d9_review_1793_rn_wasp_has1_indonesia_squadrons.ini,통합본과 설치 기록은 별도 확인
+694,d9_review_1793_rn_wasp_has1_indonesia,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1793_rn_wasp_has1_indonesia.png,인게임 도감 표시 확인
+694,d9_review_1793_rn_wasp_has1_indonesia,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1793_rn_wasp_has1_indonesia_1.png
+695,d9_review_1793_rn_wasp_has1_malaysia,변형·편대,공급 모드에서 대조할 원본 파일 미확보,aircraft/d9_review_1793_rn_wasp_has1_malaysia_squadrons.ini,통합본과 설치 기록은 별도 확인
+695,d9_review_1793_rn_wasp_has1_malaysia,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1793_rn_wasp_has1_malaysia.png,인게임 도감 표시 확인
+695,d9_review_1793_rn_wasp_has1_malaysia,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1793_rn_wasp_has1_malaysia_1.png
+696,d9_review_1793_rn_wasp_has1_new_zealand,변형·편대,공급 모드에서 대조할 원본 파일 미확보,aircraft/d9_review_1793_rn_wasp_has1_new_zealand_squadrons.ini,통합본과 설치 기록은 별도 확인
+696,d9_review_1793_rn_wasp_has1_new_zealand,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1793_rn_wasp_has1_new_zealand.png,인게임 도감 표시 확인
+696,d9_review_1793_rn_wasp_has1_new_zealand,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1793_rn_wasp_has1_new_zealand_1.png
+697,d9_review_1793_rn_wasp_has1_south_africa,변형·편대,공급 모드에서 대조할 원본 파일 미확보,aircraft/d9_review_1793_rn_wasp_has1_south_africa_squadrons.ini,통합본과 설치 기록은 별도 확인
+697,d9_review_1793_rn_wasp_has1_south_africa,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1793_rn_wasp_has1_south_africa.png,인게임 도감 표시 확인
+697,d9_review_1793_rn_wasp_has1_south_africa,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1793_rn_wasp_has1_south_africa_1.png
+698,d9_review_1795_rn_wessex_has1,변형·편대,공급 모드에서 대조할 원본 파일 미확보,aircraft/d9_review_1795_rn_wessex_has1_squadrons.ini,통합본과 설치 기록은 별도 확인
+698,d9_review_1795_rn_wessex_has1,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1795_rn_wessex_has1.png,인게임 도감 표시 확인
+698,d9_review_1795_rn_wessex_has1,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1795_rn_wessex_has1_1.png
+699,d9_review_1796_rn_wessex_has3,변형·편대,공급 모드에서 대조할 원본 파일 미확보,aircraft/d9_review_1796_rn_wessex_has3_squadrons.ini,통합본과 설치 기록은 별도 확인
+699,d9_review_1796_rn_wessex_has3,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1796_rn_wessex_has3.png,인게임 도감 표시 확인
+699,d9_review_1796_rn_wessex_has3,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1796_rn_wessex_has3_1.png
+700,d9_review_1797_rn_wessex_hu5,변형·편대,공급 모드에서 대조할 원본 파일 미확보,aircraft/d9_review_1797_rn_wessex_hu5_squadrons.ini,통합본과 설치 기록은 별도 확인
+700,d9_review_1797_rn_wessex_hu5,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1797_rn_wessex_hu5.png,인게임 도감 표시 확인
+700,d9_review_1797_rn_wessex_hu5,편대·변형 미리보기,설치 이미지·게임 캐시 확인 필요,squadron1,ui/profiles/d9_review_1797_rn_wessex_hu5_1.png

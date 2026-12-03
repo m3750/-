@@ -1,0 +1,9 @@
+﻿설치ID,설치 상대경로,이전 보관본,이후 보관본,섹션,필드,이전 값,이후 값
+d9_review_1741_rcaf_cp-140_early,aircraft/d9_review_1741_rcaf_cp-140_early.ini,4.4 설치 자료 · tools/unit27.tsv,4.7.0 배포 목록,sensorsystem8,systemname,GuidancePod,GuidancePodAlignment
+d9_review_1781_rn_sea_king_aew,aircraft/d9_review_1781_rn_sea_king_aew_squadrons.ini,4.4 설치 자료 · tools/unit27.tsv,4.7.0 배포 목록,squadron1,emblemtexture,dcm90s_transparent.png,transparant
+d9_review_1781_rn_sea_king_aew,aircraft/d9_review_1781_rn_sea_king_aew_squadrons.ini,4.4 설치 자료 · tools/unit27.tsv,4.7.0 배포 목록,squadron1,serialnumbertextures,dcm90s_transparent.png,transparant
+d9_review_1784_rn_sea_king_hc4,aircraft/d9_review_1784_rn_sea_king_hc4_squadrons.ini,4.4 설치 자료 · tools/unit27.tsv,4.7.0 배포 목록,squadron2,emblemtexture,dcm90s_transparent.png,transparant
+d9_review_1784_rn_sea_king_hc4,aircraft/d9_review_1784_rn_sea_king_hc4_squadrons.ini,4.4 설치 자료 · tools/unit27.tsv,4.7.0 배포 목록,squadron2,serialnumbertextures,dcm90s_transparent.png,transparant
+d9_review_1784_rn_sea_king_hc4,aircraft/d9_review_1784_rn_sea_king_hc4_squadrons.ini,4.4 설치 자료 · tools/unit27.tsv,4.7.0 배포 목록,squadron3,emblemtexture,dcm90s_transparent.png,transparant
+d9_review_1784_rn_sea_king_hc4,aircraft/d9_review_1784_rn_sea_king_hc4_squadrons.ini,4.4 설치 자료 · tools/unit27.tsv,4.7.0 배포 목록,squadron3,serialnumbertextures,dcm90s_transparent.png,transparant
+d9_review_178_fr_lhd_mistral,vessels/d9_review_178_fr_lhd_mistral.ini,4.4 설치 자료 · tools/changes1901.tsv,4.7.0 배포 목록,weaponmagazinem2,ammunition1,fr_cal_127x99mm,"fr_cal_12,7x99mm"
