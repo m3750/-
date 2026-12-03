@@ -1,0 +1,14 @@
+﻿통합본_SystemName,원본_SystemName,본체_INI_섹션
+d17s_a1268c6ffe03b23c45,AdvancedOptics_FLIR,SensorSystem2
+d17s_bee5f22c92e06a1af4,AN/SPY-1D,SensorSystem3
+d17s_fefce0dc440b7df039,AN/SPS-67(V)3,SensorSystem4|SensorSystem5
+d17s_25dbd8dcbc9dc3ff8f,AN/SQS-53C,SensorSystem9
+d17s_bd510653f1386d9a6b,AN/SQR-19A,SensorSystem10
+d17s_af7fb9f91536e1ea99,AN/SLQ-32A_ESM,SensorSystem11
+d17s_d19c009af7b283a50d,AN/SRS-1A,SensorSystem12
+d17s_ff0e722dd827b3f4ab,UYK-43,SensorSystem13
+d17s_18a23e36362d61f613,GPS,SensorSystem14
+d17s_4a526a8388ea8b736d,AEGIS_Early,CombatSystem1
+d17s_7cd5c51fb6642e23e4,MK41_RSA,WeaponSystem1|WeaponSystem2|WeaponSystem3|WeaponSystem4|WeaponSystem5|WeaponSystem6|WeaponSystem7
+d17s_a7b056aabe78f73c3c,MK41_TLAM,WeaponSystem8|WeaponSystem9|WeaponSystem10|WeaponSystem11|WeaponSystem12
+d17s_43588a071dd9f13429,MK15B,WeaponSystem18|WeaponSystem19
