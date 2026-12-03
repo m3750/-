@@ -1,0 +1,17 @@
+﻿순번,설치ID,항목,상태,대상,후속 대조
+501,d9_review_1532_paf_j-10ce,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1532_paf_j-10ce.png,인게임 도감 표시 확인
+510,d9_review_1540_phl_h-76,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1540_phl_h-76.png,인게임 도감 표시 확인
+512,d9_review_1542_pkna_seakingmk45,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1542_pkna_seakingmk45.png,인게임 도감 표시 확인
+513,d9_review_1543_pkna_seakingmk45a,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1543_pkna_seakingmk45a.png,인게임 도감 표시 확인
+514,d9_review_1546_pla_j-7c,본체 원형,공급판 확장은 확인 · 게임 기본 본체 대조 대기,aircraft/pla_j-7c.ini,configs/s01/3768806209/overrides/aircraft/pla_j-7c.ini
+514,d9_review_1546_pla_j-7c,변형·편대,공급 모드에서 대조할 원본 파일 미확보,aircraft/d9_review_1546_pla_j-7c_squadrons.ini,통합본과 설치 기록은 별도 확인
+514,d9_review_1546_pla_j-7c,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1546_pla_j-7c.png,인게임 도감 표시 확인
+541,d9_review_1582_plaaf_jh7a,재질,동일 공급 원본에서 INI 확보 · 설치·텍스처 실물 대기,texture/mount_mat.ini,texture/mount.png
+541,d9_review_1582_plaaf_jh7a,텍스처,원본 목록에 경로 있음 · 픽셀 실물 미확보,texture/gj_mat.ini / _maintex=texture/gj.png,texture/gj.png
+541,d9_review_1582_plaaf_jh7a,텍스처,원본 목록에 경로 있음 · 픽셀 실물 미확보,texture/j10cdc_mat.ini / _maintex=texture/j10 dc.png,texture/j10 dc.png
+541,d9_review_1582_plaaf_jh7a,텍스처,원본 목록에 경로 있음 · 픽셀 실물 미확보,texture/j10cdc_mat.ini / _spectex=texture/j10 dcspec.png,texture/j10 dcspec.png
+541,d9_review_1582_plaaf_jh7a,텍스처,원본 목록에서 확장자가 붙은 동명 파일 확인 · 게임 로더 해석 대기,texture/jh7a_mat.ini / _bumpmap=texture/jh7-normal,texture/jh7-normal.png
+542,d9_review_1585_plaaf_jz-8f,센서 정의,공급 원본 센서 섹션 복원 · 설치 및 인게임 대기,KZ900_Pod_ESM,configs/s01/3812111085/systems/sensors.ini / da13dc6fe9f54673e64cbf485ae16dbbc9b5eb7ed42d46eedfa37c177442890f
+542,d9_review_1585_plaaf_jz-8f,센서 정의,공급 원본 센서 섹션 복원 · 설치 및 인게임 대기,JZ-8_POD_EO,configs/s01/3812111085/systems/sensors.ini / da13dc6fe9f54673e64cbf485ae16dbbc9b5eb7ed42d46eedfa37c177442890f
+545,d9_review_1588_plaaf_kj-500a,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1588_plaaf_kj-500a.png,인게임 도감 표시 확인
+547,d9_review_1591_plaaf_kj2000,미리보기,설치 이미지·게임 캐시 확인 필요,ui/profiles/d9_review_1591_plaaf_kj2000.png,인게임 도감 표시 확인

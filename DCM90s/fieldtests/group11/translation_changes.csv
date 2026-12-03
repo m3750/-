@@ -1,0 +1,72 @@
+﻿순번,설치ID,언어표,섹션,키,수정 전,수정 후,근거
+501,d9_review_1532_paf_j-10ce,aircraft_names,d9_review_1532_paf_j-10ce,defaultdescription,,"J-10C의 수출형으로, 파키스탄 공군이 운용한다. 회색 도장과 위장 도장 편제를 선택할 수 있다.",공급판 기체·함선 설명 한국어 요약
+502,d9_review_1533_paf_j-7pg,aircraft_names,d9_review_1533_paf_j-7pg,defaultdescription,,파키스탄 공군의 요격기다. 중국제 F-7 계열을 바탕으로 그리포-7 레이더와 항공전자장비를 갖췄다.,공급판 기체·함선 설명 한국어 요약
+503,d9_review_1534_paf_jf-17_blk_i,aircraft_names,d9_review_1534_paf_jf-17_blk_i,defaultdescription,,파키스탄 공군이 운용하는 JF-17 선더의 블록 I 형식이다.,확인된 대표명·편대·분류로 작성
+504,d9_review_1535_paf_jf-17_blk_ii,aircraft_names,d9_review_1535_paf_jf-17_blk_ii,defaultdescription,,파키스탄 공군의 JF-17 블록 II다. 블랙 스파이더스와 블랙 팬서스 비행대 도장을 선택할 수 있다.,확인된 대표명·편대·분류로 작성
+505,d9_review_1536_paf_jf-17_blk_iii,aircraft_names,d9_review_1536_paf_jf-17_blk_iii,defaultdescription,,파키스탄 공군 JF-17 선더의 블록 III 형식이다.,확인된 대표명·편대·분류로 작성
+506,d9_review_1537_paf_mirage_iii,aircraft_names,d9_review_1537_paf_mirage_iii,defaultdescription,,프랑스제 미라주 III를 파키스탄의 ROSE 사업으로 개량한 기체다. 레이더와 항공전자장비를 현대화해 요격과 타격 임무에 사용했다.,공급판 기체·함선 설명 한국어 요약
+507,d9_review_1538_paf_zdk-03,aircraft_names,d9_review_1538_paf_zdk-03,defaultdescription,,"파키스탄 공군의 공중조기경보기로, 카라코람 이글이라는 이름으로 등록돼 있다.",확인된 대표명·편대·분류로 작성
+508,d9_review_1539_ph_f-8h,aircraft_names,d9_review_1539_ph_f-8h,defaultdescription,,"필리핀 공군 제7전술전투비행대가 운용한 F-8H 크루세이더다. 1970년대 후반 도입해 영공 방어를 맡았으며, 부품과 정비 문제로 1988년 비행을 중단했다.",공급판 기체·함선 설명 한국어 요약
+509,d9_review_153_fr_er50_le_bordelais_59_61,vessel_names,d9_review_153_fr_er50_le_bordelais_59_61,defaultdescription,,프랑스 해군 E50형 고속호위함 르 보르들레(F764)의 1959~1961년형이다. 선미 상부구조에 375mm 발사기를 추가했다.,공급판 기체·함선 설명 한국어 요약
+509,d9_review_153_fr_er50_le_bordelais_59_61,vessel_names,d9_review_153_fr_er50_le_bordelais_59_61,default,E50급 le Bordelais,E50급 르 보르들레,공급 원본의 함명
+509,d9_review_153_fr_er50_le_bordelais_59_61,unit_class_names,displayclassnames,d9_review_153_fr_er50_le_bordelais_59_61,E50급 le Bordelais,E50급 르 보르들레,도감·함급명 일치
+509,d9_review_153_fr_er50_le_bordelais_59_61,vessel_names,d9_review_153_fr_er50_le_bordelais_59_61,variant1,"Le Bordelais F764,Le Bordelais","르 보르들레 F764,르 보르들레",원본 함명·함번
+510,d9_review_1540_phl_h-76,aircraft_names,d9_review_1540_phl_h-76,defaultdescription,,민간용 S-76을 바탕으로 한 필리핀 공군의 무장헬기다. 1983년 인도된 기체들은 제15타격비행단에 배속돼 병력 수송과 근접항공지원을 맡았다.,공급판 기체·함선 설명 한국어 요약
+511,d9_review_1541_phl_t28,aircraft_names,d9_review_1541_phl_t28,defaultdescription,,필리핀 공군에서 ‘토라 토라’라 불린 T-28 트로잔이다. 훈련기로 개발됐지만 현지에서는 AT-28D를 경공격 임무에 운용했다.,공급판 기체·함선 설명 한국어 요약
+512,d9_review_1542_pkna_seakingmk45,aircraft_names,d9_review_1542_pkna_seakingmk45,defaultdescription,,웨스트랜드가 시코르스키 S-61을 면허 생산한 시킹 계열의 파키스탄 해군형이다. Mk.45는 대잠·대함 임무에 쓰였다.,공급판 기체·함선 설명 한국어 요약
+513,d9_review_1543_pkna_seakingmk45a,aircraft_names,d9_review_1543_pkna_seakingmk45a,defaultdescription,,"파키스탄 해군 시킹 한 대가 1986년 해상에서 손실된 뒤, 영국 해군의 HAS.Mk.5 한 대를 개조해 도입한 대체 기체다.",공급판 기체·함선 설명 한국어 요약
+514,d9_review_1546_pla_j-7c,aircraft_names,d9_review_1546_pla_j-7c,defaultdescription,,중국 공군의 J-7C 전투기다. 이 항목에는 중국 공군 편대가 등록돼 있다.,확인된 대표명·편대·분류로 작성
+515,d9_review_1549_plaaf_h-6j,aircraft_names,d9_review_1549_plaaf_h-6j,defaultdescription,,H-6K에서 파생된 중국 해군 항공대의 해상 작전형이다. 원양 정찰과 대함 임무를 위해 레이더와 항공전자장비를 개량했다.,공급판 기체·함선 설명 한국어 요약
+516,d9_review_154_fr_er50_le_bordelais_62_76,vessel_names,d9_review_154_fr_er50_le_bordelais_62_76,defaultdescription,,프랑스 해군 르 보르들레(F764)의 1962~1976년형이다. 앞선 편제의 K2 어뢰를 L3로 교체한 사양이다.,공급판 기체·함선 설명 한국어 요약
+516,d9_review_154_fr_er50_le_bordelais_62_76,vessel_names,d9_review_154_fr_er50_le_bordelais_62_76,default,E50급 le Bordelais,E50급 르 보르들레,공급 원본의 함명
+516,d9_review_154_fr_er50_le_bordelais_62_76,unit_class_names,displayclassnames,d9_review_154_fr_er50_le_bordelais_62_76,E50급 le Bordelais,E50급 르 보르들레,도감·함급명 일치
+516,d9_review_154_fr_er50_le_bordelais_62_76,vessel_names,d9_review_154_fr_er50_le_bordelais_62_76,variant1,"Le Bordelais F764,Le Bordelais","르 보르들레 F764,르 보르들레",원본 함명·함번
+517,d9_review_1550_plaaf_h-6k_early,aircraft_names,d9_review_1550_plaaf_h-6k_early,defaultdescription,,소련 Tu-16에서 이어진 H-6 계열의 개량형이다. H-6K는 기체 일부를 재설계하고 엔진과 항공전자장비를 교체했다. 이 항목은 초기형이다.,공급판 기체·함선 설명 한국어 요약
+518,d9_review_1552_plaaf_h-6n,aircraft_names,d9_review_1552_plaaf_h-6n,defaultdescription,,H-6K에서 파생된 중국 공군의 H-6N이다. 공중급유 기능과 새로운 탑재물 운용을 위한 개조가 특징이다.,공급판 기체·함선 설명 한국어 요약
+519,d9_review_1554_plaaf_j-10a,aircraft_names,d9_review_1554_plaaf_j-10a,defaultdescription,,"중국 공군의 단발 다목적 전투기다. 삼각형 주날개 앞에 카나드를 배치했으며, 국산 펄스 도플러 레이더를 탑재했다.",공급판 기체·함선 설명 한국어 요약
+520,d9_review_1555_plaaf_j-10c,aircraft_names,d9_review_1555_plaaf_j-10c,defaultdescription,,중국 공군의 단좌·단발 다목적 전투기다. 카나드와 새 공기흡입구를 채택하고 레이더와 전자전 장비를 개량했다.,공급판 기체·함선 설명 한국어 요약
+521,d9_review_1557_plaaf_j-11,aircraft_names,d9_review_1557_plaaf_j-11,defaultdescription,,러시아제 Su-27SK에서 이어진 중국 공군의 초기 J-11이다. 러시아에서 넘겨받은 부품으로 중국에서 조립한 기체가 포함된다.,공급판 기체·함선 설명 한국어 요약
+522,d9_review_1558_plaaf_j-11a,aircraft_names,d9_review_1558_plaaf_j-11a,defaultdescription,,중국 공군 J-11 계열의 A형이다. 원본 모드는 Su-27SK 계열의 러시아제 기체·장비를 기반으로 한 형식으로 분류한다.,공급판 기체·함선 설명 한국어 요약
+523,d9_review_1559_plaaf_j-11b,aircraft_names,d9_review_1559_plaaf_j-11b,defaultdescription,,Su-27 계열 기체를 바탕으로 엔진과 항공전자장비를 국산화한 J-11B다. 기체 구조에도 복합재를 도입했다.,공급판 기체·함선 설명 한국어 요약
+524,d9_review_155_fr_er50_le_brestois_59_61,vessel_names,d9_review_155_fr_er50_le_brestois_59_61,defaultdescription,,프랑스 해군 고속호위함 르 브레스트와(F762)의 1959~1961년형이다. 선미의 57mm 포탑을 100mm 포탑으로 교체했다.,공급판 기체·함선 설명 한국어 요약
+524,d9_review_155_fr_er50_le_brestois_59_61,vessel_names,d9_review_155_fr_er50_le_brestois_59_61,default,E50급 le Brestois,E50급 르 브레스트와,공급 원본의 함명
+524,d9_review_155_fr_er50_le_brestois_59_61,unit_class_names,displayclassnames,d9_review_155_fr_er50_le_brestois_59_61,E50급 le Brestois,E50급 르 브레스트와,도감·함급명 일치
+524,d9_review_155_fr_er50_le_brestois_59_61,vessel_names,d9_review_155_fr_er50_le_brestois_59_61,variant1,"Le Brestois F762,Le Brestois","르 브레스트와 F762,르 브레스트와",원본 함명·함번
+525,d9_review_1560_plaaf_j-11bg,aircraft_names,d9_review_1560_plaaf_j-11bg,defaultdescription,,중국 공군 J-11B의 중기 개량형이다. 레이더와 항공전자장비를 갱신했다.,공급판 기체·함선 설명 한국어 요약
+526,d9_review_1561_plaaf_j-11bgh,aircraft_names,d9_review_1561_plaaf_j-11bgh,defaultdescription,,J-11B 중기 개량형의 해군 항공대 사양이다. 기종명에 붙은 H가 해군형을 구분한다.,공급판 기체·함선 설명 한국어 요약
+527,d9_review_1562_plaaf_j-11bh,aircraft_names,d9_review_1562_plaaf_j-11bh,defaultdescription,,중국 해군 항공대가 운용하는 J-11B 계열 전투기다. 국산화한 J-11B를 바탕으로 한다.,공급판 기체·함선 설명 한국어 요약
+528,d9_review_1563_plaaf_j-16,aircraft_names,d9_review_1563_plaaf_j-16,defaultdescription,,J-11BS에서 발전한 중국의 복좌 다목적 전폭기다. 국산 엔진과 능동전자주사식 레이더를 채택했다.,공급판 기체·함선 설명 한국어 요약
+529,d9_review_1564_plaaf_j-16d,aircraft_names,d9_review_1564_plaaf_j-16d,defaultdescription,,복좌 J-16에서 파생된 전자전기다. 날개 끝의 전자정보 포드와 날개 아래에 장착하는 전파방해 포드가 외형상 특징이다.,공급판 기체·함선 설명 한국어 요약
+530,d9_review_1565_plaaf_j-20a,aircraft_names,d9_review_1565_plaaf_j-20a,defaultdescription,,중국 공군의 쌍발 스텔스 전투기다. 이 항목에는 J-20A 편제가 등록돼 있다.,공급판 기체·함선 설명 한국어 요약
+531,d9_review_1566_plaaf_j-7e,aircraft_names,d9_review_1566_plaaf_j-7e,defaultdescription,,중국의 J-7 계열 개량형이다. 이중 삼각익과 앞전 플랩을 도입해 기존 J-7과 날개 형상이 달라졌다.,공급판 기체·함선 설명 한국어 요약
+532,d9_review_1567_plaaf_j-7ii,aircraft_names,d9_review_1567_plaaf_j-7ii,defaultdescription,,"J-7 초기 계열의 개량형이다. 원형을 바탕으로 사출좌석과 엔진을 교체했으며, 이 항목에서는 세 항공사단의 도장을 선택할 수 있다.",공급판 기체·함선 설명 한국어 요약
+533,d9_review_1568_plaaf_j-7iiia,aircraft_names,d9_review_1568_plaaf_j-7iiia,defaultdescription,,"중국 공군의 J-7IIIA로, J-7D로도 불린다. J-7III를 바탕으로 엔진과 항공전자장비를 개량했다.",공급판 기체·함선 설명 한국어 요약
+534,d9_review_1569_plaaf_j-8b,aircraft_names,d9_review_1569_plaaf_j-8b,defaultdescription,,"중국 J-8II 계열의 요격기다. J-8B에는 새 엔진과 사격통제 레이더, 전방표시장치가 도입됐다.",공급판 기체·함선 설명 한국어 요약
+535,d9_review_156_fr_er50_le_brestois_62_75,vessel_names,d9_review_156_fr_er50_le_brestois_62_75,defaultdescription,,프랑스 해군 르 브레스트와(F762)의 1962~1975년형이다. L3 어뢰를 도입하고 마스트와 대공·대수상 감시 레이더를 개조했다.,공급판 기체·함선 설명 한국어 요약
+535,d9_review_156_fr_er50_le_brestois_62_75,vessel_names,d9_review_156_fr_er50_le_brestois_62_75,default,E50급 le Brestois,E50급 르 브레스트와,공급 원본의 함명
+535,d9_review_156_fr_er50_le_brestois_62_75,unit_class_names,displayclassnames,d9_review_156_fr_er50_le_brestois_62_75,E50급 le Brestois,E50급 르 브레스트와,도감·함급명 일치
+535,d9_review_156_fr_er50_le_brestois_62_75,vessel_names,d9_review_156_fr_er50_le_brestois_62_75,variant1,"Le Brestois F762,Le Brestois","르 브레스트와 F762,르 브레스트와",원본 함명·함번
+536,d9_review_1570_plaaf_j-8e,aircraft_names,d9_review_1570_plaaf_j-8e,defaultdescription,,초기 J-8 계열의 후기 개량형이다. J-8E는 레이더와 사격통제 컴퓨터를 갱신하고 1992년에 첫 비행을 했다.,공급판 기체·함선 설명 한국어 요약
+537,d9_review_1571_plaaf_j-8f,aircraft_names,d9_review_1571_plaaf_j-8f,defaultdescription,,"J-8II 계열의 개량형으로, 국산 펄스 도플러 레이더와 디지털 사격통제장비를 채택했다. 공군과 해군 항공대 도장을 선택할 수 있다.",공급판 기체·함선 설명 한국어 요약
+538,d9_review_1576_plaaf_j36,aircraft_names,d9_review_1576_plaaf_j36,defaultdescription,,청두의 무미익 3발 시험기를 바탕으로 한 전시 연구형이다. 게임에서는 연구를 통해 도입하는 기체로 편성했다.,공급판 기체·함선 설명 한국어 요약
+539,d9_review_1578_plaaf_j7,aircraft_names,d9_review_1578_plaaf_j7,defaultdescription,,중국 공군 편제에 등록된 J-7G 전투기다.,확인된 대표명·편대·분류로 작성
+540,d9_review_157_fr_er50_le_corse_55_58,vessel_names,d9_review_157_fr_er50_le_corse_55_58,defaultdescription,,"프랑스 해군의 E50형 고속호위함 초기 편제다. 르 코르스(F761), 르 브레스트와(F762), 르 불로네(F763)가 포함된다.",공급판 기체·함선 설명 한국어 요약
+540,d9_review_157_fr_er50_le_corse_55_58,vessel_names,d9_review_157_fr_er50_le_corse_55_58,default,E50급 le Corse,E50급 르 코르스,공급 원본의 함명
+540,d9_review_157_fr_er50_le_corse_55_58,unit_class_names,displayclassnames,d9_review_157_fr_er50_le_corse_55_58,E50급 le Corse,E50급 르 코르스,도감·함급명 일치
+540,d9_review_157_fr_er50_le_corse_55_58,vessel_names,d9_review_157_fr_er50_le_corse_55_58,variant1,"Le Corse F761,Le Corse","르 코르스 F761,르 코르스",원본 함명·함번
+540,d9_review_157_fr_er50_le_corse_55_58,vessel_names,d9_review_157_fr_er50_le_corse_55_58,variant2,"Le Brestois F762,Le Brestois","르 브레스트와 F762,르 브레스트와",원본 함명·함번
+540,d9_review_157_fr_er50_le_corse_55_58,vessel_names,d9_review_157_fr_er50_le_corse_55_58,variant3,"Le Boulonnais F763,Le Boulonnais","르 불로네 F763,르 불로네",원본 함명·함번
+541,d9_review_1582_plaaf_jh7a,aircraft_names,d9_review_1582_plaaf_jh7a,defaultdescription,,"페이바오라는 별칭을 가진 JH-7 계열의 개량형이다. 중국에서 개발한 쌍발 전폭기로, 원본 모드는 2004년에 공개된 JH-7A 사양을 다룬다.",공급판 기체·함선 설명 한국어 요약
+542,d9_review_1585_plaaf_jz-8f,aircraft_names,d9_review_1585_plaaf_jz-8f,defaultdescription,,J-8F를 바탕으로 한 중국 공군의 전술정찰기다. 기체에 광학 정찰장비를 넣고 동체 아래에 정찰 포드를 장착할 수 있다.,공급판 기체·함선 설명 한국어 요약
+543,d9_review_1586_plaaf_kj-3000,aircraft_names,d9_review_1586_plaaf_kj-3000,defaultdescription,,중국의 공중조기경보통제기 시험기를 바탕으로 한 전시 연구형이다. 동체 위의 원반형 레이더 덮개가 특징이다.,공급판 기체·함선 설명 한국어 요약
+544,d9_review_1587_plaaf_kj-500,aircraft_names,d9_review_1587_plaaf_kj-500,defaultdescription,,중국의 중형 공중조기경보기다. 능동전자주사식 레이더로 공중과 해상 표적을 감시하며 항공 작전을 통제한다.,공급판 기체·함선 설명 한국어 요약
+545,d9_review_1588_plaaf_kj-500a,aircraft_names,d9_review_1588_plaaf_kj-500a,defaultdescription,,KJ-500의 개량형이다. 공중급유용 프로브를 추가하고 레이더 관련 장비와 소프트웨어를 갱신했다.,공급판 기체·함선 설명 한국어 요약
+546,d9_review_158_fr_er50_le_corse_59_61,vessel_names,d9_review_158_fr_er50_le_corse_59_61,defaultdescription,,프랑스 해군 E50형 호위함 르 코르스와 르 불로네의 1959~1961년 편제다. 선미 상부구조에 375mm 발사기를 추가한 사양이다.,공급판 기체·함선 설명 한국어 요약
+546,d9_review_158_fr_er50_le_corse_59_61,vessel_names,d9_review_158_fr_er50_le_corse_59_61,default,E50급 le Corse,E50급 르 코르스,공급 원본의 함명
+546,d9_review_158_fr_er50_le_corse_59_61,unit_class_names,displayclassnames,d9_review_158_fr_er50_le_corse_59_61,E50급 le Corse,E50급 르 코르스,도감·함급명 일치
+546,d9_review_158_fr_er50_le_corse_59_61,vessel_names,d9_review_158_fr_er50_le_corse_59_61,variant1,"Le Corse F761,Le Corse","르 코르스 F761,르 코르스",원본 함명·함번
+546,d9_review_158_fr_er50_le_corse_59_61,vessel_names,d9_review_158_fr_er50_le_corse_59_61,variant2,"Le Boulonnais F763,Le Boulonnais","르 불로네 F763,르 불로네",원본 함명·함번
+547,d9_review_1591_plaaf_kj2000,aircraft_names,d9_review_1591_plaaf_kj2000,defaultdescription,,중국 공군의 KJ-2000 공중조기경보기다.,확인된 대표명·편대·분류로 작성
+548,d9_review_1592_plaaf_y-20a,aircraft_names,d9_review_1592_plaaf_y-20a,defaultdescription,,중국의 대형 4발 수송기다. 이 항목은 Y-20 계열의 A형을 다룬다.,공급판 기체·함선 설명 한국어 요약
+549,d9_review_1593_plaaf_y-20b,aircraft_names,d9_review_1593_plaaf_y-20b,defaultdescription,,중국 Y-20 계열의 대형 수송기다. B형에는 터보팬 엔진 네 기를 장착한다.,공급판 기체·함선 설명 한국어 요약
+550,d9_review_1595_plaaf_y-9dz,aircraft_names,d9_review_1595_plaaf_y-9dz,defaultdescription,,중형 수송기 Y-9을 바탕으로 만든 중국 공군의 전자정찰기다. 동체에 부착한 안테나와 정찰용 센서가 수송형과 구별된다.,공급판 기체·함선 설명 한국어 요약

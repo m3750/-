@@ -115,6 +115,19 @@
           "sha256": "f28bf37091e966c3cfa45435a393c5285825192032e575c02d32e9e2a9416e49"
         }
       ]
+    },
+    {
+      "kind": "static_group_audit",
+      "name": "DCM90s_Group11_Checkpoint.zip",
+      "bytes": 756866,
+      "sha256": "fc648158b8d9e6977d0d3a58b7d2319dc6dfe6ab1cf4159eaccc7f18d7c0a2f8",
+      "files": [
+        {
+          "path": "checkpoints/DCM90s_Group11_Checkpoint.zip",
+          "bytes": 756866,
+          "sha256": "fc648158b8d9e6977d0d3a58b7d2319dc6dfe6ab1cf4159eaccc7f18d7c0a2f8"
+        }
+      ]
     }
   ],
   "open_items": [
@@ -129,5 +142,20 @@
     "라팔 M 초기·후기형의 12번 장착점 연결 수정 후 8개 구성에서 포드 표시 확인 대기.",
     "독일 F-4F 계열 3종 18·19번 장착점 6행 중 4행은 선택 가능 CAS 구성, 2행은 선택 목록 외. 8번 ZIP에 공급 원본과 대조 기록 보관.",
     "인도 시킹 Mk.42·42B의 기본·ASW 소노부이 표시와 수동형 전용 구성을 9번 검수본으로 확인. 인도형 알리제의 소노부이 편성 공란은 공급 원본과 일치하며 게임 확인 대기."
-  ]
+  ],
+  "field_audit": {
+    "group10": {
+      "installed_units": 50,
+      "status": "설치 대조, 판본 차이 2개 v4.4 확인. 종합 검수 대기"
+    },
+    "group11": {
+      "ordinal_start": 501,
+      "ordinal_end": 550,
+      "status": "정적 검수·한글 작업본 완료, 시나리오·캠페인 50종 각각 미검증",
+      "path": "fieldtests/group11/README.md"
+    },
+    "next_group": 12,
+    "next_ordinal": 551,
+    "next_id": "d9_review_1596_plaaf_y-9jz"
+  }
 }
