@@ -1,0 +1,21 @@
+{
+  "after.ini": "860bd6e0239881180613cfd7ea886fa451fb5bcda4751d782584cc40947bfc03",
+  "assets.csv": "dc07470bcb895aa398db7f4b2f29e8fddcb4fa3c1ae381c51a3ba8dc0db859de",
+  "before.ini": "380553af319541dacaa3aa699a6e08d9ec3d52c720f9762dae3b38f40c41fbc3",
+  "equipment.csv": "f0698de3b063c017d78dfb84a8906ef04061139164ecb533a58908fd91331e1f",
+  "ini_changes.csv": "6680dc4fa1d1bb27dfa3aa95926e29465dcaa25ad168010573652ebc24b1beb6",
+  "language.csv": "f6518f7f0edccaf2f7c916eddaf20a634a82a1020aaa5c3bf70d4f84a2e404ad",
+  "open_items.csv": "62e9e60abbca4cfbf465ac0347ff6cec92c905fc736093303fe9d5a32b98c37e",
+  "references.csv": "925782ee47380256bb8e8753250e4d7881ae0e1f568f0e1f1a765190b01d8ec0",
+  "review/aircraft/d9_review_1932_usaf_ac-130j.ini": "30d55de8b44c0ee3c74ef89591da0c1927a2724d354903ddfba4902e52ffddfc",
+  "translation_changes.csv": "647a48753839b63fb16650b175a285cdeb0b91d35326a4c5ec0f1f7f57369758",
+  "units.csv": "07ede61cfb570a877954f0e8dacaf9d701cbdfad01c5d4f781cd97fc0a6b5e9d",
+  "units.svg": "a3234dd72c341e2fb36d8a16ddbaf3e5a7ac5784dc1e9ca968b48ba8ced0ae1e",
+  "공급파일.csv": "275abe5a49467d0def97035da6a91370dabc76c63f7fba76d104e4b48510948b",
+  "등록.csv": "4abbdcf846567d0c61c7d2ade99cf2ecfa3400493a751cac25426ad7f772ab3a",
+  "변형_미리보기.csv": "088bf4d1e7799b3eaf6446936f5933f955117aca12304a8431fbc09f223346b5",
+  "부품재질_대조.csv": "632f2a23e3fdd44e9849a495981d82ac4cf982dab45defbd7ab10871de23789e",
+  "전체유닛_재연결.csv": "83f362f389f412b73bd67f104c7707e28c862ba4459edac59e0d88b3846e0363",
+  "참조확인.csv": "5b72ed68f298f4df5f746668f4c3ac6ab677aaad6e85ad746d649a49dcb8bf94",
+  "텍스처_대조.csv": "986875f1f7aa7938690665d3f16baaf9f43f442c882dd3c2f14d6366091b8666"
+}

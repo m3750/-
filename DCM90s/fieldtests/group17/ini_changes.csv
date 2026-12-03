@@ -1,0 +1,2 @@
+﻿설치ID,경로,섹션,수정 전,수정 후,공급 원본 SHA256,수정 전 SHA256,수정 후 SHA256
+d9_review_1932_usaf_ac-130j,aircraft/d9_review_1932_usaf_ac-130j.ini,WeaponSystem1,HideWeaponsInsideSystem=Flase,HideWeaponsInsideSystem=False,1af8de420aaf1b0674c0a21e93cd4f85c4a254ee9def25e0630dea9735be935b,7594c8d1e38339b114c413ace3b39dcca9f6c3cffd682cdeacf1be224ea8e70c,30d55de8b44c0ee3c74ef89591da0c1927a2724d354903ddfba4902e52ffddfc
