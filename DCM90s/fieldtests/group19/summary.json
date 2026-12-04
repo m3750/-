@@ -1,0 +1,37 @@
+{
+  "units": 50,
+  "kinds": {
+    "air": 45,
+    "ship": 5
+  },
+  "installed": {
+    "일치": 100
+  },
+  "changes": 83,
+  "changed_units": 50,
+  "basic_preview": 38,
+  "variants": 171,
+  "variant_preview": 131,
+  "refs": {
+    "공급·통합 장착점 선언": 44,
+    "공급·통합 선언 차이": 2
+  },
+  "airgroups": {
+    "단일 공급 모드 후보": 4
+  },
+  "asset_checks": {
+    "모델·음향·항공 설정": 564,
+    "재질": 1928,
+    "텍스처": 364,
+    "부속 파일": 159
+  },
+  "equipment_labels": {
+    "공유·게임 언어표 확인": 737,
+    "한글 포함": 2
+  },
+  "source_file_comparisons": 99,
+  "model_changes": 1,
+  "scenario_confirmed": 0,
+  "campaign_confirmed": 0,
+  "next": "d9_review_2122_usn_p-3c_late"
+}

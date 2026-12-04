@@ -1,0 +1,24 @@
+{
+  "group": 19,
+  "master_units": 1708,
+  "checked_through": 950,
+  "group19": {
+    "ordinal_start": 901,
+    "ordinal_end": 950,
+    "units": 50,
+    "installed_matches": 100,
+    "installed_differences": 0,
+    "source_file_comparisons": 99,
+    "changed_units": 50,
+    "language_changes": 83,
+    "ini_changes": 1,
+    "scenario_pending": 50,
+    "campaign_pending": 50,
+    "path": "fieldtests/group19/README.md"
+  },
+  "next_group": 20,
+  "next_ordinal": 951,
+  "next_id": "d9_review_2122_usn_p-3c_late",
+  "remaining_units": 758,
+  "remaining_groups": 16
+}

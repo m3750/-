@@ -1,0 +1,169 @@
+﻿순번,설치ID,구분,확인 사항
+902,d9_review_2050_usn_e-2d_japan,편대·변형 미리보기,squadron1
+902,d9_review_2050_usn_e-2d_japan,기본 미리보기,설치 이미지 또는 캐시 확인
+902,d9_review_2050_usn_e-2d_japan,부속 파일,assets/models/aircraft/e-2d/textures/usn_e-2c_nm.png · 크기 일치
+902,d9_review_2050_usn_e-2d_japan,부속 파일,assets/models/aircraft/e-2d/textures/usn_e-2c_spec.png · 크기 일치
+902,d9_review_2050_usn_e-2d_japan,부속 파일,assets/models/aircraft/e-2d/textures/usn_e-2d_tx.png · 크기 일치
+903,d9_review_2050_usn_e-2d_us,편대·변형 미리보기,squadron1
+903,d9_review_2050_usn_e-2d_us,편대·변형 미리보기,squadron2
+903,d9_review_2050_usn_e-2d_us,편대·변형 미리보기,squadron3
+903,d9_review_2050_usn_e-2d_us,편대·변형 미리보기,squadron4
+903,d9_review_2050_usn_e-2d_us,기본 미리보기,설치 이미지 또는 캐시 확인
+905,d9_review_2052_usn_ea-18g,참조,weaponsystem1 / Hardpoint / 공급·통합 선언 차이
+906,d9_review_2053_usn_ea-18g_2020,참조,weaponsystem1 / Hardpoint / 공급·통합 선언 차이
+912,d9_review_2066_usn_f-14a_block60,스테이션 위치,"weaponsystem1 · 선택 구성에서 쓰는 슬롯 9,10 · 명시 기본 위치 확인 대기"
+915,d9_review_2071_usn_f-14e,부속 파일,aircraft/iriaf_f-14a/textures/iff_spec.png · 크기 일치
+915,d9_review_2071_usn_f-14e,부속 파일,aircraft/iriaf_f-14a/textures/iff_tx.png · 크기 일치
+915,d9_review_2071_usn_f-14e,부속 파일,aircraft/iriaf_f-14a/textures/rest_nm.png · 크기 일치
+915,d9_review_2071_usn_f-14e,부속 파일,aircraft/iriaf_f-14a/textures/st21_lex_spec.png · 크기 일치
+915,d9_review_2071_usn_f-14e,부속 파일,aircraft/iriaf_f-14a/textures/st21_lex_tx.png · 크기 일치
+915,d9_review_2071_usn_f-14e,부속 파일,aircraft/iriaf_f-14a/textures/st21_nm.png · 크기 일치
+915,d9_review_2071_usn_f-14e,부속 파일,aircraft/iriaf_f-14a/textures/st21_spec.png · 크기 일치
+915,d9_review_2071_usn_f-14e,부속 파일,aircraft/iriaf_f-14a/textures/st21_tx.png · 크기 일치
+917,d9_review_2073_usn_f-4b,편대·변형 미리보기,squadron1
+917,d9_review_2073_usn_f-4b,기본 미리보기,설치 이미지 또는 캐시 확인
+918,d9_review_2078_usn_f-4s,편대·변형 미리보기,squadron1
+918,d9_review_2078_usn_f-4s,편대·변형 미리보기,squadron2
+918,d9_review_2078_usn_f-4s,편대·변형 미리보기,squadron3
+918,d9_review_2078_usn_f-4s,편대·변형 미리보기,squadron4
+918,d9_review_2078_usn_f-4s,편대·변형 미리보기,squadron5
+918,d9_review_2078_usn_f-4s,편대·변형 미리보기,squadron6
+918,d9_review_2078_usn_f-4s,편대·변형 미리보기,squadron7
+918,d9_review_2078_usn_f-4s,기본 미리보기,설치 이미지 또는 캐시 확인
+919,d9_review_2079_usn_f-8a,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8a_diffuse.png · 크기 일치
+919,d9_review_2079_usn_f-8a,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8e_normalmap.png · 크기 일치
+919,d9_review_2079_usn_f-8a,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8e_specmap.png · 크기 일치
+920,d9_review_207_ger_ffg_f123_1994,부속 파일,assets/ships/ger_f123_brandenburg/f123_anchorchain_mat/f123_anchorchain.png · 크기 일치
+920,d9_review_207_ger_ffg_f123_1994,부속 파일,assets/ships/ger_f123_brandenburg/f123_boat_mat/f123_boat_main.png · 크기 일치
+920,d9_review_207_ger_ffg_f123_1994,부속 파일,assets/ships/ger_f123_brandenburg/f123_boat_mat/f123_boat_main_normal.png · 크기 일치
+920,d9_review_207_ger_ffg_f123_1994,부속 파일,assets/ships/ger_f123_brandenburg/f123_boat_mat/f123_boat_main_spec.png · 크기 일치
+920,d9_review_207_ger_ffg_f123_1994,부속 파일,assets/ships/ger_f123_brandenburg/f123_glass_mat/f123_glass_diff.png · 크기 일치
+920,d9_review_207_ger_ffg_f123_1994,부속 파일,assets/ships/ger_f123_brandenburg/f123_glass_mat/f123_glass_normal.png · 크기 일치
+920,d9_review_207_ger_ffg_f123_1994,부속 파일,assets/ships/ger_f123_brandenburg/f123_glass_mat/f123_glass_spec.png · 크기 일치
+920,d9_review_207_ger_ffg_f123_1994,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main.png · 크기 일치
+920,d9_review_207_ger_ffg_f123_1994,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main_normal.png · 크기 일치
+920,d9_review_207_ger_ffg_f123_1994,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main_old.png · 크기 일치
+920,d9_review_207_ger_ffg_f123_1994,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main_spec.png · 크기 일치
+920,d9_review_207_ger_ffg_f123_1994,부속 파일,assets/ships/ger_f123_brandenburg/f123_net_mat/f123_net_diff.png · 크기 일치
+920,d9_review_207_ger_ffg_f123_1994,부속 파일,assets/ships/ger_f123_brandenburg/f123_superstructure_details_mat/f123_superstructure_details.png · 크기 일치
+920,d9_review_207_ger_ffg_f123_1994,부속 파일,assets/ships/ger_f123_brandenburg/lw08textures/lw08_texture.png · 크기 일치
+921,d9_review_2080_usn_f-8b,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8b_diffuse.png · 크기 일치
+921,d9_review_2080_usn_f-8b,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8e_normalmap.png · 크기 일치
+921,d9_review_2080_usn_f-8b,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8e_specmap.png · 크기 일치
+922,d9_review_2081_usn_f-8c,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8c_diffuse.png · 크기 일치
+922,d9_review_2081_usn_f-8c,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8e_normalmap.png · 크기 일치
+922,d9_review_2081_usn_f-8c,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8e_specmap.png · 크기 일치
+923,d9_review_2082_usn_f-8d,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8d_diffuse.png · 크기 일치
+923,d9_review_2082_usn_f-8d,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8e_normalmap.png · 크기 일치
+923,d9_review_2082_usn_f-8d,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8e_specmap.png · 크기 일치
+924,d9_review_2083_usn_f-8e,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8e_diffuse.png · 크기 일치
+924,d9_review_2083_usn_f-8e,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8e_normalmap.png · 크기 일치
+924,d9_review_2083_usn_f-8e,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8e_specmap.png · 크기 일치
+925,d9_review_2084_usn_f-8h,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8h_diffuse.png · 크기 일치
+925,d9_review_2084_usn_f-8h,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8j_normalmap.png · 크기 일치
+925,d9_review_2084_usn_f-8h,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8j_specmap.png · 크기 일치
+926,d9_review_2085_usn_f-8j,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8j_diffuse.png · 크기 일치
+926,d9_review_2085_usn_f-8j,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8j_normalmap.png · 크기 일치
+926,d9_review_2085_usn_f-8j,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8j_specmap.png · 크기 일치
+927,d9_review_2086_usn_f-8k,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8j_normalmap.png · 크기 일치
+927,d9_review_2086_usn_f-8k,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8j_specmap.png · 크기 일치
+927,d9_review_2086_usn_f-8k,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8k_diffuse.png · 크기 일치
+928,d9_review_2087_usn_f-8l,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8e_normalmap.png · 크기 일치
+928,d9_review_2087_usn_f-8l,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8e_specmap.png · 크기 일치
+928,d9_review_2087_usn_f-8l,부속 파일,assets/models/aircraft/f-8e/textures/usn_f-8l_diffuse.png · 크기 일치
+929,d9_review_2088_usn_f_14d,부속 파일,assets/ships/materials/f14d_tcs_2_tx.png · 크기 일치
+929,d9_review_2088_usn_f_14d,부속 파일,assets/ships/materials/f14d_tcs_3_tx.png · 크기 일치
+929,d9_review_2088_usn_f_14d,부속 파일,assets/ships/materials/f14d_tcs_4_tx.png · 크기 일치
+930,d9_review_208_ger_ffg_f123_2007,부속 파일,assets/ships/ger_f123_brandenburg/f123_anchorchain_mat/f123_anchorchain.png · 크기 일치
+930,d9_review_208_ger_ffg_f123_2007,부속 파일,assets/ships/ger_f123_brandenburg/f123_boat_mat/f123_boat_main.png · 크기 일치
+930,d9_review_208_ger_ffg_f123_2007,부속 파일,assets/ships/ger_f123_brandenburg/f123_boat_mat/f123_boat_main_normal.png · 크기 일치
+930,d9_review_208_ger_ffg_f123_2007,부속 파일,assets/ships/ger_f123_brandenburg/f123_boat_mat/f123_boat_main_spec.png · 크기 일치
+930,d9_review_208_ger_ffg_f123_2007,부속 파일,assets/ships/ger_f123_brandenburg/f123_glass_mat/f123_glass_diff.png · 크기 일치
+930,d9_review_208_ger_ffg_f123_2007,부속 파일,assets/ships/ger_f123_brandenburg/f123_glass_mat/f123_glass_normal.png · 크기 일치
+930,d9_review_208_ger_ffg_f123_2007,부속 파일,assets/ships/ger_f123_brandenburg/f123_glass_mat/f123_glass_spec.png · 크기 일치
+930,d9_review_208_ger_ffg_f123_2007,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main.png · 크기 일치
+930,d9_review_208_ger_ffg_f123_2007,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main_normal.png · 크기 일치
+930,d9_review_208_ger_ffg_f123_2007,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main_old.png · 크기 일치
+930,d9_review_208_ger_ffg_f123_2007,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main_spec.png · 크기 일치
+930,d9_review_208_ger_ffg_f123_2007,부속 파일,assets/ships/ger_f123_brandenburg/f123_net_mat/f123_net_diff.png · 크기 일치
+930,d9_review_208_ger_ffg_f123_2007,부속 파일,assets/ships/ger_f123_brandenburg/f123_superstructure_details_mat/f123_superstructure_details.png · 크기 일치
+930,d9_review_208_ger_ffg_f123_2007,부속 파일,assets/ships/ger_f123_brandenburg/lw08textures/lw08_texture.png · 크기 일치
+930,d9_review_208_ger_ffg_f123_2007,부속 파일,assets/ships/ger_f123_brandenburg/mlg27_main_mat/mlg27_main.png · 크기 일치
+930,d9_review_208_ger_ffg_f123_2007,부속 파일,assets/ships/ger_f123_brandenburg/mlg27_main_mat/mlg27_main_normal.png · 크기 일치
+930,d9_review_208_ger_ffg_f123_2007,부속 파일,assets/ships/ger_f123_brandenburg/mlg27_main_mat/mlg27_main_spec.png · 크기 일치
+933,d9_review_2096_usn_fa-18e_early,편대·변형 미리보기,squadron1
+933,d9_review_2096_usn_fa-18e_early,편대·변형 미리보기,squadron2
+933,d9_review_2096_usn_fa-18e_early,기본 미리보기,설치 이미지 또는 캐시 확인
+934,d9_review_2097_usn_fa-18e_blk3,편대·변형 미리보기,squadron1
+934,d9_review_2097_usn_fa-18e_blk3,편대·변형 미리보기,squadron2
+934,d9_review_2097_usn_fa-18e_blk3,편대·변형 미리보기,squadron3
+934,d9_review_2097_usn_fa-18e_blk3,편대·변형 미리보기,squadron4
+934,d9_review_2097_usn_fa-18e_blk3,기본 미리보기,설치 이미지 또는 캐시 확인
+936,d9_review_2098_usn_fa-18f_early,편대·변형 미리보기,squadron1
+936,d9_review_2098_usn_fa-18f_early,편대·변형 미리보기,squadron2
+936,d9_review_2098_usn_fa-18f_early,기본 미리보기,설치 이미지 또는 캐시 확인
+938,d9_review_2100_usn_fa-18f_blk3c,편대·변형 미리보기,squadron1
+938,d9_review_2100_usn_fa-18f_blk3c,기본 미리보기,설치 이미지 또는 캐시 확인
+939,d9_review_2101_usn_fa_18c_rsa,부속 파일,assets/models/vechicle/aircraft/fa-18c/textures/bru-55_nm.png · 크기 일치
+939,d9_review_2101_usn_fa_18c_rsa,부속 파일,assets/models/vechicle/aircraft/fa-18c/textures/bru-55_spec.png · 크기 일치
+939,d9_review_2101_usn_fa_18c_rsa,부속 파일,assets/models/vechicle/aircraft/fa-18c/textures/bru-55_tex.png · 크기 일치
+939,d9_review_2101_usn_fa_18c_rsa,부속 파일,assets/models/vechicle/aircraft/fa-18c/textures/hull_nm.png · 크기 일치
+939,d9_review_2101_usn_fa_18c_rsa,부속 파일,assets/models/vechicle/aircraft/fa-18c/textures/hull_spec.png · 크기 일치
+939,d9_review_2101_usn_fa_18c_rsa,부속 파일,assets/models/vechicle/aircraft/fa-18c/textures/hull_tex.png · 크기 일치
+939,d9_review_2101_usn_fa_18c_rsa,부속 파일,assets/models/vechicle/aircraft/fa-18c/textures/pod_nm.png · 크기 일치
+939,d9_review_2101_usn_fa_18c_rsa,부속 파일,assets/models/vechicle/aircraft/fa-18c/textures/pod_spec.png · 크기 일치
+939,d9_review_2101_usn_fa_18c_rsa,부속 파일,assets/models/vechicle/aircraft/fa-18c/textures/pod_tex.png · 크기 일치
+941,d9_review_2106_usn_forpostr705,재질 확인,prop_l / ov-10_mat.ini · 외형 재질 실물 확인 대기
+943,d9_review_210_ger_ffg_f123_2015_essm,편대·변형 미리보기,variant1
+943,d9_review_210_ger_ffg_f123_2015_essm,편대·변형 미리보기,variant2
+943,d9_review_210_ger_ffg_f123_2015_essm,편대·변형 미리보기,variant3
+943,d9_review_210_ger_ffg_f123_2015_essm,편대·변형 미리보기,variant4
+943,d9_review_210_ger_ffg_f123_2015_essm,기본 미리보기,설치 이미지 또는 캐시 확인
+943,d9_review_210_ger_ffg_f123_2015_essm,부속 파일,assets/ships/ger_f123_brandenburg/f123_anchorchain_mat/f123_anchorchain.png · 크기 일치
+943,d9_review_210_ger_ffg_f123_2015_essm,부속 파일,assets/ships/ger_f123_brandenburg/f123_boat_mat/f123_boat_main.png · 크기 일치
+943,d9_review_210_ger_ffg_f123_2015_essm,부속 파일,assets/ships/ger_f123_brandenburg/f123_boat_mat/f123_boat_main_normal.png · 크기 일치
+943,d9_review_210_ger_ffg_f123_2015_essm,부속 파일,assets/ships/ger_f123_brandenburg/f123_boat_mat/f123_boat_main_spec.png · 크기 일치
+943,d9_review_210_ger_ffg_f123_2015_essm,부속 파일,assets/ships/ger_f123_brandenburg/f123_glass_mat/f123_glass_diff.png · 크기 일치
+943,d9_review_210_ger_ffg_f123_2015_essm,부속 파일,assets/ships/ger_f123_brandenburg/f123_glass_mat/f123_glass_normal.png · 크기 일치
+943,d9_review_210_ger_ffg_f123_2015_essm,부속 파일,assets/ships/ger_f123_brandenburg/f123_glass_mat/f123_glass_spec.png · 크기 일치
+943,d9_review_210_ger_ffg_f123_2015_essm,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main.png · 크기 일치
+943,d9_review_210_ger_ffg_f123_2015_essm,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main_normal.png · 크기 일치
+943,d9_review_210_ger_ffg_f123_2015_essm,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main_spec.png · 크기 일치
+943,d9_review_210_ger_ffg_f123_2015_essm,부속 파일,assets/ships/ger_f123_brandenburg/f123_net_mat/f123_net_diff.png · 크기 일치
+943,d9_review_210_ger_ffg_f123_2015_essm,부속 파일,assets/ships/ger_f123_brandenburg/f123_superstructure_details_mat/f123_superstructure_details.png · 크기 일치
+943,d9_review_210_ger_ffg_f123_2015_essm,부속 파일,assets/ships/ger_f123_brandenburg/lw08textures/lw08_texture.png · 크기 일치
+943,d9_review_210_ger_ffg_f123_2015_essm,부속 파일,assets/ships/ger_f123_brandenburg/mlg27_main_mat/mlg27_main.png · 크기 일치
+943,d9_review_210_ger_ffg_f123_2015_essm,부속 파일,assets/ships/ger_f123_brandenburg/mlg27_main_mat/mlg27_main_normal.png · 크기 일치
+943,d9_review_210_ger_ffg_f123_2015_essm,부속 파일,assets/ships/ger_f123_brandenburg/mlg27_main_mat/mlg27_main_spec.png · 크기 일치
+944,d9_review_2113_usn_hh-60h,편대·변형 미리보기,squadron1
+944,d9_review_2113_usn_hh-60h,편대·변형 미리보기,squadron2
+944,d9_review_2113_usn_hh-60h,편대·변형 미리보기,squadron3
+944,d9_review_2113_usn_hh-60h,편대·변형 미리보기,squadron4
+944,d9_review_2113_usn_hh-60h,편대·변형 미리보기,squadron5
+944,d9_review_2113_usn_hh-60h,편대·변형 미리보기,squadron6
+944,d9_review_2113_usn_hh-60h,기본 미리보기,설치 이미지 또는 캐시 확인
+944,d9_review_2113_usn_hh-60h,하위 모형,"H60_sonar_Parts_A · 명시 섹션 없음, 게임 메시 확인 대기"
+947,d9_review_2117_usn_mh-60s,편대·변형 미리보기,squadron1
+947,d9_review_2117_usn_mh-60s,편대·변형 미리보기,squadron2
+947,d9_review_2117_usn_mh-60s,편대·변형 미리보기,squadron3
+947,d9_review_2117_usn_mh-60s,편대·변형 미리보기,squadron4
+947,d9_review_2117_usn_mh-60s,편대·변형 미리보기,squadron5
+947,d9_review_2117_usn_mh-60s,편대·변형 미리보기,squadron6
+947,d9_review_2117_usn_mh-60s,편대·변형 미리보기,squadron7
+947,d9_review_2117_usn_mh-60s,기본 미리보기,설치 이미지 또는 캐시 확인
+948,d9_review_2119_usn_orlan10705,하위 모형,"Prop · 명시 섹션 없음, 게임 메시 확인 대기"
+949,d9_review_211_ger_ffg_f123_2025_mlu,부속 파일,assets/ships/ger_f123_brandenburg/f123_anchorchain_mat/f123_anchorchain.png · 크기 일치
+949,d9_review_211_ger_ffg_f123_2025_mlu,부속 파일,assets/ships/ger_f123_brandenburg/f123_boat_mat/f123_boat_main.png · 크기 일치
+949,d9_review_211_ger_ffg_f123_2025_mlu,부속 파일,assets/ships/ger_f123_brandenburg/f123_boat_mat/f123_boat_main_normal.png · 크기 일치
+949,d9_review_211_ger_ffg_f123_2025_mlu,부속 파일,assets/ships/ger_f123_brandenburg/f123_boat_mat/f123_boat_main_spec.png · 크기 일치
+949,d9_review_211_ger_ffg_f123_2025_mlu,부속 파일,assets/ships/ger_f123_brandenburg/f123_glass_mat/f123_glass_diff.png · 크기 일치
+949,d9_review_211_ger_ffg_f123_2025_mlu,부속 파일,assets/ships/ger_f123_brandenburg/f123_glass_mat/f123_glass_normal.png · 크기 일치
+949,d9_review_211_ger_ffg_f123_2025_mlu,부속 파일,assets/ships/ger_f123_brandenburg/f123_glass_mat/f123_glass_spec.png · 크기 일치
+949,d9_review_211_ger_ffg_f123_2025_mlu,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main.png · 크기 일치
+949,d9_review_211_ger_ffg_f123_2025_mlu,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main_normal.png · 크기 일치
+949,d9_review_211_ger_ffg_f123_2025_mlu,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main_spec.png · 크기 일치
+949,d9_review_211_ger_ffg_f123_2025_mlu,부속 파일,assets/ships/ger_f123_brandenburg/f123_net_mat/f123_net_diff.png · 크기 일치
+949,d9_review_211_ger_ffg_f123_2025_mlu,부속 파일,assets/ships/ger_f123_brandenburg/f123_superstructure_details_mat/f123_superstructure_details.png · 크기 일치
+950,d9_review_2122_usn_p-3c_early,공급 편대 사본,공급 카탈로그의 P-3C 본체만 확인. 통합 편대는 Base.zip·레지스트리·설치 보고서로 확인
+950,d9_review_2122_usn_p-3c_early,편대·변형 미리보기,squadron1
+950,d9_review_2122_usn_p-3c_early,기본 미리보기,설치 이미지 또는 캐시 확인
