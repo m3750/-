@@ -1,0 +1,467 @@
+{
+ "builds": [
+  "5a845e799337fb6b4f6cbe0a7987817d8d43d3d6892678ab143e718f972bf7cf",
+  "61d1ea23cbeabaa9e37d6edc0f056f78648bbdec2dadbe47fdc11835c90ebcf9",
+  "a9305b2d87cf5bd7ee6d33986474bcbf93eafcc97a7a4c4ca47f5100f4c69f2d",
+  "e4221f6c253a0480a6c7e3284271bf293a125e4ce54a2c55d6cd9dff8a519777",
+  "e5c5f83ab776496af1c83449f3ee7daf4bc38a5c4df6c29d69c0cbb61562975a"
+ ],
+ "rounds": {
+  "d9m481_2db5c65e1e9178": {
+   "after": "d422842aa604944ea0ce0af66c38b1f5af52431a319ba729df2bef2be88b02d7",
+   "before": "fea1111e433dd20a7dc880d00997b5121b2ea617466ea5179b5d518307381f9f",
+   "edits": [
+    [
+     "Guidance",
+     "MaxLaunchRange",
+     "10.8",
+     "8.09"
+    ]
+   ],
+   "en": "PL-8,PL-8,AAM,PL-8",
+   "ko": "PL-8,PL-8,공대공 미사일,공대공 미사일",
+   "name": "PL-8",
+   "original": "plaaf_pl-8",
+   "providers": [
+    "3812111085"
+   ]
+  },
+  "d9m481_38fa6cb5485bdc": {
+   "after": "2fb198a434c2df6dc35d0a543d19943bd77b76a8cca87a2ec669cade0987bd63",
+   "before": "dac26953659efa19ef3d5b6a018babcc4332e2635c4be68f796a6d8709c754d6",
+   "edits": [
+    [
+     "WarheadData",
+     "Power",
+     "110",
+     "80"
+    ],
+    [
+     "Guidance",
+     "MaxLaunchRange",
+     "995",
+     "700"
+    ]
+   ],
+   "en": "YJ-20,YJ-20,SSM,YJ-20",
+   "ko": "YJ-20,YJ-20,함대함 미사일,함대함 미사일",
+   "name": "YJ-20",
+   "original": "plan_yj-20",
+   "providers": [
+    "3775128499"
+   ]
+  },
+  "d9m481_39b747564b714a": {
+   "after": "38dbd9ff1e59ff629f40b58e97fe134cdd4810387e412e4614de42eb6649544b",
+   "before": "54552d59c65da4ac949081c0517d83392c62b0c2bb996788f635ee1dda9d989c",
+   "edits": [
+    [
+     "General",
+     "Mass",
+     "850",
+     "715"
+    ]
+   ],
+   "en": "YJ-83,YJ-83,SSM,YJ-83",
+   "ko": "YJ-83,YJ-83,함대함 미사일,함대함 미사일",
+   "name": "YJ-83",
+   "original": "d17a_32ed78b5dc94d1a8f3",
+   "providers": []
+  },
+  "d9m481_4a1b26e337b2c9": {
+   "after": "df8005439338ff1a0d5b77dcc77f217e5f054f7ca3fd60e30ad0f7b5f6568efb",
+   "before": "c01725b381c3810da45118d92737c11647132b8727343c7297392fb7ba685bab",
+   "edits": [
+    [
+     "Guidance",
+     "MaxLaunchRange",
+     "28.8",
+     "9.7"
+    ]
+   ],
+   "en": "PL-4,PL-4,AAM,PL-4",
+   "ko": "PL-4,PL-4,공대공 미사일,공대공 미사일",
+   "name": "PL-4",
+   "original": "ls_pl4",
+   "providers": [
+    "3798136099"
+   ]
+  },
+  "d9m481_524ef7638b2372": {
+   "after": "e15e636c80c89fce0a81dc0e9bc7c3534f377a749deb3a6e8688711746274f4d",
+   "before": "91ad4c4087e0f55885c3885ef01010b98d170d10b1669a0d69937c0a785220f4",
+   "edits": [
+    [
+     "General",
+     "Mass",
+     "205",
+     "199"
+    ]
+   ],
+   "en": "PL-12,PL-12,AAM,PL-12",
+   "ko": "PL-12,PL-12,공대공 미사일,공대공 미사일",
+   "name": "PL-12",
+   "original": "plaaf_pl-12",
+   "providers": [
+    "3812111085"
+   ]
+  },
+  "d9m481_943a1f3aa0e3d4": {
+   "after": "0a2927ec22b6bd8a930673a93e5dda6efd09d107ae2444a89d00926ea352832e",
+   "before": "8d46250fa4761498082e6e4658ce5a8ad2c54ee56d4a6b3c543a8ed5d782eff2",
+   "edits": [
+    [
+     "WarheadData",
+     "Power",
+     "220",
+     "39"
+    ]
+   ],
+   "en": "KD-88,KD-88,ASM,KD-88",
+   "ko": "KD-88,KD-88,공대지 미사일,공대지 미사일",
+   "name": "KD-88",
+   "original": "plaaf_kd-88",
+   "providers": [
+    "3526982088"
+   ]
+  },
+  "d9m481_a42988f27b0e8b": {
+   "after": "c4e3cac3e17094828a22c720d92087d1c2fb42f750e949fafd9acf433a40c2ec",
+   "before": "d895ef753bdcd6f1f30a34c0be3b1b3d242739eef2b26dd17a13498d8a29a76f",
+   "edits": [
+    [
+     "WarheadData",
+     "Power",
+     "110",
+     "80"
+    ],
+    [
+     "Guidance",
+     "MaxLaunchRange",
+     "995",
+     "700"
+    ]
+   ],
+   "en": "YJ-20,YJ-20,SSM,YJ-20",
+   "ko": "YJ-20,YJ-20,함대함 미사일,함대함 미사일",
+   "name": "YJ-20",
+   "original": "d17a_98a7e343c4366e5b5b",
+   "providers": []
+  },
+  "d9m481_ae43d309157e41": {
+   "after": "9ab94c31f91d9c73106b2c6976d902b000269359fa3c1035664b5fe822ed3a71",
+   "before": "14fa717e8498abac065460e5c0f640927e82b3fa732010f605f78fbeb574927b",
+   "edits": [
+    [
+     "General",
+     "Mass",
+     "850",
+     "715"
+    ]
+   ],
+   "en": "YJ-83,YJ-83,SSM,YJ-83",
+   "ko": "YJ-83,YJ-83,함대함 미사일,함대함 미사일",
+   "name": "YJ-83",
+   "original": "plan_yj-83",
+   "providers": [
+    "3775128499"
+   ]
+  },
+  "d9m481_b4c72115296fcb": {
+   "after": "ffca4a0c53d4bb782fec48ea8843a3aea38b576a76f9aa54d27f56aa0d983887",
+   "before": "7e064d612166e7bbd462ecb0d19d1dd3f6eb6d5fa12650d9ba01aa068156d0e4",
+   "edits": [
+    [
+     "Guidance",
+     "MaxLaunchRange",
+     "37.83",
+     "26.99"
+    ]
+   ],
+   "en": "Kh-31A,Kh-31A,ASM,Kh-31A",
+   "ko": "Kh-31A,Kh-31A,공대함 미사일,공대함 미사일",
+   "name": "Kh-31A",
+   "original": "d17a_3cd3f8cd514a1281fe",
+   "providers": []
+  },
+  "d9m481_ccb4a3e7d07843": {
+   "after": "b70c32a57b71dddc66f0ac035e7296fa61ac93e7da52545f5f043e28abea7a4a",
+   "before": "523d71ee1e15664b9409c9168e82876271c985ecee2017338890e7408929752b",
+   "edits": [
+    [
+     "General",
+     "Mass",
+     "715",
+     "555"
+    ],
+    [
+     "WarheadData",
+     "Power",
+     "220",
+     "39"
+    ]
+   ],
+   "en": "YJ-83,YJ-83,ASM,YJ-83",
+   "ko": "YJ-83,YJ-83,공대함 미사일,공대함 미사일",
+   "name": "YJ-83",
+   "original": "plaaf_yj-83",
+   "providers": [
+    "3526982088"
+   ]
+  },
+  "d9m481_dcd3e715c81f45": {
+   "after": "2a859358338135ef4b1046be730dcd46f8916f937e6936fbabcc5f78706c0ecb",
+   "before": "7b10bcb770dbfea2c1997b19a7c7b60f5b7f5bd4ceec37cca86bf76f5da6d393",
+   "edits": [
+    [
+     "Guidance",
+     "MaxLaunchRange",
+     "37.83",
+     "26.99"
+    ]
+   ],
+   "en": "Kh-31A,Kh-31A,ASM,Kh-31A",
+   "ko": "Kh-31A,Kh-31A,공대함 미사일,공대함 미사일",
+   "name": "Kh-31A",
+   "original": "su_as-17",
+   "providers": [
+    "3434072450"
+   ]
+  }
+ },
+ "units": {
+  "d9_plan_type_051c_ce75ae_e": {
+   "after": "4deaaf049d75375acca9bcd0cb4873ed5c3e2b17e13e09ca305f99ad3564e13a",
+   "before": "547dbcf1dd131d341e70f086d8b8fe678ef312c1edc0328babc5e6303daf9d39",
+   "map": {
+    "d17a_32ed78b5dc94d1a8f3": "d9m481_39b747564b714a"
+   },
+   "path": "vessels/d9_plan_type_051c_ce75ae_e.ini"
+  },
+  "d9_plan_type_052b_2004_d37f79_e": {
+   "after": "df30625807bb04a2a5b176fb5bdac887268084aa581667c24295d58ea5167a36",
+   "before": "4934e50841df5d5d051e8b5a7d72984dcde9b4467bfae23188825fa30406349c",
+   "map": {
+    "d17a_32ed78b5dc94d1a8f3": "d9m481_39b747564b714a"
+   },
+   "path": "vessels/d9_plan_type_052b_2004_d37f79_e.ini"
+  },
+  "d9_plan_type_053h3_p1_af4c48_e": {
+   "after": "2d809f6ad1808c7adcb47196c910119c80050eea42d75086ee2821e32c78345a",
+   "before": "19db8072a8690a30fe5fc23e7bf38cf6bcb62eaf1638e9aa35ae6ce12e2c74ac",
+   "map": {
+    "d17a_32ed78b5dc94d1a8f3": "d9m481_39b747564b714a"
+   },
+   "path": "vessels/d9_plan_type_053h3_p1_af4c48_e.ini"
+  },
+  "d9_plan_type_053h3_p2_aeba5b_e": {
+   "after": "afc86055880acf62336b9795ba5a7476f63f56e4b570feecf8d97fdbe6e1a9d4",
+   "before": "fbae6b4883f1a5b4c48b85e91be2f88e59c21d1a2a72bb719974da0d3cf5658b",
+   "map": {
+    "d17a_32ed78b5dc94d1a8f3": "d9m481_39b747564b714a"
+   },
+   "path": "vessels/d9_plan_type_053h3_p2_aeba5b_e.ini"
+  },
+  "d9_plan_type_055_2026_2368dd_e": {
+   "after": "3d761f3b3905e61f2a4e92e168135c79e4cfa2426ed5d2c3efecfb3afe68dbd4",
+   "before": "d4eedd825dcf7037eb18c51aeeaecc37442f524d9233f90e41a59775ba0a8dbb",
+   "map": {
+    "d17a_98a7e343c4366e5b5b": "d9m481_a42988f27b0e8b"
+   },
+   "path": "vessels/d9_plan_type_055_2026_2368dd_e.ini"
+  },
+  "d9_review_1491_ls_j13": {
+   "after": "ad988e226cdd3122276011f126a5b5c0aa3a63187c21331b428d2527821ffab4",
+   "before": "eb1c22fae29df436cd6cf32abbf51504b9be9389d5b8adad7d90257089e891bd",
+   "map": {
+    "ls_pl4": "d9m481_4a1b26e337b2c9"
+   },
+   "path": "aircraft/d9_review_1491_ls_j13.ini"
+  },
+  "d9_review_1498_ls_q-5_ii": {
+   "after": "0eba4d36d0100ea237241a653fb03c1df355645c75dec86db8dee43ab3a94dd8",
+   "before": "491cd96ff72eb1f6d07405340bb2fb9872bac9a222282a9fc1c1399831cb7ef6",
+   "map": {
+    "ls_pl4": "d9m481_4a1b26e337b2c9"
+   },
+   "path": "aircraft/d9_review_1498_ls_q-5_ii.ini"
+  },
+  "d9_review_1554_plaaf_j-10a": {
+   "after": "4fe38d15b296441fe3e1cdcf9f5821dd670749340b8941a76f6c371099220319",
+   "before": "65cb50f1ab89742925216b5d21d4fa2743e192cc104aa746bb1d09d552ddb5a6",
+   "map": {
+    "plaaf_pl-12": "d9m481_524ef7638b2372"
+   },
+   "path": "aircraft/d9_review_1554_plaaf_j-10a.ini"
+  },
+  "d9_review_1559_plaaf_j-11b": {
+   "after": "82468c922eff599c11fd38fad9327f3ee709f4661c843a4900b9a1d371d380c3",
+   "before": "4a49c5df8f6f28308607a9364de40df8d68386962103f0402ed5c1d38e73d19d",
+   "map": {
+    "plaaf_pl-12": "d9m481_524ef7638b2372"
+   },
+   "path": "aircraft/d9_review_1559_plaaf_j-11b.ini"
+  },
+  "d9_review_1562_plaaf_j-11bh": {
+   "after": "4903fdd1b23daca4dfe91faddd27d97842e710e73348dff07ad983585dd5ecc1",
+   "before": "0bcadd15070e03dcc04795d14d32fed8b571144a39392f058065d458bd2f05c5",
+   "map": {
+    "plaaf_pl-12": "d9m481_524ef7638b2372"
+   },
+   "path": "aircraft/d9_review_1562_plaaf_j-11bh.ini"
+  },
+  "d9_review_1566_plaaf_j-7e": {
+   "after": "999b20bde0f14d20a6cec02b1d3a239becbeb40f048b46d42da0d680800b59cf",
+   "before": "3c66299b4e4be8a32c06d7458067edf2a2cffbe332fbdbad7e3e30779af99b1b",
+   "map": {
+    "plaaf_pl-8": "d9m481_2db5c65e1e9178"
+   },
+   "path": "aircraft/d9_review_1566_plaaf_j-7e.ini"
+  },
+  "d9_review_1571_plaaf_j-8f": {
+   "after": "569fd1c1c4e4a886007ae619fdcc8ba7df402de06d7f1a9b8a9fbdc4e9d0c885",
+   "before": "592a7768705e3e2d304ca1704b4123cc20ba0d59abcb1415507bc093336c6297",
+   "map": {
+    "plaaf_pl-12": "d9m481_524ef7638b2372"
+   },
+   "path": "aircraft/d9_review_1571_plaaf_j-8f.ini"
+  },
+  "d9_review_1582_plaaf_jh7a": {
+   "after": "9ac5adf36592b5a450dbed671dfd7db17e1429ddff159a90c8bde4b8238776de",
+   "before": "e8fafb88de5ec820589362c2ff9328937bf4d1e3cf4e7483e0ae302eb12ece1b",
+   "map": {
+    "plaaf_kd-88": "d9m481_943a1f3aa0e3d4",
+    "plaaf_yj-83": "d9m481_ccb4a3e7d07843"
+   },
+   "path": "aircraft/d9_review_1582_plaaf_jh7a.ini"
+  },
+  "d9_review_1585_plaaf_jz-8f": {
+   "after": "110643b9ca63a1888683618d5c7df1446340419b4478e86def0306ede53eb8bf",
+   "before": "2e45565afebd19d3757cf2848c770353d7b3d02c44de1ce8ff2747467271122d",
+   "map": {
+    "plaaf_pl-12": "d9m481_524ef7638b2372"
+   },
+   "path": "aircraft/d9_review_1585_plaaf_jz-8f.ini"
+  },
+  "d9_review_2263_wp_su-30mkk": {
+   "after": "b65a36a192806ca94969a2d42e8a710a00bd5d1e5a79ae6f4fd838cb2e235eea",
+   "before": "bfa44554f338058a97685316241a786968fba47fe1a67041ced606f391f9d475",
+   "map": {
+    "su_as-17": "d9m481_dcd3e715c81f45"
+   },
+   "path": "aircraft/d9_review_2263_wp_su-30mkk.ini"
+  },
+  "d9_review_507_plan_type_051b_1997": {
+   "after": "5eaa4f1b75659cdd646c0aea2041af85199f437e1ae4ead062957f1adbaf40cd",
+   "before": "de0599d86fe2905afb704f54c6cfdb688d2389ab090b9071da7da3e6dd1577f1",
+   "map": {
+    "plan_yj-83": "d9m481_ae43d309157e41"
+   },
+   "path": "vessels/d9_review_507_plan_type_051b_1997.ini"
+  },
+  "d9_review_509_plan_type_051c": {
+   "after": "bb329636f069b9640bb4e86a235d5b51ae7cfc2ee39ec3bdea9db1feb79991e8",
+   "before": "adcba1e2968bc959bd0546aaadc9a0350eacc22ec6b53623901e822ec35e6faa",
+   "map": {
+    "plan_yj-83": "d9m481_ae43d309157e41"
+   },
+   "path": "vessels/d9_review_509_plan_type_051c.ini"
+  },
+  "d9_review_510_plan_type_052_2004": {
+   "after": "bbceb8eb765bfa10f9cb7be75e04bdb572ba70679901ac405862536f7a2f60d1",
+   "before": "083aaaa6990e80c5553cbca6e90d222deb13b214cbdbed8efe9a00915808f4ec",
+   "map": {
+    "plan_yj-83": "d9m481_ae43d309157e41"
+   },
+   "path": "vessels/d9_review_510_plan_type_052_2004.ini"
+  },
+  "d9_review_511_plan_type_052_2011": {
+   "after": "4f195bf057c2c6fc989f39b95a3482df7cb6eeb859ce70a5253316c8ac06be90",
+   "before": "6cdd71025fb84f3dc45c1ffc3b7d14a243f06eddd535bcd13ec10b3280304144",
+   "map": {
+    "plan_yj-83": "d9m481_ae43d309157e41"
+   },
+   "path": "vessels/d9_review_511_plan_type_052_2011.ini"
+  },
+  "d9_review_512_plan_type_052b_2004": {
+   "after": "99d2bda264ca26ee7677edac6dd015965b738bf110c12e78420c16dae8ce6abb",
+   "before": "633ccb73a278dd00899c2225d31601b6cecd71bdbebd9cf624b969ce7bb353f2",
+   "map": {
+    "plan_yj-83": "d9m481_ae43d309157e41"
+   },
+   "path": "vessels/d9_review_512_plan_type_052b_2004.ini"
+  },
+  "d9_review_518_plan_type_052d_p3": {
+   "after": "96d084c1ffe835e1a65bb790f753264c53ea1850317bee20c908b0eedaa3d0a5",
+   "before": "53c19baf816e3c6b9fb736280f3991ae631feb3c1ab676f01d47d6853e461ad7",
+   "map": {
+    "plan_yj-20": "d9m481_38fa6cb5485bdc"
+   },
+   "path": "vessels/d9_review_518_plan_type_052d_p3.ini"
+  },
+  "d9_review_519_plan_type_052d_p4": {
+   "after": "0e42afb2a4a81835f9435492e8048777e6f88772d1a1b0bf9b8f814af78129f1",
+   "before": "0d91b5c7181c257dd30cbd3fcd9d0f9ab7ea20f879895b51d66e4df053926a03",
+   "map": {
+    "plan_yj-20": "d9m481_38fa6cb5485bdc"
+   },
+   "path": "vessels/d9_review_519_plan_type_052d_p4.ini"
+  },
+  "d9_review_521_plan_type_053h3_p1": {
+   "after": "6562a9c561c60e935786cd567694a34a5d6d50d49760d4ad59fe1c547c75f100",
+   "before": "fb8a461175d22a193b84b338d51a724d33882869dfc23edc53e632f0823f039b",
+   "map": {
+    "plan_yj-83": "d9m481_ae43d309157e41"
+   },
+   "path": "vessels/d9_review_521_plan_type_053h3_p1.ini"
+  },
+  "d9_review_523_plan_type_054_p1": {
+   "after": "d37144e2db0c81b59031dee356b435d60a9b8f70d94fb75d415580e5de5d0723",
+   "before": "37021a1ff61daea8836bce6c63755c664f6d9cf74e339551f3f3bf9ab644e78b",
+   "map": {
+    "plan_yj-83": "d9m481_ae43d309157e41"
+   },
+   "path": "vessels/d9_review_523_plan_type_054_p1.ini"
+  },
+  "d9_review_524_plan_type_054_p2": {
+   "after": "7f62fd6e8621f8f4e8a026b45f451c73184d77f5c2dbbc3533fab9e459fd1e3c",
+   "before": "0b381d3fd7bcfca642400d81c241ae8f1e8d5694102e1ae00c65ccc8154c9701",
+   "map": {
+    "plan_yj-83": "d9m481_ae43d309157e41"
+   },
+   "path": "vessels/d9_review_524_plan_type_054_p2.ini"
+  },
+  "d9_review_525_plan_type_054a_p1": {
+   "after": "345433ce7780b272d5e0aa64539f0ea63ad691df9a971d51b4b814de97ef3553",
+   "before": "90f2d79ff7b0cead4b3cfa9a011d91863168232ebeb9964d9b6fee154c7c2d04",
+   "map": {
+    "plan_yj-83": "d9m481_ae43d309157e41"
+   },
+   "path": "vessels/d9_review_525_plan_type_054a_p1.ini"
+  },
+  "d9_review_526_plan_type_054a_p2": {
+   "after": "725161211ae59ca454e19e6000653a8b1acc688ea6e26df3baf533e7a534bf6c",
+   "before": "2fb7f9972c5129310e0a9589444a52e38d688d6949490ac9987789b1d084e907",
+   "map": {
+    "plan_yj-83": "d9m481_ae43d309157e41"
+   },
+   "path": "vessels/d9_review_526_plan_type_054a_p2.ini"
+  },
+  "d9_review_531_plan_type_055_2020": {
+   "after": "6248862d45944b55616c38e26876d5d814829be44df003429e7c697d80b111ea",
+   "before": "26977124849a01857f111b44b5377eaac1f569fe24df47d806733d3a0e24ff81",
+   "map": {
+    "plan_yj-20": "d9m481_38fa6cb5485bdc"
+   },
+   "path": "vessels/d9_review_531_plan_type_055_2020.ini"
+  },
+  "d9_wp_su-35s_cd90d3_e": {
+   "after": "a0845eb29577dee2ac8a95c062c1f3c3a1d498fb586ed4cbba3f209fbd321a65",
+   "before": "500a189e83eb1451a14ae693ef87bf523dfcaf10706061f547d9403b26a489c3",
+   "map": {
+    "d17a_3cd3f8cd514a1281fe": "d9m481_b4c72115296fcb"
+   },
+   "path": "aircraft/d9_wp_su-35s_cd90d3_e.ini"
+  }
+ }
+}
