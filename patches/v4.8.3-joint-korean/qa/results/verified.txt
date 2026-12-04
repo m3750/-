@@ -1,0 +1,10 @@
+PASS game 1.0.4 original IL, Korean overlay matching and substitutions: 266 pairs across 30 methods
+PASS 방어 목표 · 트롬쇠. 상륙한 적 지상군을 격파하거나 적 상륙함을 격침하라.
+PASS 흐림, 비 · 바람  0노트, 해상 상태 0
+PASS original Korean display: six names, labels, identifiers and number checks
+PASS embedded 90s ship details, intelligence sensor and research card
+PASS embedded 90s ship details, intelligence sensor and research card
+PASS embedded 90s ship details, intelligence sensor and research card
+PASS embedded 90s ship details, intelligence sensor and research card
+PASS embedded 90s ship details, intelligence sensor and research card
+PASS 5 v4.8.2 hosts: wrong input preserved; joint preflight, apply, repeated apply, exact DLL and manifest undo
