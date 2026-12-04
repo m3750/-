@@ -1,0 +1,3 @@
+﻿순번,설치ID,기록,발췌 내 행수,관찰,검증 범위
+954,d9_review_2128_usn_qh-50c,logs/LogOutput.log.json,7,캠페인 지도에서 센서 판독 실패 후 기본 SensorProfile 사용,게임 실행 성공 또는 개별 임무 완료 근거 없음
+955,d9_review_2129_usn_qh-50d,logs/LogOutput.log.json,7,캠페인 지도에서 센서 판독 실패 후 기본 SensorProfile 사용,게임 실행 성공 또는 개별 임무 완료 근거 없음
