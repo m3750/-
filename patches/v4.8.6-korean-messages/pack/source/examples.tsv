@@ -1,0 +1,39 @@
+MessageRow.Text	Our landing on 트롬쇠 is called off: 북방함대 상륙부대 still has 6개 대대s aboard. Right-click 트롬쇠 with her selected and give Invade again to go back in.	트롬쇠 상륙을 중단했습니다|북방함대 상륙부대|상륙대대 6개|우클릭|‘상륙’	aboard|Right-click|landing
+MessagesViewModel.MsgParagraphs	1. (S) OUR LANDING ON 트롬쇠 IS CALLED OFF: 북방함대 상륙부대 STILL HAS 6 BATTALIONS ABOARD. RIGHT-CLICK 트롬쇠 WITH HER SELECTED AND GIVE INVADE AGAIN TO GO BACK IN.	1.|트롬쇠 상륙을 중단했습니다|상륙대대 6개|우클릭	ABOARD|LANDING
+MessageRow.Text	북방함대 타격전단: 북방함대 상륙부대's landing is over, cover over.	북방함대 타격전단|상륙 작전|엄호를 종료	over
+MessageRow.Text	Kap. 1-go r. 겐나디 도로페예프 (북방함대 상륙부대) has earned the Inshore 전투기 trait.	해군 대령|겐나디 도로페예프|연안 전투 전문가	earned|trait|Kap.
+MessageRow.Text	Kap. 1-go r. 겐나디 도로페예프 (북방함대 상륙부대) has earned the Cold water expert trait.	해군 대령|한랭 해역 전문가	earned|expert
+MessageRow.Text	Flight 101 landed at 치칼롭스크.	제101편대|치칼롭스크에 착륙	landed
+MessageRow.Text	Flight 115 returning to 옐누자 (bingo fuel).	제115편대|옐누자|귀환 연료 한계	returning|bingo
+MessageRow.Text	Flight 113 airborne from 옐누자 (Recon).	제113편대|이륙|정찰	Recon|from
+MessageRow.Text	Flight 115 airborne from 옐누자 (AirToAir).	제115편대|이륙|공대공	AirToAir|from
+MessageRow.Text	Flight 103: flying to strike the rail at 프랑크푸르트.	제103편대|프랑크푸르트 철도 시설	flying|rail
+MessageRow.Text	Defeat: +1 작전 포인트.	패배|+1	Defeat
+MessageRow.Text	Draw: +0 작전 포인트.	무승부|+0	Draw
+MessageRow.Text	Victory: +0 작전 포인트.	승리|+0	Victory
+MessageRow.Text	Battle 트롬쇠 랑네스: ours 함정 0척 and 항공기 2대 lost에서 24해리, enemy 함정 0척, 지상 부대 1개 and 항공기 0대 lost. Salvos: we fired 4, 1 hit. The battle report has every salvo (Victory panel, Battles).	아군 피해|적군 피해|항공기 2대 손실|24해리|지상 부대 1개|4발 발사, 1발 명중|전쟁 결산	ours|lost|enemy|and|Salvos
+MessageRow.Text	북방함대 상륙부대, 50해리 off 트롬쇠, meets its defence (1 해안포, 1 지대공미사일 기지 및 2 지상부대): the battle for it.	북방함대 상륙부대|트롬쇠에서 50해리|1 해안포|2 지상부대	defence|battle
+MessageRow.Text	Contact: Flight 109 and 적군 전력 41해리 apart in coastal waters, 트롬쇠 랑네스에서 33해리.	적군의 거리 41해리|연안 해역|33해리	apart|coastal
+MessageRow.Text	아군 함정 fired 7 SS-N-14B (사일렉스-B).	SS-N-14B|7발|발사	fired
+MessageRow.Text	Contact 세바스토폴 left to the commander of 흑해함대 상륙부대 (Kap에서 133해리): fought by its commander (auto-resolved).	세바스토폴|흑해함대|133해리|자동 판정	auto-resolved|fought
+AwayReportViewModel.Stop	Contact 24 nm from 트롬쇠 Langnes: another command's battle with KPUG-16 of yours in reach. Join it or stay out.	트롬쇠 랑네스|24해리|제16대잠수색타격단|참전 여부	another|reach|join
+AwayReportViewModel.Stop	미식별 ship sunk: Enemy -0.5	미식별 함정 침몰|적군|-0.5	ship|Enemy
+MessagesViewModel.MsgParagraphs	1.4 This follows the action of 010204ZJUL72, 133 해리 · 기준점 세바스토폴, which went our way: 1 enemy unit destroyed for 0 of ours.	1.4|010204ZJUL72|세바스토폴|아군 승리|1개 격파|0개 손실	which|ours
+AwayReportViewModel.Stop	MAIN NAVAL STAFF MOSCOW	모스크바 해군 총참모부	MOSCOW
+MessagesViewModel.MsgParagraphs	****S E C R E T****	비밀	S E C R E T
+LogLineItem.Text	Phase 2 of up to 5: medium range, 48 nm from M42 더스터 group	2단계|최대 5단계|중거리|M42 더스터|48해리	Phase|group|range|nm
+LogLineItem.Text	Battle over · Neither side could fight on	전투 종료|양측 모두 전투 지속 불가	Battle|fight
+LogLineItem.Text	2 aircraft lost for one enemy unit ashore	항공기 2대 손실|적 지상 부대 1개 격파	lost|ashore
+LogLineItem.Text	Radars on: BDK-10, BDK-6	레이더 가동|BDK-10|BDK-6	Radars
+LogLineItem.Text	Ka-25PL 호몬 A (모스크바 PKR) fires 4 FAB-250 at 나이키 허큘리스 SAM 진지	Ka-25PL|모스크바|나이키|FAB-250 4발 발사	fires
+LogLineItem.Text	3 missed	3발 빗나감	missed
+LogLineItem.Text	격추 on the way in: 10 fired at them (10 40mm), none	접근 중 요격|10발 발사|40mm|격추 0	fired|none
+LogLineItem.Text	Gone home: Ka-25PL 호몬 A (모스크바 PKR)	복귀|Ka-25PL	Gone
+LogLineItem.Text	Ships' helicopters: Ka-25PL 호몬 A, 2 lost (returned)	함재 헬기|Ka-25PL|2 손실|복귀	Ships|lost|returned
+LogLineItem.Text	Aircraft can join · 250 nm	항공기 참가 반경|250해리	can join|nm
+LogLineItem.Text	Ships can join · 104 nm	함정 참가 반경|104해리	can join|nm
+LogLineItem.Text	Contact · 52 nm	접촉|52해리	Contact
+LogLineItem.Text	fired 4, 1 hit	4발 발사|1발 명중	fired
+LogLineItem.Text	DEPLOY	배치	DEPLOY
+LogLineItem.Text	ODDS	전력 비교	ODDS
+LogLineItem.Text	격추 on the way in: 6 fired at them (6 MIM-14 (나이키 허큘리스)), 2	접근 중 요격|MIM-14|나이키 허큘리스|6발 발사|격추 2	on the way|fired

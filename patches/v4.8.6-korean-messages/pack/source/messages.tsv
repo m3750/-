@@ -1,0 +1,100 @@
+Our landing on	Our landing on ([^:\r\n]+?) is called off:\s*(.+?) still has (\d+)\s*(?:개\s*)?(?:battalions?|대대s?) aboard\.\s*Right-click (.+?) with her selected and give Invade again to go back in\.	$1 상륙을 중단했습니다. $2에 상륙대대 $3개가 승선 중입니다. 다시 시도하려면 해당 부대를 선택하고 $4 지점을 우클릭해 ‘상륙’ 명령을 내리세요.
+still has	([^.:\r\n]+?) still has (\d+)\s*(?:개\s*)?(?:대대s?|battalions?) aboard\b	$1에 상륙대대 $2개가 승선 중
+landing is over	(.+?): (.+?)(?:'s|’s) landing is over, cover over\.	$1 · $2의 상륙 작전이 끝나 엄호를 종료했습니다.
+landing on	our landing on (.+?) is called off, its troops still aboard ([^.;\r\n]+)	$1 상륙 중단. 병력은 $2에 승선 중
+contact 	Contact (\d+(?:\.\d+)?)\s*(?:nm|해리) from ([^:]+): (?:another command's battle|your commanders' battle) with (.+?) of yours in reach\. Join it or stay out\.	$2에서 $1해리 떨어진 해역에서 다른 지휘관이 교전 중입니다. 아군 $3이 참가할 수 있습니다. 참전 여부를 선택하세요.
+meets its defence	([^,\r\n]+),\s*(\d+(?:\.\d+)?)\s*(?:nm|해리) off ([^,]+), meets its defence \((.+?)\): the battle for it\.	$1 · $3에서 $2해리 떨어진 곳에서 방어 부대와 접촉했습니다. 적 전력은 $4입니다.
+left to the commander	Contact (.+?) left to the commander of (.+?): fought by its commander \(auto-resolved\)\.	$1 접촉을 $2 지휘관에게 위임했습니다. 전투는 자동 판정으로 끝났습니다.
+has earned the	(.+?) has earned the (inshore (?:fighter|전투기)|cold water expert) trait\.	$1 · $2 특성을 획득했습니다.
+inshore 	\bInshore (?:fighter|전투기)(?= 특성|\.|$)	연안 전투 전문가
+cold water	\bCold water expert(?= 특성|\.|$)	한랭 해역 전문가
+has earned the	(.+?) has earned the (.+?) trait\.	$1 · $2 특성을 획득했습니다.
+flying to strike the rail	\bFlight (\d+): flying to strike the rail at (.+?)\.(?=\s|$)	제$1편대가 $2 철도 시설을 공격하러 이동 중입니다.
+airborne from	\bFlight (\d+) airborne from (.+?) \(([^()]+)\)\.	제$1편대가 $2에서 이륙했습니다. 임무 · $3.
+returning to	\bFlight (\d+) returning to (.+?) \(([^()]+)\)\.	제$1편대가 $2 기지로 복귀 중입니다. 사유 · $3.
+landed at	\bFlight (\d+) landed at ([^.:\r\n]+)\.	제$1편대가 $2에 착륙했습니다.
+AirToAir	(?<=임무 · )AirToAir\b	공대공
+Recon	(?<=임무 · )Recon\b	정찰
+bingo fuel	\bbingo fuel\b	귀환 연료 한계
+retreats	([^:;\r\n]+?) retreats ([\d.]+)\s*(?:nm|해리) \((a clear defeat|a minor defeat|routed|broke off)\)	$1 · $2해리 후퇴($3)
+clear defeat	\ba clear defeat\b	명백한 패배
+minor defeat	\ba minor defeat\b	근소한 패배
+is routed	\b(?:the enemy|적군) is routed	적군이 패주함
+routed	(?<=\()routed(?=\))	패주
+broke off	(?<=\()broke off(?=\))	교전 이탈
+Salvos:	Salvos: we fired (\d+), (\d+) hit\.	일제사격 · 아군 $1발 발사, $2발 명중.
+every salvo	The battle report has every salvo \(Victory panel, Battles\)\.	전체 사격 기록은 ‘전쟁 결산’의 ‘전투’ 탭에서 확인할 수 있습니다.
+ours 	Battle (.+?): ours (.+?), enemy (.+?)(?=\.(?:\s|$))	전투 · $1. 아군 피해 · $2. 적군 피해 · $3
+no losses	\bno losses\b	손실 없음
+ lost	(항공기\s*\d+대) lost	$1 손실
+ and 	(함정\s*\d+척|지상 부대\s*\d+개) and (?=항공기|지상 부대)	$1 및 
+해리	(no losses|손실 없음)에?서?\s*(\d+)해리	$1 · 거리 $2해리
+손실에서	손실에서 (\d+)해리	손실 · 거리 $1해리
+lost for	(\d+) aircraft lost for one enemy unit ashore	아군 항공기 $1대 손실, 적 지상 부대 1개 격파
+points	\b(Victory|Defeat|Draw):\s*([+−-]?\d+) (?:points|작전 포인트)\.?	$1 · 작전 포인트 $2
+작전 포인트	\b(Victory|Defeat|Draw):\s*([+−-]?\d+) (?:points|작전 포인트)\.?	$1 · 작전 포인트 $2
+작전 포인트	\bVictory(?= · 작전 포인트)	승리
+작전 포인트	\bDefeat(?= · 작전 포인트)	패배
+작전 포인트	\bDraw(?= · 작전 포인트)	무승부
+CONTACT:	Contact: (.+?) and (?:enemy forces|적군 전력) ([\d.]+)\s*(?:nm|해리) apart in ([^,]+), ([^\r\n]+)\.	접촉 · $1과 적군의 거리 $2해리. $3, $4.
+coastal waters	\bcoastal waters\b	연안 해역
+This follows	This follows the action of (.+?), (.+?), which (went our way|went against us|was indecisive): (\d+) enemy units? destroyed for (\d+) of ours\.	앞선 교전($1, $2)의 결과는 $3였습니다. 적 부대 $4개 격파, 아군 부대 $5개 손실.
+went our way	went our way(?=였습니다)	아군 승리
+went against us	went against us(?=였습니다)	아군 패배
+was indecisive	was indecisive(?=였습니다)	무승부
+ ship sunk	(?:Unidentified|미식별) ship sunk:\s*Enemy	미식별 함정 침몰 · 적군
+MAIN NAVAL STAFF MOSCOW	\bMAIN NAVAL STAFF MOSCOW\b	모스크바 해군 총참모부
+S E C R E T	S E C R E T	비밀
+Phase 	Phase (\d+) of up to (\d+): (.+?), ([\d.]+)\s*(?:nm|해리) from (.+?)(?=\r?\n|$)	$1단계(최대 $2단계) · $3 · $5에서 $4해리
+Battle over	Battle over\s*·\s*Neither side could fight on	전투 종료 · 양측 모두 전투 지속 불가
+Battle · auto-resolved	Battle · auto-resolved	전투 · 자동 판정
+range	\bstand-off range\b	원거리
+range	\blong range\b	장거리
+range	\bmedium range\b	중거리
+range	\bshort range\b	단거리
+range	\bclose range\b	근거리
+ group	\bgroup, (\d+) ships\b	전대 · 함정 $1척
+ group	\bgroup, (\d+) units\b	부대 · 전력 $1개
+ group	 group(?=에서 \d+(?:\.\d+)?해리)	 부대
+ lost	, (\d+) lost\b	 · $1 손실
+radars on	Radars on:\s*	레이더 가동 · 
+gone home	Gone home:\s*	복귀 · 
+Contact:	^Contact:\s*	접촉 · 
+missed	\b(\d+) missed\b	$1발 빗나감
+fires 	^(.+?) fires (\d+) (.+?) at (.+?)$	$1 · $4에 $3 $2발 발사
+on the way in	(격추|shot down) on the way in:\s*(\d+) fired at them \(([^)]+(?:\([^)]*\)[^)]*)?)\),\s*(\d+|none)	접근 중 요격 · $3 $2발 발사, 격추 $4
+격추 none	격추 none	격추 0
+ hit:	(격파|destroyed) (\d+) hit:\s*	$1 · $2발 명중 · 
+met at	met at ([\d.]+) nm	$1해리에서 조우
+nearest held	nearest held	최근접 접촉
+not yet	^not yet$	미교전
+took 	took (\d+) hits?	$1발 피격
+fired 	fired (\d+), (\d+) hit	$1발 발사, $2발 명중
+ (returned)	 \(returned\)	 (복귀)
+Ships' helicopters	Ships' helicopters:\s*	함재 헬기 · 
+Ships can join	Ships can join\s*·\s*([\d.]+) nm	함정 참가 반경 · $1해리
+Aircraft can join	Aircraft can join\s*·\s*([\d.]+) nm	항공기 참가 반경 · $1해리
+Contact ·	Contact\s*·\s*([\d.]+) nm	접촉 · $1해리
+Defeat	^Defeat$	패배
+Victory	^Victory$	승리
+Draw	^Draw$	무승부
+DEPLOY	^DEPLOY$	배치
+ODDS	^ODDS$	전력 비교
+Flight 	\bFlight (\d+)(?= (?:이륙|복귀|착륙)|[·:])	제$1편대
+AirToAir	\(AirToAir\)	(공대공)
+Recon	\(Recon\)	(정찰)
+Langnes	(?<=트롬쇠 )Langnes(?=에서|에|\W|$)	랑네스
+Inshore	(?<=획득 특성 · )Inshore (?:fighter|전투기)	연안 전투 전문가
+Cold water	(?<=획득 특성 · )Cold water expert	한랭 해역 전문가
+neither side could fight on	neither side could fight on	양측 모두 전투 지속 불가
+our forces were lost	our forces were lost	아군 전멸
+the enemy was destroyed	the enemy was destroyed	적군 전멸
+our forces broke off	our forces broke off	아군 교전 이탈
+the enemy broke off	the enemy broke off	적군 교전 이탈
+the forces broke contact	the forces broke contact	양측 접촉 단절
+Kap. 1-go r.	\bKap\. 1-go r\.\s*	해군 대령 
+fired 	(?:Our ships|아군 함정) fired (\d+) ([^\r\n]+?)\.(?=\s|$)	아군 함정이 $2 $1발을 발사했습니다.
+접촉 · Flight	(?<=접촉 · )Flight (\d+)(?=과|와|\s)	제$1편대
+해리 후퇴	(\d+해리 후퇴\([^)]+\))에서 (\d+)해리	$1 · 교전 위치까지 $2해리
+on the way in	(격추|shot down) on the way in:\s*(\d+) fired at them \((.+)\),\s*(\d+|none)(?: shot down)?$	접근 중 요격 · $3 $2발 발사, 격추 $4
+격추 none	격추 none	격추 0
