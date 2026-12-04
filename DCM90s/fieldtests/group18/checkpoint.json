@@ -1,0 +1,23 @@
+{
+  "group": 18,
+  "master_units": 1708,
+  "checked_through": 900,
+  "group18": {
+    "ordinal_start": 851,
+    "ordinal_end": 900,
+    "units": 50,
+    "installed_matches": 97,
+    "installed_differences": 3,
+    "changed_units": 50,
+    "language_changes": 59,
+    "ini_changes": 0,
+    "scenario_pending": 50,
+    "campaign_pending": 50,
+    "path": "fieldtests/group18/README.md"
+  },
+  "next_group": 19,
+  "next_ordinal": 901,
+  "next_id": "d9_review_2048_usn_e-2c_0",
+  "remaining_units": 808,
+  "remaining_groups": 17
+}

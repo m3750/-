@@ -1,0 +1,65 @@
+﻿순번,설치ID,구분,확인 사항
+852,d9_review_1957_usaf_f-16a10,편대·변형 미리보기,squadron1
+852,d9_review_1957_usaf_f-16a10,편대·변형 미리보기,squadron2
+852,d9_review_1957_usaf_f-16a10,편대·변형 미리보기,squadron3
+852,d9_review_1957_usaf_f-16a10,기본 미리보기,설치 이미지 또는 캐시 확인
+855,d9_review_1960_usaf_f-16adf,편대·변형 미리보기,squadron1
+855,d9_review_1960_usaf_f-16adf,기본 미리보기,설치 이미지 또는 캐시 확인
+856,d9_review_1961_usaf_f-16c25,편대·변형 미리보기,squadron1
+856,d9_review_1961_usaf_f-16c25,기본 미리보기,설치 이미지 또는 캐시 확인
+857,d9_review_1962_usaf_f-16c30,편대·변형 미리보기,squadron1
+857,d9_review_1962_usaf_f-16c30,기본 미리보기,설치 이미지 또는 캐시 확인
+858,d9_review_1963_usaf_f-16c40,편대·변형 미리보기,squadron1
+858,d9_review_1963_usaf_f-16c40,기본 미리보기,설치 이미지 또는 캐시 확인
+866,d9_review_1976_usaf_fb111,편대·변형 미리보기,squadron1
+866,d9_review_1976_usaf_fb111,기본 미리보기,설치 이미지 또는 캐시 확인
+871,d9_review_1986_usaf_rf-4c,설치 본체,aircraft/d9_review_1986_usaf_rf-4c.ini · PC 보고서 기준과 다름 · Base.zip 지문 143f96492995b5a38c23efee13a7e020ea2cb476b82eb196574262bd35e2ff27 · 당시 PC 지문 수치 미수록
+872,d9_review_1990_usaf_yf-23_black_widow_ii,참조,"sensorsystem8 / YF23_Malice_Targeting / 공급 공용 센서 정의 확인, 통합 로딩 대기"
+873,d9_review_1991_uscm_f-4j,편대·변형 미리보기,squadron1
+873,d9_review_1991_uscm_f-4j,편대·변형 미리보기,squadron2
+873,d9_review_1991_uscm_f-4j,편대·변형 미리보기,squadron3
+873,d9_review_1991_uscm_f-4j,편대·변형 미리보기,squadron4
+873,d9_review_1991_uscm_f-4j,편대·변형 미리보기,squadron5
+873,d9_review_1991_uscm_f-4j,기본 미리보기,설치 이미지 또는 캐시 확인
+874,d9_review_1992_usmc_ah-1j,설치 본체,aircraft/d9_review_1992_usmc_ah-1j.ini · PC 보고서 기준과 다름 · Base.zip 지문 649dcf37e4eb9ae4610fd8d9e7f6fd8849c5767b8ce736a9354385e71b04b174 · 당시 PC 지문 수치 미수록
+876,d9_review_1998_usmc_ah-1w_late,공급 원문 기종 충돌,공급 AH-1Z와 통합 AH-1W 후기형 표기 차이. 형상 실기 대기
+878,d9_review_2004_usmc_av-8b_na_2003,편대·변형 미리보기,squadron1
+878,d9_review_2004_usmc_av-8b_na_2003,편대·변형 미리보기,squadron2
+878,d9_review_2004_usmc_av-8b_na_2003,편대·변형 미리보기,squadron3
+878,d9_review_2004_usmc_av-8b_na_2003,편대·변형 미리보기,squadron4
+878,d9_review_2004_usmc_av-8b_na_2003,편대·변형 미리보기,squadron5
+878,d9_review_2004_usmc_av-8b_na_2003,편대·변형 미리보기,squadron6
+878,d9_review_2004_usmc_av-8b_na_2003,편대·변형 미리보기,squadron7
+878,d9_review_2004_usmc_av-8b_na_2003,기본 미리보기,설치 이미지 또는 캐시 확인
+878,d9_review_2004_usmc_av-8b_na_2003,재질 복수 후보,aircraft/d9_review_2004_usmc_av-8b_na_2003.ini / wing_extensionl / material / wing_tips_mat1.ini
+878,d9_review_2004_usmc_av-8b_na_2003,재질 복수 후보,aircraft/d9_review_2004_usmc_av-8b_na_2003.ini / wing_extensionr / material / wing_tips_mat1.ini
+879,d9_review_2005_usmc_av-8b_na_2012,편대·변형 미리보기,squadron1
+879,d9_review_2005_usmc_av-8b_na_2012,편대·변형 미리보기,squadron2
+879,d9_review_2005_usmc_av-8b_na_2012,편대·변형 미리보기,squadron3
+879,d9_review_2005_usmc_av-8b_na_2012,편대·변형 미리보기,squadron4
+879,d9_review_2005_usmc_av-8b_na_2012,편대·변형 미리보기,squadron5
+879,d9_review_2005_usmc_av-8b_na_2012,편대·변형 미리보기,squadron6
+879,d9_review_2005_usmc_av-8b_na_2012,편대·변형 미리보기,squadron7
+879,d9_review_2005_usmc_av-8b_na_2012,기본 미리보기,설치 이미지 또는 캐시 확인
+879,d9_review_2005_usmc_av-8b_na_2012,재질 복수 후보,aircraft/d9_review_2005_usmc_av-8b_na_2012.ini / wing_extensionl / material / wing_tips_mat1.ini
+879,d9_review_2005_usmc_av-8b_na_2012,재질 복수 후보,aircraft/d9_review_2005_usmc_av-8b_na_2012.ini / wing_extensionr / material / wing_tips_mat1.ini
+879,d9_review_2005_usmc_av-8b_na_2012,재질 복수 후보,aircraft/d9_review_2005_usmc_av-8b_na_2012.ini / wing_tipl / material / wing_tips_mat1.ini
+879,d9_review_2005_usmc_av-8b_na_2012,재질 복수 후보,aircraft/d9_review_2005_usmc_av-8b_na_2012.ini / left_outer_slat / material / wing_tips_mat1.ini
+879,d9_review_2005_usmc_av-8b_na_2012,재질 복수 후보,aircraft/d9_review_2005_usmc_av-8b_na_2012.ini / wing_tipr / material / wing_tips_mat1.ini
+879,d9_review_2005_usmc_av-8b_na_2012,재질 복수 후보,aircraft/d9_review_2005_usmc_av-8b_na_2012.ini / right_outer_slat / material / wing_tips_mat1.ini
+880,d9_review_2006_usmc_av_8b,부속 파일,aircraft/usmc_av-8a/wing_tips_mat1.png · 크기 일치
+883,d9_review_2009_usmc_ch-53,설치 본체,aircraft/d9_review_2009_usmc_ch-53.ini · PC 보고서 기준과 다름 · Base.zip 지문 f84329c3ac0a3b5674374d4f28d9df4dd83600d5d8b9ebf0d00b076f792cd7de · 당시 PC 지문 수치 미수록
+883,d9_review_2009_usmc_ch-53,참조,"sensorsystem3 / Dummy / 공급·통합 센서 선언, 공용 정의·로딩 대기"
+889,d9_review_2014_usmc_mv-22b,편대·변형 미리보기,squadron1
+889,d9_review_2014_usmc_mv-22b,편대·변형 미리보기,squadron2
+889,d9_review_2014_usmc_mv-22b,편대·변형 미리보기,squadron3
+889,d9_review_2014_usmc_mv-22b,편대·변형 미리보기,squadron4
+889,d9_review_2014_usmc_mv-22b,편대·변형 미리보기,squadron5
+889,d9_review_2014_usmc_mv-22b,편대·변형 미리보기,squadron6
+889,d9_review_2014_usmc_mv-22b,편대·변형 미리보기,squadron7
+889,d9_review_2014_usmc_mv-22b,편대·변형 미리보기,squadron8
+889,d9_review_2014_usmc_mv-22b,기본 미리보기,설치 이미지 또는 캐시 확인
+892,d9_review_2018_usn_a-4b,편대·변형 미리보기,squadron1
+892,d9_review_2018_usn_a-4b,기본 미리보기,설치 이미지 또는 캐시 확인
+893,d9_review_2019_usn_a-4c,편대·변형 미리보기,squadron1
+893,d9_review_2019_usn_a-4c,기본 미리보기,설치 이미지 또는 캐시 확인

@@ -1,0 +1,38 @@
+{
+  "units": 50,
+  "kinds": {
+    "air": 46,
+    "ship": 4
+  },
+  "installed": {
+    "일치": 97,
+    "기준과 다름": 3
+  },
+  "changes": 59,
+  "changed_units": 50,
+  "basic_preview": 38,
+  "variants": 166,
+  "variant_preview": 129,
+  "refs": {
+    "공급·통합 장착점 선언": 42,
+    "공급 공용 센서 정의 확인, 통합 로딩 대기": 1,
+    "공급·통합 센서 선언, 공용 정의·로딩 대기": 1
+  },
+  "airgroups": {
+    "복수 공급 모드 후보": 8,
+    "단일 공급 모드 후보": 13
+  },
+  "asset_checks": {
+    "재질": 1107,
+    "텍스처": 352,
+    "모델·음향·항공 설정": 600,
+    "부속 파일": 2
+  },
+  "equipment_labels": {
+    "공유·게임 언어표 확인": 522,
+    "한글 포함": 5
+  },
+  "scenario_confirmed": 0,
+  "campaign_confirmed": 0,
+  "next": "d9_review_2048_usn_e-2c_0"
+}
