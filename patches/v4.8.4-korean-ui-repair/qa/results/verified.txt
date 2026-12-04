@@ -1,0 +1,25 @@
+PASS game 1.0.4 original IL, Korean overlay matching and substitutions: 266 pairs across 30 methods
+PASS 방어 목표 · 트롬쇠. 상륙한 적 지상군을 격파하거나 적 상륙함을 격침하라.
+PASS 흐림, 비 · 바람  0노트, 해상 상태 0
+PASS original Korean display: six names, labels, identifiers and number checks
+PASS embedded 90s ship details, intelligence sensor and research card
+PASS embedded 90s ship details, intelligence sensor and research card
+PASS embedded 90s ship details, intelligence sensor and research card
+PASS embedded 90s ship details, intelligence sensor and research card
+PASS embedded 90s ship details, intelligence sensor and research card
+PASS 5 v4.8.3 hosts: direct repair, unchanged 90s module, repeat, exact joint 4.8.3 rollback
+PASS 5 v4.8.2 hosts: wrong input preserved; joint preflight, apply, repeated apply, exact DLL and manifest undo
+PASS 96 original Korean display control-flow destinations preserved
+Shipyard -> 조선소
+Ships -> 함정
+ARRIVES -> 도착
+Requests -> 지원 요청
+ShipyardWindow.xaml: 유닛 도감
+PASS 59 window resources loaded via patched game reader, XML parsed and second read stable
+Shipyard -> 조선소
+Ships -> 함정
+ARRIVES -> 도착
+Requests -> 지원 요청
+ShipyardWindow.xaml: 유닛 도감
+PASS 59 window resources loaded via patched game reader, XML parsed and second read stable
+PASS 59 Korean windows match 2.2.16 structure, 12908 elements and 10530 bindings/commands/keys/names
