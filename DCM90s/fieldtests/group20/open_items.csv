@@ -1,0 +1,228 @@
+﻿순번,설치ID,구분,확인 사항
+951,d9_review_2122_usn_p-3c_late,공급 변형·편대,분리 공급 파일 없음. 통합 사본·배포 목록·레지스트리 대조
+951,d9_review_2122_usn_p-3c_late,편대·변형 미리보기,squadron1
+951,d9_review_2122_usn_p-3c_late,편대·변형 미리보기,squadron2
+951,d9_review_2122_usn_p-3c_late,편대·변형 미리보기,squadron3
+951,d9_review_2122_usn_p-3c_late,편대·변형 미리보기,squadron4
+951,d9_review_2122_usn_p-3c_late,기본 미리보기,설치 이미지 또는 캐시 확인
+953,d9_review_2126_usn_p8_2027,편대·변형 미리보기,squadron1
+953,d9_review_2126_usn_p8_2027,기본 미리보기,설치 이미지 또는 캐시 확인
+953,d9_review_2126_usn_p8_2027,하위 모형,"Nose_Gear_Tread · 명시 섹션 없음, 게임 메시 확인 대기"
+953,d9_review_2126_usn_p8_2027,하위 모형,"Nose_Gear_Actuator · 명시 섹션 없음, 게임 메시 확인 대기"
+953,d9_review_2126_usn_p8_2027,하위 모형,"Nose_Gear_Door_Left · 명시 섹션 없음, 게임 메시 확인 대기"
+953,d9_review_2126_usn_p8_2027,하위 모형,"Nose_Gear_Door_Right · 명시 섹션 없음, 게임 메시 확인 대기"
+953,d9_review_2126_usn_p8_2027,하위 모형,"Left_Gear_Tread · 명시 섹션 없음, 게임 메시 확인 대기"
+953,d9_review_2126_usn_p8_2027,하위 모형,"Left_Gear_Actuator · 명시 섹션 없음, 게임 메시 확인 대기"
+953,d9_review_2126_usn_p8_2027,하위 모형,"Left_Gear_Door · 명시 섹션 없음, 게임 메시 확인 대기"
+953,d9_review_2126_usn_p8_2027,하위 모형,"Left_Gear_Door_2 · 명시 섹션 없음, 게임 메시 확인 대기"
+953,d9_review_2126_usn_p8_2027,하위 모형,"Right_Gear_Tread · 명시 섹션 없음, 게임 메시 확인 대기"
+953,d9_review_2126_usn_p8_2027,하위 모형,"Right_Gear_Actuator · 명시 섹션 없음, 게임 메시 확인 대기"
+953,d9_review_2126_usn_p8_2027,하위 모형,"Right_Gear_Door · 명시 섹션 없음, 게임 메시 확인 대기"
+953,d9_review_2126_usn_p8_2027,하위 모형,"Right_Gear_Door_2 · 명시 섹션 없음, 게임 메시 확인 대기"
+954,d9_review_2128_usn_qh-50c,공급 본체,분리 공급 파일 없음. 통합 사본·배포 목록·레지스트리 대조 · 외형 전체를 포함하지 않는 공급 덮어쓰기 조각 확인
+954,d9_review_2128_usn_qh-50c,공급 변형·편대,분리 공급 파일 없음. 통합 사본·배포 목록·레지스트리 대조
+954,d9_review_2128_usn_qh-50c,편대·변형 미리보기,squadron1
+954,d9_review_2128_usn_qh-50c,기본 미리보기,설치 이미지 또는 캐시 확인
+954,d9_review_2128_usn_qh-50c,참조,"weaponsystem1 / Hardpoint / 통합 선언 확인, 독립 공급 본체 없음"
+955,d9_review_2129_usn_qh-50d,공급 본체,분리 공급 파일 없음. 통합 사본·배포 목록·레지스트리 대조 · 외형 전체를 포함하지 않는 공급 덮어쓰기 조각 확인
+955,d9_review_2129_usn_qh-50d,공급 변형·편대,분리 공급 파일 없음. 통합 사본·배포 목록·레지스트리 대조
+955,d9_review_2129_usn_qh-50d,편대·변형 미리보기,squadron1
+955,d9_review_2129_usn_qh-50d,기본 미리보기,설치 이미지 또는 캐시 확인
+955,d9_review_2129_usn_qh-50d,참조,"weaponsystem1 / Hardpoint / 통합 선언 확인, 독립 공급 본체 없음"
+956,d9_review_2133_usn_rf-4b,설치 본체,aircraft/d9_review_2133_usn_rf-4b.ini · PC 보고서 기준과 다름 · Base.zip 지문 a41b47aefa91e7284be3647ddd84b12f830a83f95ed724369463aded96ba5b46 · 당시 PC 지문 수치 미수록
+957,d9_review_2134_usn_rf-8a,부속 파일,assets/models/aircraft/f-8e/textures/usn_rf-8a_diffuse.png · 크기 일치
+957,d9_review_2134_usn_rf-8a,부속 파일,assets/models/aircraft/f-8e/textures/usn_rf-8a_normalmap.png · 크기 일치
+957,d9_review_2134_usn_rf-8a,부속 파일,assets/models/aircraft/f-8e/textures/usn_rf-8a_specmap.png · 크기 일치
+957,d9_review_2134_usn_rf-8a,참조,"weaponsystem2 / WeaponMagazineCOLT_1 / 공급·통합 선언 일치, 공용 정의·로딩 대기"
+957,d9_review_2134_usn_rf-8a,참조,"weaponsystem3 / WeaponMagazineCOLT_2 / 공급·통합 선언 일치, 공용 정의·로딩 대기"
+957,d9_review_2134_usn_rf-8a,참조,"weaponsystem4 / WeaponMagazineCOLT_3 / 공급·통합 선언 일치, 공용 정의·로딩 대기"
+957,d9_review_2134_usn_rf-8a,참조,"weaponsystem5 / WeaponMagazineCOLT_4 / 공급·통합 선언 일치, 공용 정의·로딩 대기"
+957,d9_review_2134_usn_rf-8a,참조,"weaponsystem6 / WeaponMagazineChaff / 공급·통합 선언 일치, 공용 정의·로딩 대기"
+958,d9_review_2135_usn_rf-8g,부속 파일,assets/models/aircraft/f-8e/textures/usn_rf-8g_diffuse.png · 크기 일치
+958,d9_review_2135_usn_rf-8g,부속 파일,assets/models/aircraft/f-8e/textures/usn_rf-8g_normalmap.png · 크기 일치
+958,d9_review_2135_usn_rf-8g,부속 파일,assets/models/aircraft/f-8e/textures/usn_rf-8g_specmap.png · 크기 일치
+959,d9_review_2136_usn_rq7705,하위 모형,"Prop · 명시 섹션 없음, 게임 메시 확인 대기"
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main.png · 크기 일치
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main_normal.png · 크기 일치
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main_spec.png · 크기 일치
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f123_brandenburg/f123_net_mat/f123_net_diff.png · 크기 일치
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f123_brandenburg/mlg27_main_mat/mlg27_main.png · 크기 일치
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f123_brandenburg/mlg27_main_mat/mlg27_main_normal.png · 크기 일치
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f123_brandenburg/mlg27_main_mat/mlg27_main_spec.png · 크기 일치
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f124_sachsen/f124_black_mat/black_basecolor.png · 없음
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f124_sachsen/f124_black_mat/black_normal.png · 없음
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f124_sachsen/f124_black_mat/black_spec.png · 없음
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f124_sachsen/f124_deck_mat/deck_basecolor.png · 없음
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f124_sachsen/f124_deck_mat/deck_normal.png · 없음
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f124_sachsen/f124_deck_mat/spec_preset.png · 없음
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f124_sachsen/f124_glass_mat/glass_basecolor.png · 없음
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f124_sachsen/f124_glass_mat/spec_preset.png · 없음
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f124_sachsen/f124_hull_mat/hull_basecolor.png · 없음
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f124_sachsen/f124_hull_mat/hull_normal.png · 없음
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f124_sachsen/f124_hull_mat/hull_spec.png · 없음
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f124_sachsen/f124_parts_mat/parts_basecolor.png · 없음
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f124_sachsen/f124_parts_mat/parts_normal.png · 없음
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f124_sachsen/f124_parts_mat/spec_preset.png · 없음
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f124_sachsen/f124_sachsen_mlg_mat/mgl27_basecolor.png · 없음
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f124_sachsen/f124_sachsen_mlg_mat/mgl27_metallic.png · 없음
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f124_sachsen/f124_sachsen_mlg_mat/mgl27_normal.png · 없음
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f127/f127_boat_mat/f127_boat_main.png · 크기 일치
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f127/f127_boat_mat/f127_boat_main_normal.png · 크기 일치
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_f127/f127_boat_mat/f127_boat_main_spec.png · 크기 일치
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_k130_braunschweig/k130_main_mat/k130_main.png · 크기 일치
+960,d9_review_213_ger_ffg_f124,부속 파일,assets/ships/ger_k130_braunschweig/k130_main_mat/k130_main_spec.png · 크기 일치
+962,d9_review_2143_usn_sh-2f_mef,편대·변형 미리보기,squadron1
+962,d9_review_2143_usn_sh-2f_mef,편대·변형 미리보기,squadron2
+962,d9_review_2143_usn_sh-2f_mef,편대·변형 미리보기,squadron3
+962,d9_review_2143_usn_sh-2f_mef,편대·변형 미리보기,squadron4
+962,d9_review_2143_usn_sh-2f_mef,기본 미리보기,설치 이미지 또는 캐시 확인
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main.png · 크기 일치
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main_normal.png · 크기 일치
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main_spec.png · 크기 일치
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f123_brandenburg/f123_net_mat/f123_net_diff.png · 크기 일치
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f123_brandenburg/mlg27_main_mat/mlg27_main.png · 크기 일치
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f123_brandenburg/mlg27_main_mat/mlg27_main_normal.png · 크기 일치
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f123_brandenburg/mlg27_main_mat/mlg27_main_spec.png · 크기 일치
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f124_sachsen/f124_black_mat/black_basecolor.png · 없음
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f124_sachsen/f124_black_mat/black_normal.png · 없음
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f124_sachsen/f124_black_mat/black_spec.png · 없음
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f124_sachsen/f124_deck_mat/deck_basecolor.png · 없음
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f124_sachsen/f124_deck_mat/deck_normal.png · 없음
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f124_sachsen/f124_deck_mat/spec_preset.png · 없음
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f124_sachsen/f124_glass_mat/glass_basecolor.png · 없음
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f124_sachsen/f124_glass_mat/spec_preset.png · 없음
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f124_sachsen/f124_hull_mat/hull_basecolor.png · 없음
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f124_sachsen/f124_hull_mat/hull_normal.png · 없음
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f124_sachsen/f124_hull_mat/hull_spec.png · 없음
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f124_sachsen/f124_parts_mat/parts_basecolor.png · 없음
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f124_sachsen/f124_parts_mat/parts_normal.png · 없음
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f124_sachsen/f124_parts_mat/spec_preset.png · 없음
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f124_sachsen/f124_sachsen_mlg_mat/mgl27_basecolor.png · 없음
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f124_sachsen/f124_sachsen_mlg_mat/mgl27_metallic.png · 없음
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f124_sachsen/f124_sachsen_mlg_mat/mgl27_normal.png · 없음
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f127/f127_boat_mat/f127_boat_main.png · 크기 일치
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f127/f127_boat_mat/f127_boat_main_normal.png · 크기 일치
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_f127/f127_boat_mat/f127_boat_main_spec.png · 크기 일치
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_k130_braunschweig/k130_main_mat/k130_main.png · 크기 일치
+965,d9_review_214_ger_ffg_f124_asmd,부속 파일,assets/ships/ger_k130_braunschweig/k130_main_mat/k130_main_spec.png · 크기 일치
+969,d9_review_215_ger_ffg_f124_mlu,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main.png · 크기 일치
+969,d9_review_215_ger_ffg_f124_mlu,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main_normal.png · 크기 일치
+969,d9_review_215_ger_ffg_f124_mlu,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main_spec.png · 크기 일치
+969,d9_review_215_ger_ffg_f124_mlu,부속 파일,assets/ships/ger_f123_brandenburg/f123_net_mat/f123_net_diff.png · 크기 일치
+969,d9_review_215_ger_ffg_f124_mlu,부속 파일,assets/ships/ger_f124_sachsen/f124_black_mat/black_basecolor.png · 없음
+969,d9_review_215_ger_ffg_f124_mlu,부속 파일,assets/ships/ger_f124_sachsen/f124_black_mat/black_normal.png · 없음
+969,d9_review_215_ger_ffg_f124_mlu,부속 파일,assets/ships/ger_f124_sachsen/f124_black_mat/black_spec.png · 없음
+969,d9_review_215_ger_ffg_f124_mlu,부속 파일,assets/ships/ger_f124_sachsen/f124_deck_mat/deck_basecolor.png · 없음
+969,d9_review_215_ger_ffg_f124_mlu,부속 파일,assets/ships/ger_f124_sachsen/f124_deck_mat/deck_normal.png · 없음
+969,d9_review_215_ger_ffg_f124_mlu,부속 파일,assets/ships/ger_f124_sachsen/f124_deck_mat/spec_preset.png · 없음
+969,d9_review_215_ger_ffg_f124_mlu,부속 파일,assets/ships/ger_f124_sachsen/f124_glass_mat/glass_basecolor.png · 없음
+969,d9_review_215_ger_ffg_f124_mlu,부속 파일,assets/ships/ger_f124_sachsen/f124_glass_mat/spec_preset.png · 없음
+969,d9_review_215_ger_ffg_f124_mlu,부속 파일,assets/ships/ger_f124_sachsen/f124_hull_mat/hull_basecolor.png · 없음
+969,d9_review_215_ger_ffg_f124_mlu,부속 파일,assets/ships/ger_f124_sachsen/f124_hull_mat/hull_normal.png · 없음
+969,d9_review_215_ger_ffg_f124_mlu,부속 파일,assets/ships/ger_f124_sachsen/f124_hull_mat/hull_spec.png · 없음
+969,d9_review_215_ger_ffg_f124_mlu,부속 파일,assets/ships/ger_f124_sachsen/f124_parts_mat/parts_basecolor.png · 없음
+969,d9_review_215_ger_ffg_f124_mlu,부속 파일,assets/ships/ger_f124_sachsen/f124_parts_mat/parts_normal.png · 없음
+969,d9_review_215_ger_ffg_f124_mlu,부속 파일,assets/ships/ger_f124_sachsen/f124_parts_mat/spec_preset.png · 없음
+969,d9_review_215_ger_ffg_f124_mlu,부속 파일,assets/ships/ger_f127/f127_boat_mat/f127_boat_main.png · 크기 일치
+969,d9_review_215_ger_ffg_f124_mlu,부속 파일,assets/ships/ger_f127/f127_boat_mat/f127_boat_main_normal.png · 크기 일치
+969,d9_review_215_ger_ffg_f124_mlu,부속 파일,assets/ships/ger_f127/f127_boat_mat/f127_boat_main_spec.png · 크기 일치
+969,d9_review_215_ger_ffg_f124_mlu,부속 파일,assets/ships/ger_k130_braunschweig/k130_main_mat/k130_main.png · 크기 일치
+969,d9_review_215_ger_ffg_f124_mlu,부속 파일,assets/ships/ger_k130_braunschweig/k130_main_mat/k130_main_spec.png · 크기 일치
+970,d9_review_2165_wp_il-76md,스테이션 위치,"weaponsystem1 · 선택 구성에서 쓰는 슬롯 1,2,3 · 명시 기본 위치 확인 대기"
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_f123_brandenburg/f123_glass_mat/f123_glass_normal.png · 크기 일치
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_f123_brandenburg/f123_glass_mat/f123_glass_spec.png · 크기 일치
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main.png · 크기 일치
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main_normal.png · 크기 일치
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main_spec.png · 크기 일치
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_f123_brandenburg/f123_net_mat/f123_net_diff.png · 크기 일치
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_f123_brandenburg/f123_superstructure_details_mat/f123_superstructure_details.png · 크기 일치
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_f123_brandenburg/mlg27_main_mat/mlg27_main.png · 크기 일치
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_f123_brandenburg/mlg27_main_mat/mlg27_main_normal.png · 크기 일치
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_f123_brandenburg/mlg27_main_mat/mlg27_main_spec.png · 크기 일치
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_f124_sachsen/f124_hull_mat/hull_basecolor.png · 없음
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_f124_sachsen/f124_hull_mat/hull_normal.png · 없음
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_f124_sachsen/f124_hull_mat/hull_spec.png · 없음
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_ffg_f125/f125_black_mat/black_basecolor.png · 없음
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_ffg_f125/f125_black_mat/black_normal.png · 없음
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_ffg_f125/f125_black_mat/spec_preset.png · 없음
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_ffg_f125/f125_bottom_mat/bottom_basecolor.png · 없음
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_ffg_f125/f125_bottom_mat/bottom_normal.png · 없음
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_ffg_f125/f125_bottom_mat/spec_preset.png · 없음
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_ffg_f125/f125_deck_mat/deck_basecolor.png · 없음
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_ffg_f125/f125_deck_mat/deck_normal.png · 없음
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_ffg_f125/f125_deck_mat/spec_preset.png · 없음
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_ffg_f125/f125_glass_mat/glass_basecolor.png · 없음
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_ffg_f125/f125_harpoon_mat/harpoon_basecolor.png · 없음
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_ffg_f125/f125_harpoon_mat/harpoon_normal.png · 없음
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_ffg_f125/f125_harpoon_mat/spec_preset.png · 없음
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_ffg_f125/f125_hull_mat/hull_basecolor.png · 없음
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_ffg_f125/f125_hull_mat/hull_normal.png · 없음
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_ffg_f125/f125_hull_mat/spec_preset.png · 없음
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_ffg_f125/f125_mg_mat/mg_basecolor.png · 없음
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_ffg_f125/f125_mg_mat/mg_normal.png · 없음
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_ffg_f125/f125_mg_mat/spec_preset.png · 없음
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_ffg_f125/f125_parts_mat/parts_basecolor.png · 없음
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_ffg_f125/f125_parts_mat/parts_normal.png · 없음
+971,d9_review_216_ger_ffg_f125,부속 파일,assets/ships/ger_ffg_f125/f125_parts_mat/spec_preset.png · 없음
+972,d9_review_2176_wp_ka-27rdl,편대·변형 미리보기,squadron1
+972,d9_review_2176_wp_ka-27rdl,기본 미리보기,설치 이미지 또는 캐시 확인
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_f123_brandenburg/f123_glass_mat/f123_glass_normal.png · 크기 일치
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_f123_brandenburg/f123_glass_mat/f123_glass_spec.png · 크기 일치
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main.png · 크기 일치
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main_normal.png · 크기 일치
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_f123_brandenburg/f123_main_mat/f123_main_spec.png · 크기 일치
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_f123_brandenburg/f123_net_mat/f123_net_diff.png · 크기 일치
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_f123_brandenburg/f123_superstructure_details_mat/f123_superstructure_details.png · 크기 일치
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_f124_sachsen/f124_hull_mat/hull_basecolor.png · 없음
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_f124_sachsen/f124_hull_mat/hull_normal.png · 없음
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_f124_sachsen/f124_hull_mat/hull_spec.png · 없음
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_ffg_f125/f125_black_mat/black_basecolor.png · 없음
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_ffg_f125/f125_black_mat/black_normal.png · 없음
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_ffg_f125/f125_black_mat/spec_preset.png · 없음
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_ffg_f125/f125_bottom_mat/bottom_basecolor.png · 없음
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_ffg_f125/f125_bottom_mat/bottom_normal.png · 없음
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_ffg_f125/f125_bottom_mat/spec_preset.png · 없음
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_ffg_f125/f125_deck_mat/deck_basecolor.png · 없음
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_ffg_f125/f125_deck_mat/deck_normal.png · 없음
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_ffg_f125/f125_deck_mat/spec_preset.png · 없음
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_ffg_f125/f125_glass_mat/glass_basecolor.png · 없음
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_ffg_f125/f125_harpoon_mat/harpoon_basecolor.png · 없음
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_ffg_f125/f125_harpoon_mat/harpoon_normal.png · 없음
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_ffg_f125/f125_harpoon_mat/spec_preset.png · 없음
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_ffg_f125/f125_hull_mat/hull_basecolor.png · 없음
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_ffg_f125/f125_hull_mat/hull_normal.png · 없음
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_ffg_f125/f125_hull_mat/spec_preset.png · 없음
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_ffg_f125/f125_mg_mat/mg_basecolor.png · 없음
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_ffg_f125/f125_mg_mat/mg_normal.png · 없음
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_ffg_f125/f125_mg_mat/spec_preset.png · 없음
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_ffg_f125/f125_parts_mat/parts_basecolor.png · 없음
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_ffg_f125/f125_parts_mat/parts_normal.png · 없음
+973,d9_review_217_ger_ffg_f125_mlu,부속 파일,assets/ships/ger_ffg_f125/f125_parts_mat/spec_preset.png · 없음
+974,d9_review_2181_wp_mi-24p,하위 모형,"cheef · 명시 섹션 없음, 게임 메시 확인 대기"
+975,d9_review_2182_wp_mi-24v,하위 모형,"cheef · 명시 섹션 없음, 게임 메시 확인 대기"
+976,d9_review_2182_wp_mi-24v_ddr,편대·변형 미리보기,squadron1
+976,d9_review_2182_wp_mi-24v_ddr,기본 미리보기,설치 이미지 또는 캐시 확인
+976,d9_review_2182_wp_mi-24v_ddr,하위 모형,"cheef · 명시 섹션 없음, 게임 메시 확인 대기"
+977,d9_review_2182_wp_mi-24v_poland,편대·변형 미리보기,squadron1
+977,d9_review_2182_wp_mi-24v_poland,기본 미리보기,설치 이미지 또는 캐시 확인
+977,d9_review_2182_wp_mi-24v_poland,하위 모형,"cheef · 명시 섹션 없음, 게임 메시 확인 대기"
+978,d9_review_2183_wp_mi-24vp,하위 모형,"cheef · 명시 섹션 없음, 게임 메시 확인 대기"
+979,d9_review_2184_wp_mi-4mt,편대·변형 미리보기,squadron1
+979,d9_review_2184_wp_mi-4mt,기본 미리보기,설치 이미지 또는 캐시 확인
+984,d9_review_2188_wp_mig-17f_egypt,편대·변형 미리보기,squadron1
+984,d9_review_2188_wp_mig-17f_egypt,편대·변형 미리보기,squadron2
+984,d9_review_2188_wp_mig-17f_egypt,편대·변형 미리보기,squadron3
+984,d9_review_2188_wp_mig-17f_egypt,기본 미리보기,설치 이미지 또는 캐시 확인
+985,d9_review_2188_wp_mig-17f_vietnam,편대·변형 미리보기,squadron1
+985,d9_review_2188_wp_mig-17f_vietnam,편대·변형 미리보기,squadron2
+985,d9_review_2188_wp_mig-17f_vietnam,기본 미리보기,설치 이미지 또는 캐시 확인
+988,d9_review_2191_wp_mig-21bis_vietnam,편대·변형 미리보기,squadron1
+988,d9_review_2191_wp_mig-21bis_vietnam,편대·변형 미리보기,squadron2
+988,d9_review_2191_wp_mig-21bis_vietnam,기본 미리보기,설치 이미지 또는 캐시 확인
+994,d9_review_2194_wp_mig-21mf_vietnam,편대·변형 미리보기,squadron1
+994,d9_review_2194_wp_mig-21mf_vietnam,기본 미리보기,설치 이미지 또는 캐시 확인
+1000,d9_review_2198_wp_mig-21smt,편대·변형 미리보기,squadron1
+1000,d9_review_2198_wp_mig-21smt,편대·변형 미리보기,squadron2
+1000,d9_review_2198_wp_mig-21smt,기본 미리보기,설치 이미지 또는 캐시 확인
+954,d9_review_2128_usn_qh-50c,PC 로그,캠페인 지도에서 센서 판독 실패 후 기본 SensorProfile 사용
+955,d9_review_2129_usn_qh-50d,PC 로그,캠페인 지도에서 센서 판독 실패 후 기본 SensorProfile 사용

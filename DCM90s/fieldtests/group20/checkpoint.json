@@ -1,0 +1,25 @@
+{
+  "group": 20,
+  "master_units": 1708,
+  "checked_through": 1000,
+  "group20": {
+    "ordinal_start": 951,
+    "ordinal_end": 1000,
+    "units": 50,
+    "installed_matches": 99,
+    "installed_differences": 1,
+    "source_file_comparisons": 95,
+    "changed_units": 50,
+    "language_changes": 77,
+    "ini_changes": 10,
+    "distinct_missing_textures": 39,
+    "scenario_pending": 50,
+    "campaign_pending": 50,
+    "path": "fieldtests/group20/README.md"
+  },
+  "next_group": 21,
+  "next_ordinal": 1001,
+  "next_id": "d9_review_2209_wp_mig-23k",
+  "remaining_units": 708,
+  "remaining_groups": 15
+}

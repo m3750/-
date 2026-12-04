@@ -1,0 +1,42 @@
+{
+  "units": 50,
+  "kinds": {
+    "air": 45,
+    "ship": 5
+  },
+  "installed": {
+    "일치": 99,
+    "기준과 다름": 1
+  },
+  "changes": 77,
+  "changed_units": 50,
+  "basic_preview": 36,
+  "variants": 112,
+  "variant_preview": 87,
+  "refs": {
+    "공급·통합 장착점 선언": 46,
+    "통합 선언 확인, 독립 공급 본체 없음": 2,
+    "공급·통합 선언 일치, 공용 정의·로딩 대기": 5
+  },
+  "airgroups": {
+    "단일 공급 모드 후보": 5
+  },
+  "missing_texture_rows": 98,
+  "distinct_missing_textures": 39,
+  "runtime_mentioned_units": 2,
+  "asset_checks": {
+    "모델·음향·항공 설정": 611,
+    "재질": 1297,
+    "텍스처": 374,
+    "부속 파일": 212
+  },
+  "equipment_labels": {
+    "공유·게임 언어표 확인": 555,
+    "한글 포함": 6
+  },
+  "source_file_comparisons": 95,
+  "model_changes": 10,
+  "scenario_confirmed": 0,
+  "campaign_confirmed": 0,
+  "next": "d9_review_2209_wp_mig-23k"
+}
