@@ -1,0 +1,19 @@
+{
+  "after/language_ko/aircraft_names.ini": "b349a4e89890441b20cf2030f325659afe70fee8db596a1baf184f3823c44a77",
+  "after/language_ko/unit_class_names.ini": "f6cbbac3ed8aae8b93f34559fe2d898f2bc7290dc0a4cd808e4141c9a1a8349d",
+  "after/language_ko/vessel_names.ini": "2f8dc5ed79cb76c57620d4c658e0a81c1dbe1d5e72d89d8230713c9a76e63b70",
+  "airgroups.csv": "50c0df1a31fc4220afec281a0e3c3b6649853944da6d310ef6fad150aaa512f3",
+  "assets.csv": "0316a2bfd7fc5df6a6860220fb6a440ab24762abe1b2b0a5752e109b19811802",
+  "before/language_ko/aircraft_names.ini": "c5084a7c41175d77f2986080efed5b9927af2d4916c2c572ae0e6a56f0fb5379",
+  "before/language_ko/vessel_names.ini": "230892422944f34284f3ac18b202d6206982e4eb120a48fa163a145b4f1cd024",
+  "description_sources.csv": "58565bf447a3cf7009e2b2065921314e18cdc4fda119763aeb4432c7b7292d6f",
+  "equipment.csv": "335669fc6c871ba4d89ae6da08d95b5718c1232e0c01fc1cb6935e7b1da3c7b0",
+  "file_evidence.csv": "247b3d4f6ea9cd00e7ed8d17164c23c2e7572e286120287ae38fd862a8377660",
+  "open_items.csv": "6c6b9132f4ce06c2980d7e477c5845766aa92b9df72c606550ad9ecb4375b457",
+  "references.csv": "db96d86e4dfcb4c729da111615293f5ec08dc403cad4aaaae71905a6a7d7f5f3",
+  "summary.json": "34da7a249f0234a645986fa619cbf76d4ced711d86bcd9b4c037fb1fa425655f",
+  "translation_changes.csv": "7b4e13df636c358900b8f7cd8357091db4f5b344d0e8c41aad3e1ad65f67c073",
+  "units.csv": "05ab01c2e64254f052cb3ea3b01f368d6f2bf713e80c1ac6a711f5c7bcc79203",
+  "units.svg": "90f9fd9cb0d699cd1a1a00e8f909a0f04c6ab8154709c9bcdf8a666e19453bf1",
+  "variants.csv": "1e982833a0a6bde46df6efec81f38fad7f5926a657eb97e0d9ac8c0645f7c630"
+}
