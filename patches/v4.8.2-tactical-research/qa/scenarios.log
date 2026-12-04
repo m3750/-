@@ -1,0 +1,30 @@
+hooks map 3
+hooks research 3
+hooks korean 5
+hooks balance 0
+hooks pictures 0
+hooks intel-text 0
+PASS actual start, award and shipyard/limit methods; 4 scenarios x 2 modes x 3 difficulties, default and explicit side, AI and training controls; 052B 539 -> 353
+PASS opening grace / patrol, middle budget, late cadence and regional fleet response across three difficulties
+PASS deployment estimate -> battle file, radius 30, unknown-contact negative control
+PASS native ocean terrain placement 10/20/40 nm, UI selection callbacks, ASW displaced 30-nm estimate / briefing / initial track; attacker/defender, pursuit/escape; embedded 28 active hooks
+hooks map 3
+hooks research 3
+hooks korean 5
+hooks balance 0
+hooks pictures 0
+hooks intel-text 0
+PASS actual start, award and shipyard/limit methods; 4 scenarios x 2 modes x 3 difficulties, default and explicit side, AI and training controls; 052B 539 -> 353
+PASS opening grace / patrol, middle budget, late cadence and regional fleet response across three difficulties
+PASS deployment estimate -> battle file, radius 30, unknown-contact negative control
+PASS native ocean terrain placement 10/20/40 nm, UI selection callbacks, ASW displaced 30-nm estimate / briefing / initial track; attacker/defender, pursuit/escape; embedded 28 active hooks
+hooks map 3
+hooks research 3
+hooks korean 5
+hooks balance 0
+hooks pictures 0
+hooks intel-text 0
+PASS actual start, award and shipyard/limit methods; 4 scenarios x 2 modes x 3 difficulties, default and explicit side, AI and training controls; 052B 539 -> 353
+PASS opening grace / patrol, middle budget, late cadence and regional fleet response across three difficulties
+PASS deployment estimate -> battle file, radius 30, unknown-contact negative control
+PASS native ocean terrain placement 10/20/40 nm, UI selection callbacks, ASW displaced 30-nm estimate / briefing / initial track; attacker/defender, pursuit/escape; embedded 28 active hooks

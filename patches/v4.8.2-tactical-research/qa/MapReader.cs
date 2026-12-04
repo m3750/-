@@ -1,0 +1,4 @@
+using System;using System.Linq;using System.Reflection;using System.Collections.Generic;using System.IO;
+class MapReader{static void Main(string[] a){var g=Assembly.LoadFrom(Path.GetFullPath(a[0]));var t=g.GetType("SeapowerUI.ViewModels.MissionEditorMapZoneItem",true);var read=t.GetMethod("FromProperties",BindingFlags.NonPublic|BindingFlags.Public|BindingFlags.Static);var e=read.GetParameters()[2].ParameterType;var props=new Dictionary<string,string>{{"Shape","Circle"},{"Type","Patrol"},{"VisibleIn","Mission"},{"GeoPoint","59.2,-3.5"},{"RadiusNm","30"},{"Color","Red"},{"BorderColor","Red"},{"Label","잠수함 마지막 추정 구역"}};
+var zone=read.Invoke(null,new object[]{"DCM90s482Estimate1",props,Enum.ToObject(e,0)});foreach(var k in new[]{"ShowInMission","Shape","ZoneType","GeoPoint","RadiusNm","Color","Label"})Console.WriteLine(k+"="+t.GetProperty(k).GetValue(zone,null));
+}}

@@ -1,0 +1,2 @@
+using System;using System.IO;using System.Linq;using Mono.Cecil;using Mono.Cecil.Cil;
+class Extract{static void Main(string[] a){using(var m=ModuleDefinition.ReadModule(a[0]))File.WriteAllBytes(a[1],Convert.FromBase64String((string)m.GetType("SeaPower.UnitUnlock.Economy").Methods.Single(x=>x.Name=="InitProjects").Body.Instructions.Single(i=>i.OpCode==OpCodes.Ldstr&&((string)i.Operand).StartsWith("TVq")).Operand));}}

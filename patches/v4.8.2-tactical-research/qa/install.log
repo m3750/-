@@ -1,0 +1,1 @@
+PASS 5 hosts: check unchanged, authentic profile replaces existing PNG, screenshot fallback, locale changes, idempotence, byte-identical undo, unknown build refused

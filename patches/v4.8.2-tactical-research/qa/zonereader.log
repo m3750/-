@@ -1,0 +1,7 @@
+ShowInMission=True
+Shape=Circle
+ZoneType=Patrol
+GeoPoint=59.2,-3.5
+RadiusNm=30
+Color=Red
+Label=잠수함 마지막 추정 구역
