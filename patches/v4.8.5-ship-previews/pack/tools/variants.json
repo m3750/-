@@ -1,0 +1,66 @@
+[
+  {
+    "title": "알레이 버크급 플라이트 IIA (DDG-81 편제·2001~2002년)",
+    "raw": "usn_ddg_burke_f2a_081_early",
+    "alias": "d9_review_979_usn_ddg_burke_f2a_081_early",
+    "workshop_id": "3390330875",
+    "art_file": "burke_iia_2000.png",
+    "art_hash": "2b9dbae74f1e106b49f41eba61f08e02d997c8c7ef21539cbfdff958a7b0d5c2"
+  },
+  {
+    "title": "알레이 버크급 플라이트 IIA (DDG-85 편제·2002년)",
+    "raw": "usn_ddg_burke_f2a_085_early",
+    "alias": "d9_review_983_usn_ddg_burke_f2a_085_early",
+    "workshop_id": "3390330875",
+    "art_file": "burke_iia_2000.png",
+    "art_hash": "2b9dbae74f1e106b49f41eba61f08e02d997c8c7ef21539cbfdff958a7b0d5c2"
+  },
+  {
+    "title": "알레이 버크급 플라이트 IIA (DDG-91 편제·2004~2010년)",
+    "raw": "usn_ddg_burke_f2a_091_early",
+    "alias": "d9_review_990_usn_ddg_burke_f2a_091_early",
+    "workshop_id": "3390330875",
+    "art_file": "ddg_91.png",
+    "art_hash": "8ebac0b7065e70004926595fbee3dc29e1436e704cf98c0f5255212defed8de1"
+  },
+  {
+    "title": "알레이 버크급 플라이트 IIA (DDG-97 편제·2005~2010년)",
+    "raw": "usn_ddg_burke_f2a_097_early",
+    "alias": "d9_review_994_usn_ddg_burke_f2a_097_early",
+    "workshop_id": "3390330875",
+    "art_file": "ddg_97.png",
+    "art_hash": "6918e384d8e23cea83b74221f049f232f7643be9a797758d42b76b13196c01ea"
+  },
+  {
+    "title": "알레이 버크급 플라이트 IIA (DDG-99 편제·2006~2010년)",
+    "raw": "usn_ddg_burke_f2a_099_early",
+    "alias": "d9_review_998_usn_ddg_burke_f2a_099_early",
+    "workshop_id": "3390330875",
+    "art_file": "ddg_99.png",
+    "art_hash": "b4b3a9f6c2e16d810efa6861b88557033d804dccecc6272bc7d3bae14a29e0c3"
+  },
+  {
+    "title": "미 해군 F/A-18E 슈퍼 호넷 초기형",
+    "raw": "d9_review_2096_usn_fa-18e_early",
+    "alias": "d9_review_2096_usn_fa-18e_early",
+    "workshop_id": "3737267013",
+    "art_file": "fa18e.png",
+    "art_hash": "5171ed245b67a3a1316a45198c270280cf74e7d856a3504e4c24546fd1e43a22"
+  },
+  {
+    "title": "미 해군 F/A-18F 슈퍼 호넷 초기형",
+    "raw": "d9_review_2098_usn_fa-18f_early",
+    "alias": "d9_review_2098_usn_fa-18f_early",
+    "workshop_id": "3737267013",
+    "art_file": "fa18f.png",
+    "art_hash": "b422ad93efe6c484aea986b61c4cf5a69ea933d09af773dc03383e8644b22b44"
+  },
+  {
+    "title": "미 해군 F/A-18E 슈퍼 호넷 블록 III",
+    "raw": "usn_fa-18e_blk3",
+    "alias": "d9_review_2097_usn_fa-18e_blk3",
+    "workshop_id": "3737267013",
+    "art_file": "fa18e.png",
+    "art_hash": "5171ed245b67a3a1316a45198c270280cf74e7d856a3504e4c24546fd1e43a22"
+  }
+]
