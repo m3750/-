@@ -1,0 +1,2 @@
+﻿순번,설치ID,경로,수정 전,수정 후,공급 파일,공급 SHA256,수정 전 SHA256,수정 후 SHA256
+941,d9_review_2106_usn_forpostr705,aircraft/d9_review_2106_usn_forpostr705.ini,[prop_l],[Prop],DCM90_구독자료_결과_20261124_222314_998ba3.zip!configs/s01/3601891050/aircraft/usn_ForpostR705.ini,59e4b7334ee6d29d50679f1637ad3f44b7650e271facfa6d790ecda1876495a8,d350e18b666d59fec827809de4d63de94e46bb04e92b7421175ebd4017c171a0,fb160e7e6c27919ae64babecba60489336676fba492424b21e00980594d20716
