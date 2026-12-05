@@ -1,0 +1,53 @@
+stock-trials.log
+blue/1 phases pick=1 Active,Declined,Declined 
+blue/1 phases pick=2 Declined,Active,Declined 
+blue/1 phases pick=3 Declined,Declined,Active 
+blue/3 phases pick=1 Active,Declined,Declined 
+blue/3 phases pick=2 Declined,Active,Declined 
+blue/3 phases pick=3 Declined,Declined,Active 
+red/1 phases pick=1 Active,Declined,Declined 
+red/1 phases pick=2 Declined,Active,Declined 
+red/1 phases pick=3 Declined,Declined,Active 
+red/3 phases pick=1 Active,Declined,Declined 
+red/3 phases pick=2 Declined,Active,Declined 
+red/3 phases pick=3 Declined,Declined,Active 
+Failed 0/12
+
+old-trials.log
+KO scoped translation methods 116
+blue/1 phases pick=1 ERROR Game command error: Admiralty select order: System.ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+blue/1 phases pick=2 ERROR Game command error: Admiralty select order: System.ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+blue/1 phases pick=3 ERROR Game command error: Admiralty select order: System.ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+blue/3 phases pick=1 ERROR Game command error: Admiralty select order: System.ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+blue/3 phases pick=2 ERROR Game command error: Admiralty select order: System.ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+blue/3 phases pick=3 ERROR Game command error: Admiralty select order: System.ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+red/1 phases pick=1 ERROR Game command error: Admiralty select order: System.ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+red/1 phases pick=2 ERROR Game command error: Admiralty select order: System.ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+red/1 phases pick=3 ERROR Game command error: Admiralty select order: System.ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+red/3 phases pick=1 ERROR Game command error: Admiralty select order: System.ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+red/3 phases pick=2 ERROR Game command error: Admiralty select order: System.ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+red/3 phases pick=3 ERROR Game command error: Admiralty select order: System.ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+Failed 12/12
+
+delivered-trials.log
+KO scoped translation methods 116
+blue/1 phases pick=1 Active,Declined,Declined 
+blue/1 phases pick=2 Declined,Active,Declined 
+blue/1 phases pick=3 Declined,Declined,Active 
+blue/3 phases pick=1 Active,Declined,Declined 
+blue/3 phases pick=2 Declined,Active,Declined 
+blue/3 phases pick=3 Declined,Declined,Active 
+red/1 phases pick=1 Active,Declined,Declined 
+red/1 phases pick=2 Declined,Active,Declined 
+red/1 phases pick=3 Declined,Declined,Active 
+red/3 phases pick=1 Active,Declined,Declined 
+red/3 phases pick=2 Declined,Active,Declined 
+red/3 phases pick=3 Declined,Declined,Active 
+Failed 0/12
+
+AN/ALQ-99 | input 90 km | sensor 1339.284 map units | geometry 0.8099 deg (~48.6 NM)
+AN_ALQ_99_ICAP_II_BLK_89 | input 101.86 km | sensor 1515.772 map units | geometry 0.9167 deg (~55.0 NM)
+AN_ALQ_99_ICAP_III | input 111.12 km | sensor 1653.570 map units | geometry 1.0000 deg (~60.0 NM)
+control | input 926 km | sensor 13779.750 map units | geometry 8.3333 deg (~500.0 NM)
+AN_ALQ_99_ICAP_II_BLK_89 | input 480 km | sensor 7142.850 map units | geometry 4.3197 deg (~259.2 NM)
+AN_ALQ_99_ICAP_III | input 555.6 km | sensor 8267.849 map units | geometry 5.0000 deg (~300.0 NM)
