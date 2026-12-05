@@ -1,0 +1,6 @@
+PASS 5 hosts, 270 input checks
+PASS Noesis text path: attachment, detach, readiness, initial grace, repeat suppression, skip.
+PASS Noesis text path: attachment, detach, readiness, initial grace, repeat suppression, skip.
+PASS Noesis text path: attachment, detach, readiness, initial grace, repeat suppression, skip.
+PASS Noesis text path: attachment, detach, readiness, initial grace, repeat suppression, skip.
+PASS Noesis text path: attachment, detach, readiness, initial grace, repeat suppression, skip.

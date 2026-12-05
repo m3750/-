@@ -1,0 +1,2 @@
+1872d1c3011c9495350c6d09195a002f94cc220bf8f351a5e14e039ef8cc6f31 -> d6e0aa750987ff23a2599ca7e3b1e2acd2d55966be37706e80036d7a8052ea9b
+4.8.6 + historical three-ship installer (without 4.8.8).
