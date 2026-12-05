@@ -1,0 +1,1394 @@
+{
+ "assets": {
+  "dcm90_credits/sov_polnocny_c.txt": {
+   "new": "b3b23d1873cf50c767bf4ab4511a19a45b32eac9752740ec02ec2640ab853fe8",
+   "compatible": []
+  },
+  "Polnocny-C.jpg": {
+   "new": "2078f6be7a5a2b5d771d56649fce59f6ac2db9da7b2fc24e6acab8b50f4cb48e",
+   "compatible": [
+    "2078f6be7a5a2b5d771d56649fce59f6ac2db9da7b2fc24e6acab8b50f4cb48e"
+   ]
+  },
+  "ammunition/sov_polnocny_c_m14of.ini": {
+   "new": "e2c0a4d170a8425ed31496b9a4ee4f052bff4bd79a7565025cd8c9e34a3bbf8b",
+   "compatible": [
+    "e2c0a4d170a8425ed31496b9a4ee4f052bff4bd79a7565025cd8c9e34a3bbf8b"
+   ]
+  },
+  "assets/sov_polnocny_c/materials/sov_polnocny_c_bort_333.png": {
+   "new": "2569c785a86cd2b0d628b97bbe2b5ab919749f94471fa6dc57942e1c5430b56f",
+   "compatible": [
+    "2569c785a86cd2b0d628b97bbe2b5ab919749f94471fa6dc57942e1c5430b56f"
+   ]
+  },
+  "assets/sov_polnocny_c/materials/sov_polnocny_c_bort_365.png": {
+   "new": "b11653fb00c619c20e9e7504d4717088f128a86c94ef7d416202888662ed6fc8",
+   "compatible": [
+    "b11653fb00c619c20e9e7504d4717088f128a86c94ef7d416202888662ed6fc8"
+   ]
+  },
+  "assets/sov_polnocny_c/materials/sov_polnocny_c_bort_367.png": {
+   "new": "fe55716258dd2b09c755f34d7d643528588289f7e2b3d518f93fc2f92db66880",
+   "compatible": [
+    "fe55716258dd2b09c755f34d7d643528588289f7e2b3d518f93fc2f92db66880"
+   ]
+  },
+  "assets/sov_polnocny_c/materials/sov_polnocny_c_bort_369.png": {
+   "new": "eee00bc304ce52d45bb71ae023966381f77ff753b69acf2811e19ac982191c94",
+   "compatible": [
+    "eee00bc304ce52d45bb71ae023966381f77ff753b69acf2811e19ac982191c94"
+   ]
+  },
+  "assets/sov_polnocny_c/materials/sov_polnocny_c_bort_371.png": {
+   "new": "61bf6112e6f97426c9eb4badcb38f2ed4a0c42a4f46667fce1e3a4efaa0abf2c",
+   "compatible": [
+    "61bf6112e6f97426c9eb4badcb38f2ed4a0c42a4f46667fce1e3a4efaa0abf2c"
+   ]
+  },
+  "assets/sov_polnocny_c/materials/sov_polnocny_c_bort_373.png": {
+   "new": "e917ab3ea7a1f4cf1df752bf59a0de0d45807f8c0c9814a4431c811f57cd1c82",
+   "compatible": [
+    "e917ab3ea7a1f4cf1df752bf59a0de0d45807f8c0c9814a4431c811f57cd1c82"
+   ]
+  },
+  "assets/sov_polnocny_c/materials/sov_polnocny_c_bort_410.png": {
+   "new": "d42eaca141709f514b5e3e62e500276246cd12eea39912a5b7674c6cc83ec2fa",
+   "compatible": [
+    "d42eaca141709f514b5e3e62e500276246cd12eea39912a5b7674c6cc83ec2fa"
+   ]
+  },
+  "assets/sov_polnocny_c/materials/sov_polnocny_c_bort_420.png": {
+   "new": "2e02662d98fc40d74b071c756a23f57f1510f378048083d04db0c74c06eaec84",
+   "compatible": [
+    "2e02662d98fc40d74b071c756a23f57f1510f378048083d04db0c74c06eaec84"
+   ]
+  },
+  "assets/sov_polnocny_c/materials/sov_polnocny_c_d.png": {
+   "new": "5db0e181ca62aafe949b456089906fd92fb54d60e1de2caab4d5b3e414b00288",
+   "compatible": [
+    "5db0e181ca62aafe949b456089906fd92fb54d60e1de2caab4d5b3e414b00288"
+   ]
+  },
+  "assets/sov_polnocny_c/materials/sov_polnocny_c_flag_d.png": {
+   "new": "c7da3be84d42cb28fe37efc75bd60e13b54dbd9e86372e7e29889b6f91f11946",
+   "compatible": [
+    "c7da3be84d42cb28fe37efc75bd60e13b54dbd9e86372e7e29889b6f91f11946"
+   ]
+  },
+  "assets/sov_polnocny_c/materials/sov_polnocny_c_flag_mat.ini": {
+   "new": "ce0345d4a2af01e633124c875d6948130369190cf04a1486ff03497ac0a2379a",
+   "compatible": [
+    "ce0345d4a2af01e633124c875d6948130369190cf04a1486ff03497ac0a2379a"
+   ]
+  },
+  "assets/sov_polnocny_c/materials/sov_polnocny_c_flag_s.png": {
+   "new": "362a7d16f167ae7c5016784e8a02e5b675d1c4ceb249192663e1ede46a8e784a",
+   "compatible": [
+    "362a7d16f167ae7c5016784e8a02e5b675d1c4ceb249192663e1ede46a8e784a"
+   ]
+  },
+  "assets/sov_polnocny_c/materials/sov_polnocny_c_flat_n.png": {
+   "new": "a6e0ca43775543aaf238349a2d19bfaf1a7e5697c85bcbc7af2af53ab599cc8b",
+   "compatible": [
+    "a6e0ca43775543aaf238349a2d19bfaf1a7e5697c85bcbc7af2af53ab599cc8b"
+   ]
+  },
+  "assets/sov_polnocny_c/materials/sov_polnocny_c_gunmetal_d.png": {
+   "new": "0bf95e771df1cb2f8d822827501d14c3eb1981a61812abce4b10ca2684238056",
+   "compatible": [
+    "0bf95e771df1cb2f8d822827501d14c3eb1981a61812abce4b10ca2684238056"
+   ]
+  },
+  "assets/sov_polnocny_c/materials/sov_polnocny_c_gunmetal_mat.ini": {
+   "new": "92644bd0395933ee1a05af8365a8c865a35c7f5f1a8d35eaa25c42fd08266405",
+   "compatible": [
+    "92644bd0395933ee1a05af8365a8c865a35c7f5f1a8d35eaa25c42fd08266405"
+   ]
+  },
+  "assets/sov_polnocny_c/materials/sov_polnocny_c_gunmetal_s.png": {
+   "new": "9dc62137a2aa6688313ec3445fd34fc47872b511738d755ccf2851e2bd34fb18",
+   "compatible": [
+    "9dc62137a2aa6688313ec3445fd34fc47872b511738d755ccf2851e2bd34fb18"
+   ]
+  },
+  "assets/sov_polnocny_c/materials/sov_polnocny_c_liferaft_d.png": {
+   "new": "87809b82a03b56e58b99cbb97939ed5b4ccd500c5e9bbed33856763df8ef8261",
+   "compatible": [
+    "87809b82a03b56e58b99cbb97939ed5b4ccd500c5e9bbed33856763df8ef8261"
+   ]
+  },
+  "assets/sov_polnocny_c/materials/sov_polnocny_c_liferaft_mat.ini": {
+   "new": "6dd42198e4a38f21cfc6ef72a1aee8c9c098242c1d47f855c023d28e23cfdee1",
+   "compatible": [
+    "6dd42198e4a38f21cfc6ef72a1aee8c9c098242c1d47f855c023d28e23cfdee1"
+   ]
+  },
+  "assets/sov_polnocny_c/materials/sov_polnocny_c_liferaft_s.png": {
+   "new": "76c83835a4acbfb2530af36ac6c684b73898ed8e467c1ed66c96ccb977f5ee32",
+   "compatible": [
+    "76c83835a4acbfb2530af36ac6c684b73898ed8e467c1ed66c96ccb977f5ee32"
+   ]
+  },
+  "assets/sov_polnocny_c/materials/sov_polnocny_c_mat.ini": {
+   "new": "c8abb490d87f0a74f6ec08f7a43971ffacbea2f4c44e949c26737c99861f148c",
+   "compatible": [
+    "c8abb490d87f0a74f6ec08f7a43971ffacbea2f4c44e949c26737c99861f148c"
+   ]
+  },
+  "assets/sov_polnocny_c/materials/sov_polnocny_c_s.png": {
+   "new": "91f46e560ae586087933c33682f99ed83edc24f7539fb3bafa0fd03b20d6dcd8",
+   "compatible": [
+    "91f46e560ae586087933c33682f99ed83edc24f7539fb3bafa0fd03b20d6dcd8"
+   ]
+  },
+  "assets/sov_polnocny_c/models/sov_polnocny_c.obj": {
+   "new": "9a81c590b6c8f9ce7b1ab9b8cb6063f44e81887fc7c7e75f54c10350484fde00",
+   "compatible": [
+    "9a81c590b6c8f9ce7b1ab9b8cb6063f44e81887fc7c7e75f54c10350484fde00"
+   ]
+  },
+  "sov_polnocny_c_preview.jpg": {
+   "new": "192816de9d95f48da2c59229781842c28be011541ce47a94299054c5bc8b2e77",
+   "compatible": [
+    "192816de9d95f48da2c59229781842c28be011541ce47a94299054c5bc8b2e77"
+   ]
+  },
+  "systems/sov_polnocny_c_weapons.ini": {
+   "new": "41e3a5082b95121cb7c2c30feef550613953ae0c226a7ff3187fa34a3d1e47b8",
+   "compatible": [
+    "41e3a5082b95121cb7c2c30feef550613953ae0c226a7ff3187fa34a3d1e47b8"
+   ]
+  },
+  "ui/profiles/sov_polnocny_c.png": {
+   "new": "26cec9605575eb4a5027bf02c3aa2a086c8eb6d50e676e29bd49fa8773927141",
+   "compatible": [
+    "26cec9605575eb4a5027bf02c3aa2a086c8eb6d50e676e29bd49fa8773927141"
+   ]
+  },
+  "vessels/sov_polnocny_c.ini": {
+   "new": "331ee395c61440d6a7f8c52322c86683ef2c9f8c0db9d1b814e979dfacdcb87f",
+   "compatible": [
+    "331ee395c61440d6a7f8c52322c86683ef2c9f8c0db9d1b814e979dfacdcb87f"
+   ]
+  },
+  "vessels/sov_polnocny_c_variants.ini": {
+   "new": "f70f432a4c3281107df0cd623c277f5a8135a2b36277e59be137ffc0679e6fcb",
+   "compatible": [
+    "c24e32a86cba2626040974c4f4d7ce74f80951ff61e701aec490ac93d2b5d36a"
+   ]
+  },
+  "HaiOu-class_info.jpg": {
+   "new": "3c8b342c38e9202592a931f96dcf007e288de708f19e67650eb4114cfef3d265",
+   "compatible": [
+    "3c8b342c38e9202592a931f96dcf007e288de708f19e67650eb4114cfef3d265"
+   ]
+  },
+  "HaiOu-class_thumbnail.jpg": {
+   "new": "55a61b8a0e06fc7aef56433601683186e0dc4d916ba967683b67ab5f0eea316a",
+   "compatible": [
+    "55a61b8a0e06fc7aef56433601683186e0dc4d916ba967683b67ab5f0eea316a"
+   ]
+  },
+  "ammunition/roc_hf-1.ini": {
+   "new": "58a91818b35f62815b575fcf6360ca376e10318df050393394218ed2001d42a6",
+   "compatible": [
+    "58a91818b35f62815b575fcf6360ca376e10318df050393394218ed2001d42a6"
+   ]
+  },
+  "animations/animations_roc_ptg_haiou.ini": {
+   "new": "1933b3551d54234368ecbc236e99b76095190ea530a4fd84be9f1b53515f2cb2",
+   "compatible": [
+    "1933b3551d54234368ecbc236e99b76095190ea530a4fd84be9f1b53515f2cb2"
+   ]
+  },
+  "systems/dcm90_roc_ptg_haiou_sensors.ini": {
+   "new": "2e979e395e44b51637c32f5b76cd89e3fd8e43bb6029bfb2907adce28298ddbe",
+   "compatible": [
+    "2e979e395e44b51637c32f5b76cd89e3fd8e43bb6029bfb2907adce28298ddbe"
+   ]
+  },
+  "ui/profiles/roc_ptg_haiou.png": {
+   "new": "b92b72e11bf3cff0ca7924beaa62162eca532e34a7382542cd87acc411f8ceb1",
+   "compatible": [
+    "b92b72e11bf3cff0ca7924beaa62162eca532e34a7382542cd87acc411f8ceb1"
+   ]
+  },
+  "vessels/roc_ptg_haiou.ini": {
+   "new": "598cdac56e4e70e2920d66bb52610ec64015f7af527fcfaac041e390261c235d",
+   "compatible": [
+    "1b7aca4fb7f3eb5bf77dcf42e33d5b7c2fb625d031f7adb4a82101b07d58494e",
+    "598cdac56e4e70e2920d66bb52610ec64015f7af527fcfaac041e390261c235d"
+   ]
+  },
+  "vessels/roc_ptg_haiou_variants.ini": {
+   "new": "d3d392a240d8c14537be7612dfa75793c6131cd1e74080dff1473523c17bada8",
+   "compatible": [
+    "2ac1aa58695dc810b1b014c86ef9f9a0d3ba8737e18fe0eb3e965c07f6ede911",
+    "d3d392a240d8c14537be7612dfa75793c6131cd1e74080dff1473523c17bada8"
+   ]
+  }
+ },
+ "tables": {
+  "language_en/ammunition_names.ini": [
+   [
+    "AmmunitionNames",
+    "sov_polnocny_c_m14of",
+    [
+     "M-14-OF 140mm rocket,M-14-OF,MLRS,140 mm M-14-OF high-explosive fragmentation rocket for the WM-18 launchers: about 40 kg, 4.2 kg of explosive, 400 m/s, 1.0 to 9.8 km."
+    ],
+    "M-14-OF 140mm rocket,M-14-OF,MLRS,140 mm M-14-OF high-explosive fragmentation rocket for the WM-18 launchers: about 40 kg, 4.2 kg of explosive, 400 m/s, 1.0 to 9.8 km."
+   ],
+   [
+    "AmmunitionNames",
+    "roc_hf-1",
+    [
+     "HF-1,Hsiung Feng I,ASM,The Hsiung Feng I is the R.O.C.(Taiwan)'s first domestic-made anti-ship missile that was reverse-engineered from Israel's Gabriel 2. Compared to the Gabriel 2, the HF-1 has worse flight profile but slightly better terminal speed and bigger warhead."
+    ],
+    "HF-1,Hsiung Feng I,ASM,The Hsiung Feng I is the R.O.C.(Taiwan)'s first domestic-made anti-ship missile that was reverse-engineered from Israel's Gabriel 2. Compared to the Gabriel 2, the HF-1 has worse flight profile but slightly better terminal speed and bigger warhead."
+   ]
+  ],
+  "language_en/systemgroups.ini": [
+   [
+    "SystemNames",
+    "sov_polnocny_c_wm18",
+    [
+     "WM-18|WM-18A 18-tube 140 mm rocket launcher (fire support for the landing)"
+    ],
+    "WM-18|WM-18A 18-tube 140 mm rocket launcher (fire support for the landing)"
+   ]
+  ],
+  "language_en/vessel_names.ini": [
+   [
+    "sov_polnocny_c",
+    "Type",
+    [
+     "SDK,Landing Ship"
+    ],
+    "SDK,Landing Ship"
+   ],
+   [
+    "sov_polnocny_c",
+    "Default",
+    [
+     "Prj.773 (SDK),Prj.773"
+    ],
+    "Project 773 Polnocny-C medium landing ship (폴노츠니-C급),Polnocny-C (폴노츠니-C급)"
+   ],
+   [
+    "sov_polnocny_c",
+    "NatoDefault",
+    [
+     "Polnocny-C-class,Polnocny-C"
+    ],
+    "Project 773 Polnocny-C medium landing ship (폴노츠니-C급),Polnocny-C (폴노츠니-C급)"
+   ],
+   [
+    "sov_polnocny_c",
+    "DefaultDescription",
+    [
+     "Project 773 medium landing ships (SDK, NATO Polnocny-C) were the largest of the Polnocny family, built at the Stocznia Polnocna yard in Gdansk. Eight served with the Soviet Navy from 1971-72 in the Baltic, Black Sea and Northern Fleets. 81 m long, about 1,190 tonnes full load, two diesels, 16 knots. A bow door and ramp land up to six armoured vehicles and 180 troops on a beach. Two AK-230 twin 30 mm mounts directed by an MR-104 Rys (Drum Tilt) radar and two 18-tube 140 mm WM-18 rocket launchers to cover the landing."
+    ],
+    "Project 773 medium landing ships (SDK, NATO Polnocny-C) were the largest of the Polnocny family, built at the Stocznia Polnocna yard in Gdansk. Eight served with the Soviet Navy from 1971-72 in the Baltic, Black Sea and Northern Fleets. 81 m long, about 1,190 tonnes full load, two diesels, 16 knots. A bow door and ramp land up to six armoured vehicles and 180 troops on a beach. Two AK-230 twin 30 mm mounts directed by an MR-104 Rys (Drum Tilt) radar and two 18-tube 140 mm WM-18 rocket launchers to cover the landing."
+   ],
+   [
+    "sov_polnocny_c",
+    "Variant1",
+    [
+     "SDK-137,SDK-137"
+    ],
+    "SDK-137 (Polnocny-C / 폴노츠니-C급),SDK-137 (Polnocny-C / 폴노츠니-C급)"
+   ],
+   [
+    "sov_polnocny_c",
+    "Variant2",
+    [
+     "SDK-82,SDK-82"
+    ],
+    "SDK-82 (Polnocny-C / 폴노츠니-C급),SDK-82 (Polnocny-C / 폴노츠니-C급)"
+   ],
+   [
+    "sov_polnocny_c",
+    "Variant3",
+    [
+     "SDK-83,SDK-83"
+    ],
+    "SDK-83 (Polnocny-C / 폴노츠니-C급),SDK-83 (Polnocny-C / 폴노츠니-C급)"
+   ],
+   [
+    "sov_polnocny_c",
+    "Variant4",
+    [
+     "SDK-154,SDK-154"
+    ],
+    "SDK-154 (Polnocny-C / 폴노츠니-C급),SDK-154 (Polnocny-C / 폴노츠니-C급)"
+   ],
+   [
+    "sov_polnocny_c",
+    "Variant5",
+    [
+     "SDK-164,SDK-164"
+    ],
+    "SDK-164 (Polnocny-C / 폴노츠니-C급),SDK-164 (Polnocny-C / 폴노츠니-C급)"
+   ],
+   [
+    "sov_polnocny_c",
+    "Variant6",
+    [
+     "SDK-135,SDK-135"
+    ],
+    "SDK-135 (Polnocny-C / 폴노츠니-C급),SDK-135 (Polnocny-C / 폴노츠니-C급)"
+   ],
+   [
+    "sov_polnocny_c",
+    "Variant7",
+    [
+     "SDK-156,SDK-156"
+    ],
+    "SDK-156 (Polnocny-C / 폴노츠니-C급),SDK-156 (Polnocny-C / 폴노츠니-C급)"
+   ],
+   [
+    "sov_polnocny_c",
+    "Variant8",
+    [
+     "SDK-85,SDK-85"
+    ],
+    "SDK-85 (Polnocny-C / 폴노츠니-C급),SDK-85 (Polnocny-C / 폴노츠니-C급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Type",
+    [
+     "PTG,Missile Boat"
+    ],
+    "PTG,Missile Boat"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Default",
+    [
+     "Hai Ou-class,Hai Ou"
+    ],
+    "Hai Ou-class missile boat (하이오우급),Hai Ou (하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "DefaultDescription",
+    [
+     "The Hai Ou(Seagull) class missile boats are locally-built Dvora-class fast patrol boat from Israel, while the original only have autocannons, the Hai Ou-class have two HF-1 AShM launchers and fire control radars for anit-ship duties."
+    ],
+    "The Hai Ou(Seagull) class missile boats are locally-built Dvora-class fast patrol boat from Israel, while the original only have autocannons, the Hai Ou-class have two HF-1 AShM launchers and fire control radars for anit-ship duties."
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant1",
+    [
+     "FABG-3,Hai Ou 3"
+    ],
+    "FABG-3 (Hai Ou / 하이오우급),FABG-3 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant2",
+    [
+     "FABG-7,Hai Ou 7"
+    ],
+    "FABG-7 (Hai Ou / 하이오우급),FABG-7 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant3",
+    [
+     "FABG-8,Hai Ou 8"
+    ],
+    "FABG-8 (Hai Ou / 하이오우급),FABG-8 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant4",
+    [
+     "FABG-9,Hai Ou 9"
+    ],
+    "FABG-9 (Hai Ou / 하이오우급),FABG-9 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant5",
+    [
+     "FABG-10,Hai Ou 10"
+    ],
+    "FABG-10 (Hai Ou / 하이오우급),FABG-10 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant6",
+    [
+     "FABG-11,Hai Ou 11"
+    ],
+    "FABG-11 (Hai Ou / 하이오우급),FABG-11 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant7",
+    [
+     "FABG-12,Hai Ou 12"
+    ],
+    "FABG-12 (Hai Ou / 하이오우급),FABG-12 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant8",
+    [
+     "FABG-14,Hai Ou 14"
+    ],
+    "FABG-14 (Hai Ou / 하이오우급),FABG-14 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant9",
+    [
+     "FABG-15,Hai Ou 15"
+    ],
+    "FABG-15 (Hai Ou / 하이오우급),FABG-15 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant10",
+    [
+     "FABG-16,Hai Ou 16"
+    ],
+    "FABG-16 (Hai Ou / 하이오우급),FABG-16 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant11",
+    [
+     "FABG-17,Hai Ou 17"
+    ],
+    "FABG-17 (Hai Ou / 하이오우급),FABG-17 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant12",
+    [
+     "FABG-18,Hai Ou 18"
+    ],
+    "FABG-18 (Hai Ou / 하이오우급),FABG-18 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant13",
+    [
+     "FABG-19,Hai Ou 19"
+    ],
+    "FABG-19 (Hai Ou / 하이오우급),FABG-19 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant14",
+    [
+     "FABG-20,Hai Ou 20"
+    ],
+    "FABG-20 (Hai Ou / 하이오우급),FABG-20 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant15",
+    [
+     "FABG-21,Hai Ou 21"
+    ],
+    "FABG-21 (Hai Ou / 하이오우급),FABG-21 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant16",
+    [
+     "FABG-23,Hai Ou 23"
+    ],
+    "FABG-23 (Hai Ou / 하이오우급),FABG-23 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant17",
+    [
+     "FABG-24,Hai Ou 24"
+    ],
+    "FABG-24 (Hai Ou / 하이오우급),FABG-24 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant18",
+    [
+     "FABG-25,Hai Ou 25"
+    ],
+    "FABG-25 (Hai Ou / 하이오우급),FABG-25 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant19",
+    [
+     "FABG-26,Hai Ou 26"
+    ],
+    "FABG-26 (Hai Ou / 하이오우급),FABG-26 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant20",
+    [
+     "FABG-27,Hai Ou 27"
+    ],
+    "FABG-27 (Hai Ou / 하이오우급),FABG-27 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant21",
+    [
+     "FABG-28,Hai Ou 28"
+    ],
+    "FABG-28 (Hai Ou / 하이오우급),FABG-28 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant22",
+    [
+     "FABG-29,Hai Ou 29"
+    ],
+    "FABG-29 (Hai Ou / 하이오우급),FABG-29 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant23",
+    [
+     "FABG-30,Hai Ou 30"
+    ],
+    "FABG-30 (Hai Ou / 하이오우급),FABG-30 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant24",
+    [
+     "FABG-32,Hai Ou 32"
+    ],
+    "FABG-32 (Hai Ou / 하이오우급),FABG-32 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant25",
+    [
+     "FABG-33,Hai Ou 33"
+    ],
+    "FABG-33 (Hai Ou / 하이오우급),FABG-33 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant26",
+    [
+     "FABG-34,Hai Ou 34"
+    ],
+    "FABG-34 (Hai Ou / 하이오우급),FABG-34 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant27",
+    [
+     "FABG-35,Hai Ou 35"
+    ],
+    "FABG-35 (Hai Ou / 하이오우급),FABG-35 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant28",
+    [
+     "FABG-36,Hai Ou 36"
+    ],
+    "FABG-36 (Hai Ou / 하이오우급),FABG-36 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant29",
+    [
+     "FABG-37,Hai Ou 37"
+    ],
+    "FABG-37 (Hai Ou / 하이오우급),FABG-37 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant30",
+    [
+     "FABG-38,Hai Ou 38"
+    ],
+    "FABG-38 (Hai Ou / 하이오우급),FABG-38 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant31",
+    [
+     "FABG-39,Hai Ou 39"
+    ],
+    "FABG-39 (Hai Ou / 하이오우급),FABG-39 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant32",
+    [
+     "FABG-41,Hai Ou 41"
+    ],
+    "FABG-41 (Hai Ou / 하이오우급),FABG-41 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant33",
+    [
+     "FABG-42,Hai Ou 42"
+    ],
+    "FABG-42 (Hai Ou / 하이오우급),FABG-42 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant34",
+    [
+     "FABG-43,Hai Ou 43"
+    ],
+    "FABG-43 (Hai Ou / 하이오우급),FABG-43 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant35",
+    [
+     "FABG-44,Hai Ou 44"
+    ],
+    "FABG-44 (Hai Ou / 하이오우급),FABG-44 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant36",
+    [
+     "FABG-45,Hai Ou 45"
+    ],
+    "FABG-45 (Hai Ou / 하이오우급),FABG-45 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant37",
+    [
+     "FABG-46,Hai Ou 46"
+    ],
+    "FABG-46 (Hai Ou / 하이오우급),FABG-46 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant38",
+    [
+     "FABG-47,Hai Ou 47"
+    ],
+    "FABG-47 (Hai Ou / 하이오우급),FABG-47 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant39",
+    [
+     "FABG-48,Hai Ou 48"
+    ],
+    "FABG-48 (Hai Ou / 하이오우급),FABG-48 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant40",
+    [
+     "FABG-49,Hai Ou 49"
+    ],
+    "FABG-49 (Hai Ou / 하이오우급),FABG-49 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant41",
+    [
+     "FABG-50,Hai Ou 50"
+    ],
+    "FABG-50 (Hai Ou / 하이오우급),FABG-50 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant42",
+    [
+     "FABG-51,Hai Ou 51"
+    ],
+    "FABG-51 (Hai Ou / 하이오우급),FABG-51 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant43",
+    [
+     "FABG-52,Hai Ou 52"
+    ],
+    "FABG-52 (Hai Ou / 하이오우급),FABG-52 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant44",
+    [
+     "FABG-53,Hai Ou 53"
+    ],
+    "FABG-53 (Hai Ou / 하이오우급),FABG-53 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant45",
+    [
+     "FABG-54,Hai Ou 54"
+    ],
+    "FABG-54 (Hai Ou / 하이오우급),FABG-54 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant46",
+    [
+     "FABG-55,Hai Ou 55"
+    ],
+    "FABG-55 (Hai Ou / 하이오우급),FABG-55 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant47",
+    [
+     "FABG-56,Hai Ou 56"
+    ],
+    "FABG-56 (Hai Ou / 하이오우급),FABG-56 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant48",
+    [
+     "FABG-57,Hai Ou 57"
+    ],
+    "FABG-57 (Hai Ou / 하이오우급),FABG-57 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant49",
+    [
+     "FABG-58,Hai Ou 58"
+    ],
+    "FABG-58 (Hai Ou / 하이오우급),FABG-58 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant50",
+    [
+     "FABG-59,Hai Ou 59"
+    ],
+    "FABG-59 (Hai Ou / 하이오우급),FABG-59 (Hai Ou / 하이오우급)"
+   ],
+   [
+    "roc_ptg_haiou",
+    "NatoDefault",
+    [
+     "Hai Ou-class,Hai Ou"
+    ],
+    "Hai Ou-class missile boat (하이오우급),Hai Ou (하이오우급)"
+   ]
+  ],
+  "language_ko/ammunition_names.ini": [
+   [
+    "AmmunitionNames",
+    "sov_polnocny_c_m14of",
+    [
+     "M-14-OF,M-14-OF 140mm 로켓,다연장 로켓,WM-18 발사대에서 사용하는 상륙지원용 로켓."
+    ],
+    "M-14-OF,M-14-OF 140mm 로켓,다연장 로켓,WM-18 발사대에서 사용하는 상륙지원용 로켓."
+   ],
+   [
+    "AmmunitionNames",
+    "roc_hf-1",
+    [
+     "HF-1,슝펑 1형,대함미사일,대만 해군의 하이오우급에 탑재된 대함미사일."
+    ],
+    "HF-1,슝펑 1형,대함미사일,대만 해군의 하이오우급에 탑재된 대함미사일."
+   ]
+  ],
+  "language_ko/systemgroups.ini": [
+   [
+    "SystemNames",
+    "sov_polnocny_c_wm18",
+    [
+     "WM-18|WM-18A 140mm 상륙지원 로켓 발사대"
+    ],
+    "WM-18|WM-18A 140mm 상륙지원 로켓 발사대"
+   ]
+  ],
+  "language_ko/vessel_names.ini": [
+   [
+    "sov_polnocny_c",
+    "Type",
+    [
+     "SDK,중형 상륙함"
+    ],
+    "SDK,중형 상륙함"
+   ],
+   [
+    "sov_polnocny_c",
+    "Default",
+    [
+     "프로젝트 773 중형 상륙함,프로젝트 773"
+    ],
+    "폴노츠니-C급 중형 상륙함 (프로젝트 773),폴노츠니-C급"
+   ],
+   [
+    "sov_polnocny_c",
+    "NatoDefault",
+    [
+     "폴노츠니-C급 상륙함,폴노츠니-C급"
+    ],
+    "폴노츠니-C급 중형 상륙함 (프로젝트 773),폴노츠니-C급"
+   ],
+   [
+    "sov_polnocny_c",
+    "DefaultDescription",
+    [
+     "그단스크에서 건조된 소련 해군의 중형 상륙함. 함수의 문과 램프로 병력과 차량을 내린다. 게임에서는 AK-230 함포와 WM-18 로켓 발사대를 갖춘 8척을 선택할 수 있다."
+    ],
+    "그단스크에서 건조된 소련 해군의 중형 상륙함. 함수의 문과 램프로 병력과 차량을 내린다. 게임에서는 AK-230 함포와 WM-18 로켓 발사대를 갖춘 8척을 선택할 수 있다."
+   ],
+   [
+    "sov_polnocny_c",
+    "Variant1",
+    [
+     "SDK-137,SDK-137"
+    ],
+    "폴노츠니-C급 SDK-137,폴노츠니-C급 SDK-137"
+   ],
+   [
+    "sov_polnocny_c",
+    "Variant2",
+    [
+     "SDK-82,SDK-82"
+    ],
+    "폴노츠니-C급 SDK-82,폴노츠니-C급 SDK-82"
+   ],
+   [
+    "sov_polnocny_c",
+    "Variant3",
+    [
+     "SDK-83,SDK-83"
+    ],
+    "폴노츠니-C급 SDK-83,폴노츠니-C급 SDK-83"
+   ],
+   [
+    "sov_polnocny_c",
+    "Variant4",
+    [
+     "SDK-154,SDK-154"
+    ],
+    "폴노츠니-C급 SDK-154,폴노츠니-C급 SDK-154"
+   ],
+   [
+    "sov_polnocny_c",
+    "Variant5",
+    [
+     "SDK-164,SDK-164"
+    ],
+    "폴노츠니-C급 SDK-164,폴노츠니-C급 SDK-164"
+   ],
+   [
+    "sov_polnocny_c",
+    "Variant6",
+    [
+     "SDK-135,SDK-135"
+    ],
+    "폴노츠니-C급 SDK-135,폴노츠니-C급 SDK-135"
+   ],
+   [
+    "sov_polnocny_c",
+    "Variant7",
+    [
+     "SDK-156,SDK-156"
+    ],
+    "폴노츠니-C급 SDK-156,폴노츠니-C급 SDK-156"
+   ],
+   [
+    "sov_polnocny_c",
+    "Variant8",
+    [
+     "SDK-85,SDK-85"
+    ],
+    "폴노츠니-C급 SDK-85,폴노츠니-C급 SDK-85"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Type",
+    [
+     "PTG,미사일정"
+    ],
+    "PTG,미사일정"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Default",
+    [
+     "하이오우급 미사일정,하이오우급"
+    ],
+    "하이오우급 미사일정,하이오우급"
+   ],
+   [
+    "roc_ptg_haiou",
+    "DefaultDescription",
+    [
+     "대만 해군이 드보라급을 바탕으로 건조한 소형 미사일정. 슝펑 1형 대함미사일 2발과 기관포를 탑재한다."
+    ],
+    "대만 해군이 드보라급을 바탕으로 건조한 소형 미사일정. 슝펑 1형 대함미사일 2발과 기관포를 탑재한다."
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant1",
+    [
+     "FABG-3,하이오우 3"
+    ],
+    "하이오우급 FABG-3,하이오우급 FABG-3"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant2",
+    [
+     "FABG-7,하이오우 7"
+    ],
+    "하이오우급 FABG-7,하이오우급 FABG-7"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant3",
+    [
+     "FABG-8,하이오우 8"
+    ],
+    "하이오우급 FABG-8,하이오우급 FABG-8"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant4",
+    [
+     "FABG-9,하이오우 9"
+    ],
+    "하이오우급 FABG-9,하이오우급 FABG-9"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant5",
+    [
+     "FABG-10,하이오우 10"
+    ],
+    "하이오우급 FABG-10,하이오우급 FABG-10"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant6",
+    [
+     "FABG-11,하이오우 11"
+    ],
+    "하이오우급 FABG-11,하이오우급 FABG-11"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant7",
+    [
+     "FABG-12,하이오우 12"
+    ],
+    "하이오우급 FABG-12,하이오우급 FABG-12"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant8",
+    [
+     "FABG-14,하이오우 14"
+    ],
+    "하이오우급 FABG-14,하이오우급 FABG-14"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant9",
+    [
+     "FABG-15,하이오우 15"
+    ],
+    "하이오우급 FABG-15,하이오우급 FABG-15"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant10",
+    [
+     "FABG-16,하이오우 16"
+    ],
+    "하이오우급 FABG-16,하이오우급 FABG-16"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant11",
+    [
+     "FABG-17,하이오우 17"
+    ],
+    "하이오우급 FABG-17,하이오우급 FABG-17"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant12",
+    [
+     "FABG-18,하이오우 18"
+    ],
+    "하이오우급 FABG-18,하이오우급 FABG-18"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant13",
+    [
+     "FABG-19,하이오우 19"
+    ],
+    "하이오우급 FABG-19,하이오우급 FABG-19"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant14",
+    [
+     "FABG-20,하이오우 20"
+    ],
+    "하이오우급 FABG-20,하이오우급 FABG-20"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant15",
+    [
+     "FABG-21,하이오우 21"
+    ],
+    "하이오우급 FABG-21,하이오우급 FABG-21"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant16",
+    [
+     "FABG-23,하이오우 23"
+    ],
+    "하이오우급 FABG-23,하이오우급 FABG-23"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant17",
+    [
+     "FABG-24,하이오우 24"
+    ],
+    "하이오우급 FABG-24,하이오우급 FABG-24"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant18",
+    [
+     "FABG-25,하이오우 25"
+    ],
+    "하이오우급 FABG-25,하이오우급 FABG-25"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant19",
+    [
+     "FABG-26,하이오우 26"
+    ],
+    "하이오우급 FABG-26,하이오우급 FABG-26"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant20",
+    [
+     "FABG-27,하이오우 27"
+    ],
+    "하이오우급 FABG-27,하이오우급 FABG-27"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant21",
+    [
+     "FABG-28,하이오우 28"
+    ],
+    "하이오우급 FABG-28,하이오우급 FABG-28"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant22",
+    [
+     "FABG-29,하이오우 29"
+    ],
+    "하이오우급 FABG-29,하이오우급 FABG-29"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant23",
+    [
+     "FABG-30,하이오우 30"
+    ],
+    "하이오우급 FABG-30,하이오우급 FABG-30"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant24",
+    [
+     "FABG-32,하이오우 32"
+    ],
+    "하이오우급 FABG-32,하이오우급 FABG-32"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant25",
+    [
+     "FABG-33,하이오우 33"
+    ],
+    "하이오우급 FABG-33,하이오우급 FABG-33"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant26",
+    [
+     "FABG-34,하이오우 34"
+    ],
+    "하이오우급 FABG-34,하이오우급 FABG-34"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant27",
+    [
+     "FABG-35,하이오우 35"
+    ],
+    "하이오우급 FABG-35,하이오우급 FABG-35"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant28",
+    [
+     "FABG-36,하이오우 36"
+    ],
+    "하이오우급 FABG-36,하이오우급 FABG-36"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant29",
+    [
+     "FABG-37,하이오우 37"
+    ],
+    "하이오우급 FABG-37,하이오우급 FABG-37"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant30",
+    [
+     "FABG-38,하이오우 38"
+    ],
+    "하이오우급 FABG-38,하이오우급 FABG-38"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant31",
+    [
+     "FABG-39,하이오우 39"
+    ],
+    "하이오우급 FABG-39,하이오우급 FABG-39"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant32",
+    [
+     "FABG-41,하이오우 41"
+    ],
+    "하이오우급 FABG-41,하이오우급 FABG-41"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant33",
+    [
+     "FABG-42,하이오우 42"
+    ],
+    "하이오우급 FABG-42,하이오우급 FABG-42"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant34",
+    [
+     "FABG-43,하이오우 43"
+    ],
+    "하이오우급 FABG-43,하이오우급 FABG-43"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant35",
+    [
+     "FABG-44,하이오우 44"
+    ],
+    "하이오우급 FABG-44,하이오우급 FABG-44"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant36",
+    [
+     "FABG-45,하이오우 45"
+    ],
+    "하이오우급 FABG-45,하이오우급 FABG-45"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant37",
+    [
+     "FABG-46,하이오우 46"
+    ],
+    "하이오우급 FABG-46,하이오우급 FABG-46"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant38",
+    [
+     "FABG-47,하이오우 47"
+    ],
+    "하이오우급 FABG-47,하이오우급 FABG-47"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant39",
+    [
+     "FABG-48,하이오우 48"
+    ],
+    "하이오우급 FABG-48,하이오우급 FABG-48"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant40",
+    [
+     "FABG-49,하이오우 49"
+    ],
+    "하이오우급 FABG-49,하이오우급 FABG-49"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant41",
+    [
+     "FABG-50,하이오우 50"
+    ],
+    "하이오우급 FABG-50,하이오우급 FABG-50"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant42",
+    [
+     "FABG-51,하이오우 51"
+    ],
+    "하이오우급 FABG-51,하이오우급 FABG-51"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant43",
+    [
+     "FABG-52,하이오우 52"
+    ],
+    "하이오우급 FABG-52,하이오우급 FABG-52"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant44",
+    [
+     "FABG-53,하이오우 53"
+    ],
+    "하이오우급 FABG-53,하이오우급 FABG-53"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant45",
+    [
+     "FABG-54,하이오우 54"
+    ],
+    "하이오우급 FABG-54,하이오우급 FABG-54"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant46",
+    [
+     "FABG-55,하이오우 55"
+    ],
+    "하이오우급 FABG-55,하이오우급 FABG-55"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant47",
+    [
+     "FABG-56,하이오우 56"
+    ],
+    "하이오우급 FABG-56,하이오우급 FABG-56"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant48",
+    [
+     "FABG-57,하이오우 57"
+    ],
+    "하이오우급 FABG-57,하이오우급 FABG-57"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant49",
+    [
+     "FABG-58,하이오우 58"
+    ],
+    "하이오우급 FABG-58,하이오우급 FABG-58"
+   ],
+   [
+    "roc_ptg_haiou",
+    "Variant50",
+    [
+     "FABG-59,하이오우 59"
+    ],
+    "하이오우급 FABG-59,하이오우급 FABG-59"
+   ],
+   [
+    "roc_ptg_haiou",
+    "NatoDefault",
+    [
+     "하이오우급 미사일정,하이오우급"
+    ],
+    "하이오우급 미사일정,하이오우급"
+   ]
+  ],
+  "language_ko/unit_class_names.ini": [
+   [
+    "DisplayClassNames",
+    "sov_polnocny_c",
+    [],
+    "폴노츠니-C급 중형 상륙함 (프로젝트 773)"
+   ],
+   [
+    "DisplayClassNames",
+    "HaiOu_ptg",
+    [
+     "하이오우급 미사일정"
+    ],
+    "하이오우급 미사일정"
+   ],
+   [
+    "DisplayClassNames",
+    "roc_ptg_haiou",
+    [],
+    "하이오우급 미사일정"
+   ]
+  ],
+  "language_en/unit_class_names.ini": [
+   [
+    "DisplayClassNames",
+    "sov_polnocny_c",
+    [],
+    "Project 773 Polnocny-C medium landing ship (폴노츠니-C급)"
+   ],
+   [
+    "DisplayClassNames",
+    "HaiOu_ptg",
+    [
+     "HaiOu-Class FABG"
+    ],
+    "HaiOu-Class FABG"
+   ],
+   [
+    "DisplayClassNames",
+    "roc_ptg_haiou",
+    [],
+    "Hai Ou-class missile boat (하이오우급)"
+   ]
+  ]
+ }
+}
