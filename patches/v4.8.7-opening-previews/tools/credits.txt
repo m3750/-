@@ -1,0 +1,54 @@
+DCM90s 4.8.7 미리보기 사진 출처
+
+게임과 기존 모드 이미지의 제작자 표기는 각 원본 모드에서 확인할 수 있습니다.
+아래 공개 자료는 원본 비율로 축소해 PNG로 변환했습니다. 각 사진에는 아래에 표기한 라이선스가 적용됩니다.
+
+aliaca — Alexandru.rosu
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Airbus_Survey_Copter_Aliaca_on_display_at_ILA_Berlin_2022.jpg
+PNG SHA-256 ec4b4dc6a599e0adbeae66a4e99a4a110734daefa7298210a390918ba8400876
+
+s100 — Stahlkocher
+CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Schiebel_CAMCOPTER_S-100.jpg
+PNG SHA-256 1c3d74243fa82162b8c042e5f5e1a20e2f3352c8791f62c5926191835b01e6c3
+
+no_f16 — GerardvdSchaaf
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+https://commons.wikimedia.org/wiki/File:Royal_Norwegian_Air_Force_%28667%29_F-16A_Block_20_MLU.jpg
+PNG SHA-256 1514007708849411ce244bb99d06f839228bacb75aa605e184981e394fc0c560
+
+rc135 — Armand Gibbons, U.S. Air Force
+Public domain (U.S. Government)
+https://commons.wikimedia.org/wiki/File:RC-135_clip_art.jpg
+PNG SHA-256 faf05608491ba61f1de28253374cf6c1441929bcd5d9ca3f436aa475fbbf373e
+
+leaf — U.S. Department of Defense
+Public domain (U.S. Government)
+https://commons.wikimedia.org/wiki/File:RFA_Bayleaf_%28A109%29_underway_in_1983.JPEG
+PNG SHA-256 c56e2b2fabd99bb1b091311dd78d6a2579186cfe9da2be59b4e16991179fc7fc
+
+aw159 — U.S. Navy
+Public domain (U.S. Government)
+https://commons.wikimedia.org/wiki/File:Royal_Navy_AgustaWestland_AW159_Wildcat_HMA2_lands_aboard_USS_Gerald_R._Ford_%28CVN-78%29_in_the_Adriatic_Sea%2C_26_July_2023_%28230726-N-JJ744-1002%29.JPG
+PNG SHA-256 dae9b48a1d1519ba03b3187b8cf0f9543984c102efa3e963f67b405ef1f06aca
+
+wessex — RuthAS
+CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+https://commons.wikimedia.org/wiki/File:Westland_Wessex_HAS.1_XS868_YVTN_09.07.66_edited-2.jpg
+PNG SHA-256 e328dea73fcb2640c8cc478485c5ea21e4255f3d5efc01ab9aa74d52f108a4c2
+
+sh2f — U.S. Navy
+Public domain (U.S. Government)
+https://commons.wikimedia.org/wiki/File:Kaman_SH-2F_Seasprite_of_HSL-30_in_flight_in_January_1986.jpg
+PNG SHA-256 9218d7bff6c2ab834cfe4e0636212e3818d59e2b3b28c62d2502560cb728539c
+
+us_p3c — U.S. Navy
+Public domain (U.S. Government)
+https://commons.wikimedia.org/wiki/File:P-3C_VP-44_in_flight_over_New_England_1980s.JPEG
+PNG SHA-256 e26f4e1084e28622f5ad674e69fcffb34f54bb40d1ed5e70edff7325d0f54ea0
+
+it_av8 — U.S. Navy
+Public domain (U.S. Government)
+https://commons.wikimedia.org/wiki/File:Italian_AV-8B_Harrier_in_flight_1994.jpeg
+PNG SHA-256 6b30eb49cb742bfecb8c8e1023c5c780962871962d8216db2258a0f8838f35e8

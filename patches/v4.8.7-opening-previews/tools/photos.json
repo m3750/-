@@ -1,0 +1,72 @@
+{
+  "aliaca": {
+    "hash": "ec4b4dc6a599e0adbeae66a4e99a4a110734daefa7298210a390918ba8400876",
+    "credit": "Alexandru.rosu",
+    "license": "CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Airbus_Survey_Copter_Aliaca_on_display_at_ILA_Berlin_2022.jpg",
+    "changes": "Scaled to fit; converted to PNG."
+  },
+  "s100": {
+    "hash": "1c3d74243fa82162b8c042e5f5e1a20e2f3352c8791f62c5926191835b01e6c3",
+    "credit": "Stahlkocher",
+    "license": "CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Schiebel_CAMCOPTER_S-100.jpg",
+    "changes": "Scaled to fit; converted to PNG."
+  },
+  "no_f16": {
+    "hash": "1514007708849411ce244bb99d06f839228bacb75aa605e184981e394fc0c560",
+    "credit": "GerardvdSchaaf",
+    "license": "CC BY 2.0 https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Norwegian_Air_Force_%28667%29_F-16A_Block_20_MLU.jpg",
+    "changes": "Scaled to fit; converted to PNG."
+  },
+  "rc135": {
+    "hash": "faf05608491ba61f1de28253374cf6c1441929bcd5d9ca3f436aa475fbbf373e",
+    "credit": "Armand Gibbons, U.S. Air Force",
+    "license": "Public domain (U.S. Government)",
+    "page": "https://commons.wikimedia.org/wiki/File:RC-135_clip_art.jpg",
+    "changes": "Scaled to fit; converted to PNG."
+  },
+  "leaf": {
+    "hash": "c56e2b2fabd99bb1b091311dd78d6a2579186cfe9da2be59b4e16991179fc7fc",
+    "credit": "U.S. Department of Defense",
+    "license": "Public domain (U.S. Government)",
+    "page": "https://commons.wikimedia.org/wiki/File:RFA_Bayleaf_%28A109%29_underway_in_1983.JPEG",
+    "changes": "Scaled to fit; converted to PNG."
+  },
+  "aw159": {
+    "hash": "dae9b48a1d1519ba03b3187b8cf0f9543984c102efa3e963f67b405ef1f06aca",
+    "credit": "U.S. Navy",
+    "license": "Public domain (U.S. Government)",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Navy_AgustaWestland_AW159_Wildcat_HMA2_lands_aboard_USS_Gerald_R._Ford_%28CVN-78%29_in_the_Adriatic_Sea%2C_26_July_2023_%28230726-N-JJ744-1002%29.JPG",
+    "changes": "Scaled to fit; converted to PNG."
+  },
+  "wessex": {
+    "hash": "e328dea73fcb2640c8cc478485c5ea21e4255f3d5efc01ab9aa74d52f108a4c2",
+    "credit": "RuthAS",
+    "license": "CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Westland_Wessex_HAS.1_XS868_YVTN_09.07.66_edited-2.jpg",
+    "changes": "Scaled to fit; converted to PNG."
+  },
+  "sh2f": {
+    "hash": "9218d7bff6c2ab834cfe4e0636212e3818d59e2b3b28c62d2502560cb728539c",
+    "credit": "U.S. Navy",
+    "license": "Public domain (U.S. Government)",
+    "page": "https://commons.wikimedia.org/wiki/File:Kaman_SH-2F_Seasprite_of_HSL-30_in_flight_in_January_1986.jpg",
+    "changes": "Scaled to fit; converted to PNG."
+  },
+  "us_p3c": {
+    "hash": "e26f4e1084e28622f5ad674e69fcffb34f54bb40d1ed5e70edff7325d0f54ea0",
+    "credit": "U.S. Navy",
+    "license": "Public domain (U.S. Government)",
+    "page": "https://commons.wikimedia.org/wiki/File:P-3C_VP-44_in_flight_over_New_England_1980s.JPEG",
+    "changes": "Scaled to fit; converted to PNG."
+  },
+  "it_av8": {
+    "hash": "6b30eb49cb742bfecb8c8e1023c5c780962871962d8216db2258a0f8838f35e8",
+    "credit": "U.S. Navy",
+    "license": "Public domain (U.S. Government)",
+    "page": "https://commons.wikimedia.org/wiki/File:Italian_AV-8B_Harrier_in_flight_1994.jpeg",
+    "changes": "Scaled to fit; converted to PNG."
+  }
+}

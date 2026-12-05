@@ -1,0 +1,17 @@
+{
+  "zip_name": "DCM90s_4.8.7_Opening_Previews_KO.zip",
+  "bytes": 142907719,
+  "sha256": "d4d3328299c5dfdc4c33f81c64305d7d5d25cd0ba75a89a71ffd9b1406bb545d",
+  "verified_host_deltas": 20,
+  "input_assertions": 1080,
+  "modern_backend_hosts": 20,
+  "reported_preview_cases": 17,
+  "related_variants": 5,
+  "preview_images": 1047,
+  "test_inventory_ids": 3274,
+  "test_inventory_without_player_images_unresolved": 816,
+  "in_game_windows_test": false,
+  "test_inventory_without_player_images_resolved": 2458,
+  "check_after_apply_pending_files": 0,
+  "roundtrip_restored_files": 2460
+}
