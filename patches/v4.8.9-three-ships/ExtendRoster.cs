@@ -18,7 +18,9 @@ internal static class ExtendRoster {
         }
     }
     static void Apply(string input, string output, string table) {
-        var rows = File.ReadAllLines(table).Select(line => line.Split('\t')).ToArray();
+        // Use the char[] overload on .NET Framework and retain empty roster columns.
+        var delimiter = new[] { '\t' };
+        var rows = File.ReadAllLines(table).Select(line => line.Split(delimiter, StringSplitOptions.None)).ToArray();
         if (rows.Length != 3 || rows.Any(row => row.Length != 9) ||
             !rows.Select(row => row[0]).OrderBy(k => k).SequenceEqual(Keys.OrderBy(k => k)))
             throw new InvalidDataException("Invalid add-on table.");

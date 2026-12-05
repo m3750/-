@@ -14,8 +14,9 @@ class CheckRoster {
         var index = t.GetMethod("Load",All).Invoke(null,new object[]{root});
         var entries = (IDictionary)index.GetType().GetField("Nations",All).GetValue(index);
         var soviet = ((IEnumerable)entries["Soviet"]).Cast<object>().ToArray();
+        var delimiter = new[] { '\t' };
         foreach (var row in File.ReadAllLines(args[1])) {
-            var w = row.Split('\t');
+            var w = row.Split(delimiter, StringSplitOptions.None);
             var x = soviet.Single(v=>(string)v.GetType().GetField("Unit",All).GetValue(v)==w[0]);
             var it = x.GetType();
             var cap = (int)it.GetField("Cap",All).GetValue(x);

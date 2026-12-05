@@ -1,6 +1,7 @@
 """Exercise the distributed installer using a DCM host, an unmodified roster and original locale files."""
 import argparse
 import hashlib
+import os
 import json
 from pathlib import Path
 import re
@@ -68,7 +69,10 @@ def validate(kit, host, registry_archive, locale_root, probe=None):
                 assert len(re.findall(r'^\[Variant\d+\]',text,re.M)) == int(re.search(r'NumberOfVariants=(\d+)',text)[1])
         if probe:
             import subprocess
-            subprocess.run(['mono',str(probe),str(root),str(kit/'tools/wide.tsv')],check=True)
+            command = [str(probe.resolve()), str(root), str(kit/'tools/wide.tsv')]
+            if os.name != 'nt':
+                command.insert(0,'mono')
+            subprocess.run(command,check=True)
         # Preserve later user edits even when undo is requested.
         rel='vessels/wp_bpk_azov.ini'
         original=(root/rel).read_bytes()
