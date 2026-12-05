@@ -1,0 +1,55 @@
+swe_rb04c	Rb 04C,로보트 04C,대함미사일,A 32A 란센의 대함 무장이다.
+swe_rb04d	Rb 04D,로보트 04D,대함미사일,란센에 탑재되는 Rb 04 계열의 후기형이다.
+swe_ls_rb04c_rack	Rb 04C,로보트 04C,대함미사일,란센용 장착대에 탑재한 Rb 04C다.
+swe_ls_rb04d_rack	Rb 04D,로보트 04D,대함미사일,란센용 장착대에 탑재한 Rb 04D다.
+swe_sb47	sb m/47,50kg 항공폭탄 m/47,폭탄,란센의 경폭장에 쓰인다.
+swe_sb61	sb m/61,120kg 항공폭탄 m/61,폭탄,란센의 폭장 선택지 중 하나다.
+swe_ls_pod_adrian	아드리안,아드리안 전파방해 포드,전자전,란센 전자전형의 임무 장비다.
+swe_ls_pod_mera	MERA,MERA 전파방해 포드,전자전,J 32E의 전자전 구성에서 선택한다.
+swe_ls_pod_petrus	페트루스,페트루스 전파방해 포드,전자전,J 32E의 공중 전파방해 구성에 들어간다.
+swe_ls_pod_box3	박스 3,박스 3 채프 살포기,채프,J 32E용 채프 장비다.
+swe_ls_cal_30mm_m55	30mm akan m/55,30mm 기관포탄,기관포탄,란센 요격형에 쓰이는 기관포탄이다.
+swe_cal_30mm_m55	30mm akan m/55,30mm ADEN 기관포탄,기관포탄,드라켄에 쓰이는 기관포탄이다.
+swe_rb27	Rb 27,Rb 27 팰컨,공대공미사일,드라켄의 팰컨 계열 공대공 무장이다.
+swe_rb28	Rb 28,Rb 28 팰컨,공대공미사일,드라켄의 적외선 유도 팰컨 계열 무장이다.
+pol_mi2urn_tank_l	238L 외부 연료 탱크 (좌)
+pol_mi2urn_tank_r	238L 외부 연료 탱크 (우)
+sov_il102_s13	S-13,,항공 로켓,Il-102의 로켓 포드에 탑재한다.
+sov_il102_fab250	OFAB-250-270,,폭탄,Il-102에 탑재되는 항공폭탄이다.
+sov_il28_45-36nu	45-36NU 항공어뢰,45-36NU,어뢰,Il-28T용 항공어뢰다.
+sov_m4_45-36nu	45-36NU 항공어뢰,45-36NU,어뢰,M-4의 가상 대함 무장 구성에 들어간다.
+sov_m4_cal_23mm	23mm AM-23,23mm,기관포탄,M-4 방어 포탑의 기관포탄이다.
+sov_m4_am23	AM-23 기관포|M-4의 꼬리와 동체 상·하부 포탑에 쓰이는 23mm 쌍열 기관포다.
+sov_mi24d_127	12.7mm 기관총탄
+sov_mi24d_9m17p	9M17P,스코르피온,대지미사일,Mi-24D의 대전차 무장이다.
+sov_mi8tv_9m17p	9M17P,스코르피온,대지미사일,Mi-8TV의 대전차 무장이다.
+sov_mi24d_s5	S-5M,,항공 로켓,Mi-24D의 로켓 포드에 탑재한다.
+sov_mi8tv_s5	S-5M,,항공 로켓,Mi-8TV의 로켓 포드에 탑재한다.
+sov_yak28pp_ub16_chaff	UB-16-57UM (S-5P),S-5P 채프 로켓 포드,채프,게임에서는 Yak-28PP의 채프 살포기로 작동한다.
+sov_yak28pp_ew_chaff	전자전 (채프 포드)
+sov_yak28pp_ew_sam	전자전 (부케트 단독 · 방공 및 전투기 레이더)
+sov_yak28pp_ew_ewr	전자전 (파솔-1 단독 · 조기경보 레이더)
+ASWBomb_2	대잠 폭뢰 (2발씩 두 묶음)
+ASWBomb_8	대잠 폭뢰 (8발 일괄)
+ASWBombBay	대잠 폭뢰 (동체 폭탄창)
+ASWBombBay_4	대잠 폭뢰 (동체 폭탄창 4발 일괄)
+ASWBombWing	대잠 폭뢰 (날개 장착)
+san_umkhonto_ir	움콘토-IR 블록 II,,함대공미사일,발러급 기본형의 전방 수직발사대에 탑재한다.
+san_umkhonto_r	움콘토-R,,함대공미사일,발러급 파생형의 레이더 유도 방공 무장이다.
+san_umkhonto_ir_b3er	[IF] 움콘토-IR 블록 3 ER,,함대공미사일,모드에서 설정한 움콘토-IR의 가상 연장사거리형이다.
+san_mm40_b2	MM40 블록 2,엑조세,대함미사일,발러급에 탑재되는 함대함 무장이다.
+san_dm2a4	DM2A4 제헤히트,,어뢰,남아공 팩에서 사용하는 533mm 중어뢰다.
+san_cal_30mm_mpds	30mm MPDS,,근접방어용 분리철갑탄,골키퍼 근접방어체계의 탄약이다.
+san_vulcano_ber	127mm 불카노 BER,,사거리 연장 포탄,발러급 개량형의 127mm 함포에서 사용하는 무유도탄이다.
+san_vulcano_glr	127mm 불카노 GLR,,장거리 유도 포탄,발러급 개량형의 127mm 함포에서 사용하는 유도탄이다.
+san_valour_mrr3d	MRR-3D 레이더|게임에서는 기본 996형 대공 레이더의 성능을 사용한다.
+san_valour_navigation	항해 레이더|항해와 해상 수색용 기본 장비를 사용한다.
+san_valour_gun_fcs	함포 사격통제장치|게임에서는 기본 Mk 92 계열 장비를 사용한다.
+san_valour_sam_fcs	함대공미사일 사격통제장치|모드에서 움콘토 계열과 연결한 장비다.
+san_valour_optics	광학 감시장비|기본 게임의 고급 광학 장비를 사용한다.
+SAN_Umkhonto_VLS	움콘토 수직발사대|발러급 계열의 움콘토 함대공미사일용 발사대다.
+SAN_20mm_RWS	20mm 원격 무장대|원격 조작식 20mm 기관포다.
+san_valour_esm	사브 애비트로닉스 전자지원장비|게임에서는 기본 AN/SLQ-32 계열 장비를 바탕으로 구현했다.
+san_valour_ecm	사브 애비트로닉스 전파방해장비|발러급의 방어용 전자전 장비다.
+SAN_Grintek_RDS	그린텍 기만탄 발사기|발러급에서 채프를 발사하는 장비다.
+South_Africa_1994	남아프리카공화국 (1994년 이후)
