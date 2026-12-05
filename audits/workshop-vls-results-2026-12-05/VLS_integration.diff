@@ -1,0 +1,481 @@
+--- a/3403905257/vessels/usn_bb_iowa_(vls).ini
++++ b/3403905257/vessels/usn_bb_iowa_(vls).ini
+@@ -910,3 +910,3 @@
+ ContainerGrid2_VentPattern=VLS_Rs_{module}_Vent
+-ContainerGrid2_FirstModule=4
++ContainerGrid2_FirstModule=5
+ ContainerGrid2_Modules=4
+@@ -1090,4 +1090,4 @@
+ Container33_Rotation=-90,0,0
+-Container33_Hatch1=VLS_Rs_4_1
+-Container33_Vent=VLS_Rs_4_Vent
++Container33_Hatch1=VLS_Rs_5_1
++Container33_Vent=VLS_Rs_5_Vent
+ Container34=Dummy
+@@ -1095,4 +1095,4 @@
+ Container34_Rotation=-90,0,0
+-Container34_Hatch1=VLS_Rs_4_2
+-Container34_Vent=VLS_Rs_4_Vent
++Container34_Hatch1=VLS_Rs_5_2
++Container34_Vent=VLS_Rs_5_Vent
+ Container35=Dummy
+@@ -1100,4 +1100,4 @@
+ Container35_Rotation=-90,0,0
+-Container35_Hatch1=VLS_Rs_4_3
+-Container35_Vent=VLS_Rs_4_Vent
++Container35_Hatch1=VLS_Rs_5_3
++Container35_Vent=VLS_Rs_5_Vent
+ Container36=Dummy
+@@ -1105,4 +1105,4 @@
+ Container36_Rotation=-90,0,0
+-Container36_Hatch1=VLS_Rs_4_4
+-Container36_Vent=VLS_Rs_4_Vent
++Container36_Hatch1=VLS_Rs_5_4
++Container36_Vent=VLS_Rs_5_Vent
+ Container37=Dummy
+@@ -1110,4 +1110,4 @@
+ Container37_Rotation=-90,0,0
+-Container37_Hatch1=VLS_Rs_4_5
+-Container37_Vent=VLS_Rs_4_Vent
++Container37_Hatch1=VLS_Rs_5_5
++Container37_Vent=VLS_Rs_5_Vent
+ Container38=Dummy
+@@ -1115,4 +1115,4 @@
+ Container38_Rotation=-90,0,0
+-Container38_Hatch1=VLS_Rs_4_6
+-Container38_Vent=VLS_Rs_4_Vent
++Container38_Hatch1=VLS_Rs_5_6
++Container38_Vent=VLS_Rs_5_Vent
+ Container39=Dummy
+@@ -1120,4 +1120,4 @@
+ Container39_Rotation=-90,0,0
+-Container39_Hatch1=VLS_Rs_4_7
+-Container39_Vent=VLS_Rs_4_Vent
++Container39_Hatch1=VLS_Rs_5_7
++Container39_Vent=VLS_Rs_5_Vent
+ Container40=Dummy
+@@ -1125,4 +1125,4 @@
+ Container40_Rotation=-90,0,0
+-Container40_Hatch1=VLS_Rs_4_8
+-Container40_Vent=VLS_Rs_4_Vent
++Container40_Hatch1=VLS_Rs_5_8
++Container40_Vent=VLS_Rs_5_Vent
+ Container41=Dummy
+@@ -1130,4 +1130,4 @@
+ Container41_Rotation=-90,0,0
+-Container41_Hatch1=VLS_Rs_5_1
+-Container41_Vent=VLS_Rs_5_Vent
++Container41_Hatch1=VLS_Rs_6_1
++Container41_Vent=VLS_Rs_6_Vent
+ Container42=Dummy
+@@ -1135,4 +1135,4 @@
+ Container42_Rotation=-90,0,0
+-Container42_Hatch1=VLS_Rs_5_2
+-Container42_Vent=VLS_Rs_5_Vent
++Container42_Hatch1=VLS_Rs_6_2
++Container42_Vent=VLS_Rs_6_Vent
+ Container43=Dummy
+@@ -1140,4 +1140,4 @@
+ Container43_Rotation=-90,0,0
+-Container43_Hatch1=VLS_Rs_5_3
+-Container43_Vent=VLS_Rs_5_Vent
++Container43_Hatch1=VLS_Rs_6_3
++Container43_Vent=VLS_Rs_6_Vent
+ Container44=Dummy
+@@ -1145,4 +1145,4 @@
+ Container44_Rotation=-90,0,0
+-Container44_Hatch1=VLS_Rs_5_4
+-Container44_Vent=VLS_Rs_5_Vent
++Container44_Hatch1=VLS_Rs_6_4
++Container44_Vent=VLS_Rs_6_Vent
+ Container45=Dummy
+@@ -1150,4 +1150,4 @@
+ Container45_Rotation=-90,0,0
+-Container45_Hatch1=VLS_Rs_5_5
+-Container45_Vent=VLS_Rs_5_Vent
++Container45_Hatch1=VLS_Rs_6_5
++Container45_Vent=VLS_Rs_6_Vent
+ Container46=Dummy
+@@ -1155,4 +1155,4 @@
+ Container46_Rotation=-90,0,0
+-Container46_Hatch1=VLS_Rs_5_6
+-Container46_Vent=VLS_Rs_5_Vent
++Container46_Hatch1=VLS_Rs_6_6
++Container46_Vent=VLS_Rs_6_Vent
+ Container47=Dummy
+@@ -1160,4 +1160,4 @@
+ Container47_Rotation=-90,0,0
+-Container47_Hatch1=VLS_Rs_5_7
+-Container47_Vent=VLS_Rs_5_Vent
++Container47_Hatch1=VLS_Rs_6_7
++Container47_Vent=VLS_Rs_6_Vent
+ Container48=Dummy
+@@ -1165,4 +1165,4 @@
+ Container48_Rotation=-90,0,0
+-Container48_Hatch1=VLS_Rs_5_8
+-Container48_Vent=VLS_Rs_5_Vent
++Container48_Hatch1=VLS_Rs_6_8
++Container48_Vent=VLS_Rs_6_Vent
+ Container49=Dummy
+@@ -1170,4 +1170,4 @@
+ Container49_Rotation=-90,0,0
+-Container49_Hatch1=VLS_Rs_6_1
+-Container49_Vent=VLS_Rs_6_Vent
++Container49_Hatch1=VLS_Rs_7_1
++Container49_Vent=VLS_Rs_7_Vent
+ Container50=Dummy
+@@ -1175,4 +1175,4 @@
+ Container50_Rotation=-90,0,0
+-Container50_Hatch1=VLS_Rs_6_2
+-Container50_Vent=VLS_Rs_6_Vent
++Container50_Hatch1=VLS_Rs_7_2
++Container50_Vent=VLS_Rs_7_Vent
+ Container51=Dummy
+@@ -1180,4 +1180,4 @@
+ Container51_Rotation=-90,0,0
+-Container51_Hatch1=VLS_Rs_6_3
+-Container51_Vent=VLS_Rs_6_Vent
++Container51_Hatch1=VLS_Rs_7_3
++Container51_Vent=VLS_Rs_7_Vent
+ Container52=Dummy
+@@ -1185,4 +1185,4 @@
+ Container52_Rotation=-90,0,0
+-Container52_Hatch1=VLS_Rs_6_4
+-Container52_Vent=VLS_Rs_6_Vent
++Container52_Hatch1=VLS_Rs_7_4
++Container52_Vent=VLS_Rs_7_Vent
+ Container53=Dummy
+@@ -1190,4 +1190,4 @@
+ Container53_Rotation=-90,0,0
+-Container53_Hatch1=VLS_Rs_6_5
+-Container53_Vent=VLS_Rs_6_Vent
++Container53_Hatch1=VLS_Rs_7_5
++Container53_Vent=VLS_Rs_7_Vent
+ Container54=Dummy
+@@ -1195,4 +1195,4 @@
+ Container54_Rotation=-90,0,0
+-Container54_Hatch1=VLS_Rs_6_6
+-Container54_Vent=VLS_Rs_6_Vent
++Container54_Hatch1=VLS_Rs_7_6
++Container54_Vent=VLS_Rs_7_Vent
+ Container55=Dummy
+@@ -1200,4 +1200,4 @@
+ Container55_Rotation=-90,0,0
+-Container55_Hatch1=VLS_Rs_6_7
+-Container55_Vent=VLS_Rs_6_Vent
++Container55_Hatch1=VLS_Rs_7_7
++Container55_Vent=VLS_Rs_7_Vent
+ Container56=Dummy
+@@ -1205,4 +1205,4 @@
+ Container56_Rotation=-90,0,0
+-Container56_Hatch1=VLS_Rs_6_8
+-Container56_Vent=VLS_Rs_6_Vent
++Container56_Hatch1=VLS_Rs_7_8
++Container56_Vent=VLS_Rs_7_Vent
+ Container57=Dummy
+@@ -1210,4 +1210,4 @@
+ Container57_Rotation=-90,0,0
+-Container57_Hatch1=VLS_Rs_7_1
+-Container57_Vent=VLS_Rs_7_Vent
++Container57_Hatch1=VLS_Rs_8_1
++Container57_Vent=VLS_Rs_8_Vent
+ Container58=Dummy
+@@ -1215,4 +1215,4 @@
+ Container58_Rotation=-90,0,0
+-Container58_Hatch1=VLS_Rs_7_2
+-Container58_Vent=VLS_Rs_7_Vent
++Container58_Hatch1=VLS_Rs_8_2
++Container58_Vent=VLS_Rs_8_Vent
+ Container59=Dummy
+@@ -1220,4 +1220,4 @@
+ Container59_Rotation=-90,0,0
+-Container59_Hatch1=VLS_Rs_7_3
+-Container59_Vent=VLS_Rs_7_Vent
++Container59_Hatch1=VLS_Rs_8_3
++Container59_Vent=VLS_Rs_8_Vent
+ Container60=Dummy
+@@ -1225,4 +1225,4 @@
+ Container60_Rotation=-90,0,0
+-Container60_Hatch1=VLS_Rs_7_4
+-Container60_Vent=VLS_Rs_7_Vent
++Container60_Hatch1=VLS_Rs_8_4
++Container60_Vent=VLS_Rs_8_Vent
+ Container61=Dummy
+@@ -1230,4 +1230,4 @@
+ Container61_Rotation=-90,0,0
+-Container61_Hatch1=VLS_Rs_7_5
+-Container61_Vent=VLS_Rs_7_Vent
++Container61_Hatch1=VLS_Rs_8_5
++Container61_Vent=VLS_Rs_8_Vent
+ Container62=Dummy
+@@ -1235,4 +1235,4 @@
+ Container62_Rotation=-90,0,0
+-Container62_Hatch1=VLS_Rs_7_6
+-Container62_Vent=VLS_Rs_7_Vent
++Container62_Hatch1=VLS_Rs_8_6
++Container62_Vent=VLS_Rs_8_Vent
+ Container63=Dummy
+@@ -1240,4 +1240,4 @@
+ Container63_Rotation=-90,0,0
+-Container63_Hatch1=VLS_Rs_7_7
+-Container63_Vent=VLS_Rs_7_Vent
++Container63_Hatch1=VLS_Rs_8_7
++Container63_Vent=VLS_Rs_8_Vent
+ Container64=Dummy
+@@ -1245,4 +1245,4 @@
+ Container64_Rotation=-90,0,0
+-Container64_Hatch1=VLS_Rs_7_8
+-Container64_Vent=VLS_Rs_7_Vent
++Container64_Hatch1=VLS_Rs_8_8
++Container64_Vent=VLS_Rs_8_Vent
+ [WeaponSystem4]  #MK41VLS
+@@ -1279,3 +1279,3 @@
+ ContainerGrid2_VentPattern=VLS_Rp_{module}_Vent
+-ContainerGrid2_FirstModule=4
++ContainerGrid2_FirstModule=5
+ ContainerGrid2_Modules=4
+@@ -1459,4 +1459,4 @@
+ Container33_Rotation=-90,0,0
+-Container33_Hatch1=VLS_Rp_4_1
+-Container33_Vent=VLS_Rp_4_Vent
++Container33_Hatch1=VLS_Rp_5_1
++Container33_Vent=VLS_Rp_5_Vent
+ Container34=Dummy
+@@ -1464,4 +1464,4 @@
+ Container34_Rotation=-90,0,0
+-Container34_Hatch1=VLS_Rp_4_2
+-Container34_Vent=VLS_Rp_4_Vent
++Container34_Hatch1=VLS_Rp_5_2
++Container34_Vent=VLS_Rp_5_Vent
+ Container35=Dummy
+@@ -1469,4 +1469,4 @@
+ Container35_Rotation=-90,0,0
+-Container35_Hatch1=VLS_Rp_4_3
+-Container35_Vent=VLS_Rp_4_Vent
++Container35_Hatch1=VLS_Rp_5_3
++Container35_Vent=VLS_Rp_5_Vent
+ Container36=Dummy
+@@ -1474,4 +1474,4 @@
+ Container36_Rotation=-90,0,0
+-Container36_Hatch1=VLS_Rp_4_4
+-Container36_Vent=VLS_Rp_4_Vent
++Container36_Hatch1=VLS_Rp_5_4
++Container36_Vent=VLS_Rp_5_Vent
+ Container37=Dummy
+@@ -1479,4 +1479,4 @@
+ Container37_Rotation=-90,0,0
+-Container37_Hatch1=VLS_Rp_4_5
+-Container37_Vent=VLS_Rp_4_Vent
++Container37_Hatch1=VLS_Rp_5_5
++Container37_Vent=VLS_Rp_5_Vent
+ Container38=Dummy
+@@ -1484,4 +1484,4 @@
+ Container38_Rotation=-90,0,0
+-Container38_Hatch1=VLS_Rp_4_6
+-Container38_Vent=VLS_Rp_4_Vent
++Container38_Hatch1=VLS_Rp_5_6
++Container38_Vent=VLS_Rp_5_Vent
+ Container39=Dummy
+@@ -1489,4 +1489,4 @@
+ Container39_Rotation=-90,0,0
+-Container39_Hatch1=VLS_Rp_4_7
+-Container39_Vent=VLS_Rp_4_Vent
++Container39_Hatch1=VLS_Rp_5_7
++Container39_Vent=VLS_Rp_5_Vent
+ Container40=Dummy
+@@ -1494,4 +1494,4 @@
+ Container40_Rotation=-90,0,0
+-Container40_Hatch1=VLS_Rp_4_8
+-Container40_Vent=VLS_Rp_4_Vent
++Container40_Hatch1=VLS_Rp_5_8
++Container40_Vent=VLS_Rp_5_Vent
+ Container41=Dummy
+@@ -1499,4 +1499,4 @@
+ Container41_Rotation=-90,0,0
+-Container41_Hatch1=VLS_Rp_5_1
+-Container41_Vent=VLS_Rp_5_Vent
++Container41_Hatch1=VLS_Rp_6_1
++Container41_Vent=VLS_Rp_6_Vent
+ Container42=Dummy
+@@ -1504,4 +1504,4 @@
+ Container42_Rotation=-90,0,0
+-Container42_Hatch1=VLS_Rp_5_2
+-Container42_Vent=VLS_Rp_5_Vent
++Container42_Hatch1=VLS_Rp_6_2
++Container42_Vent=VLS_Rp_6_Vent
+ Container43=Dummy
+@@ -1509,4 +1509,4 @@
+ Container43_Rotation=-90,0,0
+-Container43_Hatch1=VLS_Rp_5_3
+-Container43_Vent=VLS_Rp_5_Vent
++Container43_Hatch1=VLS_Rp_6_3
++Container43_Vent=VLS_Rp_6_Vent
+ Container44=Dummy
+@@ -1514,4 +1514,4 @@
+ Container44_Rotation=-90,0,0
+-Container44_Hatch1=VLS_Rp_5_4
+-Container44_Vent=VLS_Rp_5_Vent
++Container44_Hatch1=VLS_Rp_6_4
++Container44_Vent=VLS_Rp_6_Vent
+ Container45=Dummy
+@@ -1519,4 +1519,4 @@
+ Container45_Rotation=-90,0,0
+-Container45_Hatch1=VLS_Rp_5_5
+-Container45_Vent=VLS_Rp_5_Vent
++Container45_Hatch1=VLS_Rp_6_5
++Container45_Vent=VLS_Rp_6_Vent
+ Container46=Dummy
+@@ -1524,4 +1524,4 @@
+ Container46_Rotation=-90,0,0
+-Container46_Hatch1=VLS_Rp_5_6
+-Container46_Vent=VLS_Rp_5_Vent
++Container46_Hatch1=VLS_Rp_6_6
++Container46_Vent=VLS_Rp_6_Vent
+ Container47=Dummy
+@@ -1529,4 +1529,4 @@
+ Container47_Rotation=-90,0,0
+-Container47_Hatch1=VLS_Rp_5_7
+-Container47_Vent=VLS_Rp_5_Vent
++Container47_Hatch1=VLS_Rp_6_7
++Container47_Vent=VLS_Rp_6_Vent
+ Container48=Dummy
+@@ -1534,4 +1534,4 @@
+ Container48_Rotation=-90,0,0
+-Container48_Hatch1=VLS_Rp_5_8
+-Container48_Vent=VLS_Rp_5_Vent
++Container48_Hatch1=VLS_Rp_6_8
++Container48_Vent=VLS_Rp_6_Vent
+ Container49=Dummy
+@@ -1539,4 +1539,4 @@
+ Container49_Rotation=-90,0,0
+-Container49_Hatch1=VLS_Rp_6_1
+-Container49_Vent=VLS_Rp_6_Vent
++Container49_Hatch1=VLS_Rp_7_1
++Container49_Vent=VLS_Rp_7_Vent
+ Container50=Dummy
+@@ -1544,4 +1544,4 @@
+ Container50_Rotation=-90,0,0
+-Container50_Hatch1=VLS_Rp_6_2
+-Container50_Vent=VLS_Rp_6_Vent
++Container50_Hatch1=VLS_Rp_7_2
++Container50_Vent=VLS_Rp_7_Vent
+ Container51=Dummy
+@@ -1549,4 +1549,4 @@
+ Container51_Rotation=-90,0,0
+-Container51_Hatch1=VLS_Rp_6_3
+-Container51_Vent=VLS_Rp_6_Vent
++Container51_Hatch1=VLS_Rp_7_3
++Container51_Vent=VLS_Rp_7_Vent
+ Container52=Dummy
+@@ -1554,4 +1554,4 @@
+ Container52_Rotation=-90,0,0
+-Container52_Hatch1=VLS_Rp_6_4
+-Container52_Vent=VLS_Rp_6_Vent
++Container52_Hatch1=VLS_Rp_7_4
++Container52_Vent=VLS_Rp_7_Vent
+ Container53=Dummy
+@@ -1559,4 +1559,4 @@
+ Container53_Rotation=-90,0,0
+-Container53_Hatch1=VLS_Rp_6_5
+-Container53_Vent=VLS_Rp_6_Vent
++Container53_Hatch1=VLS_Rp_7_5
++Container53_Vent=VLS_Rp_7_Vent
+ Container54=Dummy
+@@ -1564,4 +1564,4 @@
+ Container54_Rotation=-90,0,0
+-Container54_Hatch1=VLS_Rp_6_6
+-Container54_Vent=VLS_Rp_6_Vent
++Container54_Hatch1=VLS_Rp_7_6
++Container54_Vent=VLS_Rp_7_Vent
+ Container55=Dummy
+@@ -1569,4 +1569,4 @@
+ Container55_Rotation=-90,0,0
+-Container55_Hatch1=VLS_Rp_6_7
+-Container55_Vent=VLS_Rp_6_Vent
++Container55_Hatch1=VLS_Rp_7_7
++Container55_Vent=VLS_Rp_7_Vent
+ Container56=Dummy
+@@ -1574,4 +1574,4 @@
+ Container56_Rotation=-90,0,0
+-Container56_Hatch1=VLS_Rp_6_8
+-Container56_Vent=VLS_Rp_6_Vent
++Container56_Hatch1=VLS_Rp_7_8
++Container56_Vent=VLS_Rp_7_Vent
+ Container57=Dummy
+@@ -1579,4 +1579,4 @@
+ Container57_Rotation=-90,0,0
+-Container57_Hatch1=VLS_Rp_7_1
+-Container57_Vent=VLS_Rp_7_Vent
++Container57_Hatch1=VLS_Rp_8_1
++Container57_Vent=VLS_Rp_8_Vent
+ Container58=Dummy
+@@ -1584,4 +1584,4 @@
+ Container58_Rotation=-90,0,0
+-Container58_Hatch1=VLS_Rp_7_2
+-Container58_Vent=VLS_Rp_7_Vent
++Container58_Hatch1=VLS_Rp_8_2
++Container58_Vent=VLS_Rp_8_Vent
+ Container59=Dummy
+@@ -1589,4 +1589,4 @@
+ Container59_Rotation=-90,0,0
+-Container59_Hatch1=VLS_Rp_7_3
+-Container59_Vent=VLS_Rp_7_Vent
++Container59_Hatch1=VLS_Rp_8_3
++Container59_Vent=VLS_Rp_8_Vent
+ Container60=Dummy
+@@ -1594,4 +1594,4 @@
+ Container60_Rotation=-90,0,0
+-Container60_Hatch1=VLS_Rp_7_4
+-Container60_Vent=VLS_Rp_7_Vent
++Container60_Hatch1=VLS_Rp_8_4
++Container60_Vent=VLS_Rp_8_Vent
+ Container61=Dummy
+@@ -1599,4 +1599,4 @@
+ Container61_Rotation=-90,0,0
+-Container61_Hatch1=VLS_Rp_7_5
+-Container61_Vent=VLS_Rp_7_Vent
++Container61_Hatch1=VLS_Rp_8_5
++Container61_Vent=VLS_Rp_8_Vent
+ Container62=Dummy
+@@ -1604,4 +1604,4 @@
+ Container62_Rotation=-90,0,0
+-Container62_Hatch1=VLS_Rp_7_6
+-Container62_Vent=VLS_Rp_7_Vent
++Container62_Hatch1=VLS_Rp_8_6
++Container62_Vent=VLS_Rp_8_Vent
+ Container63=Dummy
+@@ -1609,4 +1609,4 @@
+ Container63_Rotation=-90,0,0
+-Container63_Hatch1=VLS_Rp_7_7
+-Container63_Vent=VLS_Rp_7_Vent
++Container63_Hatch1=VLS_Rp_8_7
++Container63_Vent=VLS_Rp_8_Vent
+ Container64=Dummy
+@@ -1614,4 +1614,4 @@
+ Container64_Rotation=-90,0,0
+-Container64_Hatch1=VLS_Rp_7_8
+-Container64_Vent=VLS_Rp_7_Vent
++Container64_Hatch1=VLS_Rp_8_8
++Container64_Vent=VLS_Rp_8_Vent
+ [WeaponSystem5]  #Harpoons
+--- a/3821628629/vessels/usn_cgn_long_beach_(vls).ini
++++ b/3821628629/vessels/usn_cgn_long_beach_(vls).ini
+@@ -2122,3 +2122,3 @@
+ [WeaponMagazineMK41_Mid]
+-NumberOfAmmunitionTypes=4
++NumberOfAmmunitionTypes=2
+ Ammunition1=usn_rim-66h
+--- a/3839080806/vessels/usn_dd_gearing_(vls).ini
++++ b/3839080806/vessels/usn_dd_gearing_(vls).ini
+@@ -732,3 +732,3 @@
+ #and so is every starboard (R) module as a whole.
+-#!repeat side=fwd|fwd|aft|aft lr=L|L|l|l rm=1|2|1|2 m=1|2|1|2 x=0|0 z=-0.0455|-0.0155|-0.0455|-0.0155
++#!repeat side=fwd|fwd|aft|aft lr=L|L|l|l rm=1|2|1|2 m=1|2|1|2 x=0|0|0|0 z=-0.0455|-0.0155|-0.0455|-0.0155
+ 
+--- a/3840680884/vessels/usn_ff_knox_(vls).ini
++++ b/3840680884/vessels/usn_ff_knox_(vls).ini
+@@ -296,3 +296,3 @@
+ #Containers
+-NumberOfContainers=24
++NumberOfContainers=32
+ NumberOfHatchesPerContainer=1

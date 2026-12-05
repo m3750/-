@@ -1,0 +1,28 @@
+﻿함급,창작마당 ID,유닛 키,게임 슬롯,시스템,시스템 정의 출처,선언 탄종 수,실제 탄종 수,게임 탄약 합계,선언 셀 수,배치 해치 수,개별 해치 항목 수,모델 절 누락,하위모델 참조 누락,애니메이션 미연결 이름 수,누락 센서 참조,파일 검수
+아이오와,3403905257,usn_bb_iowa_(vls),weaponsystem1,MK41,original-1,3,3,48,48,48,48,0,0,0,,검사 범위 일치
+아이오와,3403905257,usn_bb_iowa_(vls),weaponsystem2,MK41,original-1,3,3,48,48,48,48,0,0,0,,검사 범위 일치
+아이오와,3403905257,usn_bb_iowa_(vls),weaponsystem3,MK41,original-1,3,3,64,64,64,64,0,0,0,,해치 이름 중복
+아이오와,3403905257,usn_bb_iowa_(vls),weaponsystem4,MK41,original-1,3,3,64,64,64,64,0,0,0,,해치 이름 중복
+리틀록,3407755676,usn_clg_little_rock_(vls),weaponsystem6,MK41,original-1,3,3,36,36,32,0,0,0,0,,셀 수 선언과 배치 불일치
+리틀록,3407755676,usn_clg_little_rock_(vls),weaponsystem7,MK41,original-1,3,3,36,36,32,0,0,0,0,,셀 수 선언과 배치 불일치
+리틀록,3407755676,usn_clg_little_rock_(vls),weaponsystem8,MK41,original-1,3,3,96,96,96,0,0,0,0,,검사 범위 일치
+버지니아,3818860120,usn_cgn_virginia_(vls),weaponsystem1,MK41,original-1,3,3,96,96,96,96,0,0,0,,검사 범위 일치
+버지니아,3818860120,usn_cgn_virginia_(vls),weaponsystem2,MK41,original-1,3,3,96,96,96,96,0,0,0,,검사 범위 일치
+올리버 해저드 페리,3819840406,usn_ffg_oliver_hazard_perry_(vls),weaponsystem1,MK41Short,Steam-1/3819840406,2,2,48,48,48,48,0,0,0,,검사 범위 일치
+롱비치,3821628629,usn_cgn_long_beach_(vls),weaponsystem1,MK41,original-1,4,4,48,48,48,48,0,0,0,,검사 범위 일치
+롱비치,3821628629,usn_cgn_long_beach_(vls),weaponsystem2,MK41,original-1,4,2,128,128,128,128,0,0,0,,탄종 수 선언 불일치
+롱비치,3821628629,usn_cgn_long_beach_(vls),weaponsystem3,MK41,original-1,4,4,96,96,96,96,0,0,0,,검사 범위 일치
+키드,3821876495,usn_ddg_kidd_(vls),weaponsystem1,MK41,original-1,3,3,61,61,61,61,0,0,,,외부 애니메이션 본문 미수집
+키드,3821876495,usn_ddg_kidd_(vls),weaponsystem2,MK41,original-1,2,2,61,61,61,61,0,0,,,외부 애니메이션 본문 미수집
+캘리포니아,3826293760,usn_cgn_california_(vls),weaponsystem1,MK41,original-1,4,4,64,64,64,64,0,0,0,,검사 범위 일치
+캘리포니아,3826293760,usn_cgn_california_(vls),weaponsystem2,MK41,original-1,4,4,96,96,96,96,0,0,0,,검사 범위 일치
+타라와,3830553463,usn_lha_tarawa_(vls),weaponsystem1,MK41,original-1,2,2,64,64,64,64,0,0,0,,검사 범위 일치
+알래스카,3833402065,usn_cgn_alaska_(vls),weaponsystem1,MK41,original-1,4,4,128,128,128,128,0,0,0,,검사 범위 일치
+알래스카,3833402065,usn_cgn_alaska_(vls),weaponsystem2,MK41,original-1,4,4,128,128,128,128,0,0,0,,검사 범위 일치
+머핸,3837988069,usn_ddg_mahan_(vls),weaponsystem1,MK41Short,Steam-1/3837988069,2,2,32,32,32,32,0,0,0,,검사 범위 일치
+머핸,3837988069,usn_ddg_mahan_(vls),weaponsystem4,MK41,original-1,2,2,48,48,48,48,0,0,0,,검사 범위 일치
+기어링,3839080806,usn_dd_gearing_(vls),weaponsystem1,MK41Short,Steam-1/3839080806,2,2,16,16,16,0,0,0,0,,모델 반복 변수 길이 차이 · 해석 확인
+기어링,3839080806,usn_dd_gearing_(vls),weaponsystem2,MK41Short,Steam-1/3839080806,2,2,16,16,16,0,0,0,0,,모델 반복 변수 길이 차이 · 해석 확인
+녹스,3840680884,usn_ff_knox_(vls),weaponsystem1,MK41Short,Steam-1/3840680884,2,2,32,24,32,0,0,0,0,,셀 수 선언과 배치 불일치
+애덤스,3842112993,usn_ddg_adams_(vls),weaponsystem1,MK41Short,Steam-1/3842112993,2,2,16,16,16,0,0,0,0,,검사 범위 일치
+애덤스,3842112993,usn_ddg_adams_(vls),weaponsystem2,MK41Short,Steam-1/3842112993,2,2,32,32,32,0,0,0,0,,검사 범위 일치

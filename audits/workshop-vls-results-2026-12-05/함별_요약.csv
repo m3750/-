@@ -1,0 +1,14 @@
+﻿함급,창작마당 ID,유닛 키,VLS 무장 슬롯 수,파일 검수
+아이오와,3403905257,usn_bb_iowa_(vls),4,해치 이름 중복
+리틀록,3407755676,usn_clg_little_rock_(vls),3,셀 수 선언과 배치 불일치
+버지니아,3818860120,usn_cgn_virginia_(vls),2,검사 범위 일치
+올리버 해저드 페리,3819840406,usn_ffg_oliver_hazard_perry_(vls),1,검사 범위 일치
+롱비치,3821628629,usn_cgn_long_beach_(vls),3,탄종 수 선언 불일치
+키드,3821876495,usn_ddg_kidd_(vls),2,외부 애니메이션 본문 미수집
+캘리포니아,3826293760,usn_cgn_california_(vls),2,검사 범위 일치
+타라와,3830553463,usn_lha_tarawa_(vls),1,검사 범위 일치
+알래스카,3833402065,usn_cgn_alaska_(vls),2,검사 범위 일치
+머핸,3837988069,usn_ddg_mahan_(vls),2,검사 범위 일치
+기어링,3839080806,usn_dd_gearing_(vls),2,모델 반복 변수 길이 차이 · 해석 확인
+녹스,3840680884,usn_ff_knox_(vls),1,셀 수 선언과 배치 불일치
+애덤스,3842112993,usn_ddg_adams_(vls),2,검사 범위 일치
