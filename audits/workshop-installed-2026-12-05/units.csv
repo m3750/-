@@ -1,0 +1,34 @@
+﻿팩,창작마당 ID,파일 키,주 설정,확인한 편제·형식 파일,4.8.6 동일 키 등록 ID,동일 SHA256인 타 모드 ID,다른 SHA256인 타 모드 ID,대조할 유사 기종 키,설치 목록 내 같은 키의 미리보기,주 설정 SHA256
+SAAB 32 Lansen,3827916345,swe_a32a,aircraft/swe_a32a.ini,aircraft/swe_a32a_squadrons.ini,,,,,,5f753902e3a91723bedd2dd76e38fed8d83addd51210e816406c3101436b1def
+SAAB 32 Lansen,3827916345,swe_j32b,aircraft/swe_j32b.ini,aircraft/swe_j32b_squadrons.ini,,,,,,dd151c5a653cc04a211d6ed836314a0e023243901c0bc31f4beb3c12f782ebee
+SAAB 32 Lansen,3827916345,swe_j32e,aircraft/swe_j32e.ini,aircraft/swe_j32e_squadrons.ini,,,,,,e5c8437289540e32a48ff4f5037e1d2ee583629adf01d12f23ae89542a5c256b
+SAAB 35 Draken,3831543486,fin_j35fs,aircraft/fin_j35fs.ini,aircraft/fin_j35fs_squadrons.ini,,,,,,f3b24d725952eb0e7a5140b0275938c547d010d7c4f8277476a346b23051fb9c
+SAAB 35 Draken,3831543486,swe_j35f,aircraft/swe_j35f.ini,aircraft/swe_j35f_squadrons.ini,,,,,,5b4987a9aec83be2e768958d73f0dbfc9319d78c381e344878749599ea672855
+Warsaw Pact Air Power,3844882150,pol_mi2urn,aircraft/pol_mi2urn.ini,aircraft/pol_mi2urn_squadrons.ini,,,,,,c00968da68f904c8dd31158ef38ad37b9c7a58985888765016d5ebd3281a5a6f
+Warsaw Pact Air Power,3844882150,pol_mi4me,aircraft/pol_mi4me.ini,aircraft/pol_mi4me_squadrons.ini,,,,,,74c6cde5b3d7d32a2599db60cec1b31abfa5de3d66e95bf676a354a00aedf420
+Warsaw Pact Air Power,3844882150,sov_be12,aircraft/sov_be12.ini,aircraft/sov_be12_squadrons.ini,d9_review_1860_sov_be12,3841609974,,,,f7c918cb2d0f3b156af311c171b1b52f4524cb7c8870159baa53ce5c11f7e878
+Warsaw Pact Air Power,3844882150,sov_be12n,aircraft/sov_be12n.ini,aircraft/sov_be12n_squadrons.ini,d9_review_1861_sov_be12n,3841609974,,,,ebd299eb83cfc9e7c295f4475dc1d1c68268c765c23ffd72600f10cfa20dda5f
+Warsaw Pact Air Power,3844882150,sov_il102,aircraft/sov_il102.ini,aircraft/sov_il102_squadrons.ini,,,,,,c4406889b137b4854ee4b4faa0c59323f05f4f35240af67f8d4915bf4a979ff6
+Warsaw Pact Air Power,3844882150,sov_il28,aircraft/sov_il28.ini,aircraft/sov_il28_squadrons.ini,,,,idn_il-28,,5447ac175fe383432cc1fb57c916101042996cef4a71e649e25ca7a5589a2b8b
+Warsaw Pact Air Power,3844882150,sov_il28reb,aircraft/sov_il28reb.ini,aircraft/sov_il28reb_squadrons.ini,,,,,,41a6b766a1cd5e23908b375ecabce565385059750d79306fc5fd81fd0d23a8ab
+Warsaw Pact Air Power,3844882150,sov_il28t,aircraft/sov_il28t.ini,aircraft/sov_il28t_squadrons.ini,,,,idn_il-28t,,b77a0ceede3ebc2353ba862381ccc46c8bc6dc9724ee7527988c6a816b411303
+Warsaw Pact Air Power,3844882150,sov_m4,aircraft/sov_m4.ini,aircraft/sov_m4_squadrons.ini,,,,,,3cd882a810a261112aea65bfc078ae057b90a12dc773f824e83c72fe7ff71407
+Warsaw Pact Air Power,3844882150,sov_mi24d,aircraft/sov_mi24d.ini,aircraft/sov_mi24d_squadrons.ini,d9_review_1862_sov_mi24d,3841103502,,,3796706214/ui/profiles/sov_mi24d.png,8dea549e7acf4ff7174b053e529fac2908ecb389cd0eedb475230744e6d4b3cd
+Warsaw Pact Air Power,3844882150,sov_mi26,aircraft/sov_mi26.ini,aircraft/sov_mi26_squadrons.ini,d9_review_1863_sov_mi26,3841089493,,,3796706214/ui/profiles/sov_mi26.png,c934068e69b35be1d55e24e7333b2cc3e22b82dd016168cec63790e4d687066d
+Warsaw Pact Air Power,3844882150,sov_mi4a,aircraft/sov_mi4a.ini,aircraft/sov_mi4a_squadrons.ini,,,,,,17c96b2eb47990d44accd2fcf7f30c0039192a2333d5f2cb248e7dfe1582ee1b
+Warsaw Pact Air Power,3844882150,sov_mi4m,aircraft/sov_mi4m.ini,aircraft/sov_mi4m_squadrons.ini,,,,,,8690ca7b0d05121b9d6dcf9d2be3a737018beb2515b234653605f62064ec7feb
+Warsaw Pact Air Power,3844882150,sov_mi4ps,aircraft/sov_mi4ps.ini,aircraft/sov_mi4ps_squadrons.ini,,,,,,b74974bee09b56536c58817401e98333253a446b098306353066d8f209f598ca
+Warsaw Pact Air Power,3844882150,sov_mi6,aircraft/sov_mi6.ini,aircraft/sov_mi6_squadrons.ini,,,,,3796706214/ui/profiles/sov_mi6.png,002233325c5b13cd5d9fd576c972a0e1cee721f5d47319a12e1e8832b3faeed6
+Warsaw Pact Air Power,3844882150,sov_mi8tv,aircraft/sov_mi8tv.ini,aircraft/sov_mi8tv_squadrons.ini,,,,wp_mi-8tv,3796706214/ui/profiles/sov_mi8tv.png,4c494eedd7766c23de50f29c6bc095fe63e625a635543fd327ea4d00828ea2b3
+Warsaw Pact Air Power,3844882150,sov_mig19s,aircraft/sov_mig19s.ini,aircraft/sov_mig19s_squadrons.ini,,,,idn_mig-19,,3ebf992c88b517b817f963fc804005795a56d0d039198804c40169b78049e8ba
+Warsaw Pact Air Power,3844882150,sov_tu22b,aircraft/sov_tu22b.ini,aircraft/sov_tu22b_squadrons.ini,,,,,,7ac3f949069f5b75c146d13f080d0d49a8e49fcaacf0a08e55cde74494a0d918
+Warsaw Pact Air Power,3844882150,sov_tu22kd,aircraft/sov_tu22kd.ini,aircraft/sov_tu22kd_squadrons.ini,,,,,,f91491c6832d56fa97d5c28fdaa46baeb3a0f77dab9b49e1b483f12b717c97eb
+Warsaw Pact Air Power,3844882150,sov_tu22pd,aircraft/sov_tu22pd.ini,aircraft/sov_tu22pd_squadrons.ini,,,,,,b634a39f81276991477bc0855fc6cc13a655a17fa5f9574fdc6cc5f7c14a98cc
+Warsaw Pact Air Power,3844882150,sov_tu22rd,aircraft/sov_tu22rd.ini,aircraft/sov_tu22rd_squadrons.ini,,,,,,8416066233e7320942973dfeb0550202f0a518ee4b6016afc3f202202b604040
+Warsaw Pact Air Power,3844882150,sov_yak28p,aircraft/sov_yak28p.ini,aircraft/sov_yak28p_squadrons.ini,d9_review_1864_sov_yak28p,3843049751,,,,21c7020d6cadc483966554c0cb4787cc6cc096a2f870a62f6017d947da2386f1
+Warsaw Pact Air Power,3844882150,sov_yak28pp,aircraft/sov_yak28pp.ini,aircraft/sov_yak28pp_squadrons.ini,d9_review_1865_sov_yak28pp,3843049751,,,,7ed7ed9b6a86f33672ab866bc02e18710f27ba2c8fc8693e086c15765ecc0242
+SA Navy Valour-class Frigate,3847338228,saaf_super_lynx_mk64,aircraft/saaf_super_lynx_mk64.ini,aircraft/saaf_super_lynx_mk64_squadrons.ini,,,,,,f9bfa983a0e81362cb72062b9fd6e5166928e3bfe0a679ccf1fc71a0948f8c6e
+SA Navy Valour-class Frigate,3847338228,san_el_wak,vessels/san_el_wak.ini,vessels/san_el_wak_variants.ini,,,,,,51f3203aba5944977f8da8e2b4abdb5475d3def2fc2b310ae6ecfad27417bf75
+SA Navy Valour-class Frigate,3847338228,san_lucas_majozi,vessels/san_lucas_majozi.ini,vessels/san_lucas_majozi_variants.ini,,,,,,d721c97c6d7e373bac915520636597e2c2f8af6a671f57204cc60a0a6a1b67d3
+SA Navy Valour-class Frigate,3847338228,san_sidi_barrani,vessels/san_sidi_barrani.ini,vessels/san_sidi_barrani_variants.ini,,,,,,51f82c3f82aba9e8ce59ff7f5b2070316155474c72b1abf68b19cfd461048f16
+SA Navy Valour-class Frigate,3847338228,san_valour,vessels/san_valour.ini,vessels/san_valour_variants.ini,,,,,,69a329b6ef44dd7ae89f4266a9ceebacb0ea06c6513c1d146250dccd3cf96512
