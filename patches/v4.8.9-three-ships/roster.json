@@ -1,0 +1,20 @@
+{
+  "3844572609": {
+    "unit": "wp_rkr_brezhnev", "name": "[IF] 프로젝트 1293 핵추진 순양함", "short": "프로젝트 1293", "type": "RKR,핵추진 순양함",
+    "description": "소련의 핵추진 순양함 설계안입니다. 캠페인에서는 계획함 연구를 거쳐 한 척까지 운용할 수 있습니다.",
+    "variants": ["레오니트 브레즈네프 (RKR-193),레오니트 브레즈네프"],
+    "year": 1988, "last": 2049, "stage": "cancelled", "derivative": 0, "cap": 1, "prefix": "d489b_"
+  },
+  "3689494996": {
+    "unit": "wp_bpk_azov", "name": "아조프 (카라급 · 프로젝트 1134BF)", "short": "아조프", "type": "BPK,대형 대잠함",
+    "description": "카라급 대형 대잠함의 개장함 아조프입니다. 원본에 등록된 함번은 717이며, 캠페인에서는 별도 함선으로 한 척까지 운용할 수 있습니다.",
+    "variants": ["아조프 (BPK-717),아조프"],
+    "year": 1975, "last": 2000, "stage": "service", "derivative": 1, "cap": 1, "prefix": "d489a_"
+  },
+  "3606718549": {
+    "unit": "wp_rkr_lider", "name": "[IF] 프로젝트 23560 리더급 순양함", "short": "리더급", "type": "RKR,핵추진 순양함",
+    "description": "러시아의 리더급 순양함 설계안입니다. DCM90s에서는 소련 진영의 미래 연구로 편성했습니다. 2035년은 게임 밸런스를 위해 정한 기준 연도입니다.",
+    "variants": ["포킨 제독 (RKR-118),포킨", "드로즈트 제독 (RKR-072),드로즈트", "티모셴코 원수 (RKR-690),티모셴코"],
+    "year": 2035, "last": 2049, "stage": "cancelled", "derivative": 0, "cap": 1, "prefix": "d489l_"
+  }
+}
