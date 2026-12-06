@@ -1,17 +1,18 @@
-# DCM90s 베타 Ver.0.02
+# DCM90s 베타 Ver.0.02 누적패치
 
-베타 Ver.0.01에 설치하는 전투 결과 패치입니다. Windows 사용자는 배포 ZIP을 풀고 01_Install.cmd를 실행하세요. 수동 설치 경로와 적용 확인 방법은 ZIP의 설치안내.txt에 있습니다.
+설치 파일은 [DCM90s 베타 Ver.0.02 누적패치 ZIP](https://chatgpt.com/library?file_id=libfile_fde3_f-0a9591a28d448191ade9d2e67802fdce_a32f9317dbc48191aff4860d3a148d47&account_id=personal)입니다. 이전 배포 링크도 이 누적판을 가리킵니다.
 
-DCM 1.0.4.0에서는 전투 종료 보고를 만들 때 빈 교전 그룹 목록에서 첫 항목을 조회해 결산이 중단될 수 있습니다. 이 패치는 Anchor Chain 진입점을 통해 해당 보고 함수에 Harmony 접두 패치를 설치합니다. 그룹이 비었으면 한국어 종료 문구를 반환합니다. 그룹이 남아 있으면 DCM의 원래 보고 함수를 실행합니다. 게임 원본과 세이브는 배포 ZIP에 포함하지 않습니다.
+기존 DCM90s 모음집 이용자는 베타 Ver.0.01을 건너뛰어도 됩니다. Steam에서 게임을 종료하고 ZIP을 게임 폴더 밖에 푼 뒤 01_Install.cmd를 실행하세요. 02_Check.cmd로 남은 변경이 0개인지 확인할 수 있습니다. 설치에 쓰는 Windows Python은 동봉되어 있습니다. 처음 DCM90s를 설치하는 이용자에게는 04_Export_Full_KO.cmd로 만든 90s 전체본과 한글패치 전체본을 배포합니다.
 
-## 재현과 검증
+베타 Ver.0.01의 한글패치, 유닛, 연구 계보, 미리보기, 오프닝 입력 수정 및 설치기를 포함합니다. Ver.0.02는 교전 그룹이 비었을 때 DCM 1.0.4가 전투 결과 보고를 만들다가 손실 집계를 캠페인으로 전달하지 못하던 문제를 수정합니다. 두 버전을 같은 설치 작업으로 적용합니다. 베타 Ver.0.01을 먼저 설치한 PC는 설치 기록을 재사용합니다. 구형 배포본에 포함된 051C 후보 목록의 예전 지문 두 줄도 실물 파일이 확인된 버전과 일치하면 갱신합니다.
 
-DCM 빌드 SHA-256은 b816459dba7fb76b56460006aeabd4e5cce0fe930f8025a72b040af039d07c25입니다. Mono에서 같은 DLL을 로드한 뒤 0·1·2개 그룹, 조기 종료 여부, 아군 위임 여부를 조합한 12개 사례를 등록 전후에 실행했습니다. 그룹이 0개인 4건은 원본 예외를 재현한 뒤 패치에서 통과했습니다. 나머지 8건은 결과 문자열이 원본과 일치했습니다.
+## 빌드 자료
 
-Regression.cs의 결산 검증은 테스트 실행 중에만 기록된 빈 교전 그룹 판정을 주입합니다. 실제 DCM의 Settle 함수에서 아군 2척, 적군 2척, 양측 각 1척 격침 입력을 각각 결산하고 전달되는 유닛 ID 집합을 비교합니다. 테스트용 패치는 배포 DLL에 포함되지 않습니다. Windows 게임 클라이언트에서 캠페인 저장과 재로딩은 별도 실기 확인 항목입니다.
+기준 입력은 [기존 베타 Ver.0.01 누적 배포본](https://chatgpt.com/library?file_id=libfile_fde3_f-0b244405d314819188f87e7e4d64af3b_a32f9317dbc48191aff4860d3a148d47&account_id=personal)과 kit/DCM_UnitUnlock_Kotlin/DCM90s.BattleResultFix.dll입니다. cumulative/build.py에 입력 SHA-256이 기록되어 있습니다. 배포용 누적 ZIP은 약 230 MB이며 설치용 링크에서 받습니다. 기존 단독 수정본은 archive에 보관합니다.
 
-## 소스와 패키징
+```text
+python cumulative/build.py <0.01 누적 ZIP> kit/DCM_UnitUnlock_Kotlin/DCM90s.BattleResultFix.dll <출력 폴더>
+python cumulative/test_cumulative.py <베타 이전의 테스트용 DCM_UnitUnlock_Kotlin 폴더> <0.01 누적 ZIP> <0.02 누적 ZIP> <임시 폴더>
+```
 
-kit 폴더에 Windows 설치기와 배포 DLL이 있습니다. src/BattleResultFix.cs를 Mono C# 컴파일러로 라이브러리로 빌드할 때 게임 환경의 AnchorChain.dll, 0Harmony.dll, BepInEx.dll, netstandard.dll, UnityEngine.CoreModule.dll을 참조합니다. 빌드 결과는 kit/DCM_UnitUnlock_Kotlin/DCM90s.BattleResultFix.dll에 둡니다. 회귀검증 실행 파일은 qa/Regression.cs를 이 DLL과 AnchorChain, Harmony 등의 참조로 빌드합니다. 검증용 DynamicCampaignMod.dll을 실행 폴더에 두고 그 폴더에서 실행하세요.
-
-python qa/package.py 명령은 새 DLL의 지문을 설치기에 기록하고 output 폴더에 ZIP을 생성합니다. 새 설치와 재설치, 교체 설치, 잘못된 경로와 손상된 배포 파일을 확인합니다.
+앞으로 배포하는 베타 업데이트는 이전 베타 수정과 한글패치를 누적합니다. 배포 전에 지원 범위에 속하는 베타 미설치본의 직접 설치와 직전 베타에서의 업데이트를 모두 확인합니다.

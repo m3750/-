@@ -1,0 +1,14 @@
+{
+  "archive": "DCM90s_베타_Ver.0.02_누적패치.zip",
+  "bytes": 229764055,
+  "sha256": "bdf44c087c0d451603acc69fcadff72a199d75e3d7aeadff22eac86a7381f69a",
+  "previous_zip_sha256": "ec376f8e1136a5939ba1e8e9b862133b6100af6bacf85d88068ee0f49eac33aa",
+  "upstream_entries": 1715,
+  "release_entries": 1716,
+  "plugin_sha256": "7f40de15020fe88182277d40fe155675ebbd837c279add2767a71cd2361d0685",
+  "test_environment": "4.7.0 distribution fixture, Mono battle regression and Python installers on Linux",
+  "windows_gameplay": "not run",
+  "clean_vs_upgrade_equal_files": 4634,
+  "export_full_and_korean_verified": true,
+  "reinstall_zero_changes_and_undo_verified": true
+}
