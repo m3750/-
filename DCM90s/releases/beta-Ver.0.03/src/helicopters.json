@@ -1,0 +1,4376 @@
+{
+ "adf_ah-1g": {
+  "en": {
+   "Default": "AH-1G,AH-1G",
+   "Squadron1": "AH-1G 9 Sqn RAAF,9 Sqn",
+   "Type": "Attack Helicopter"
+  },
+  "ko": {
+   "Default": "AH-1G,AH-1G",
+   "Squadron1": "AH-1G 9 Sqn RAAF,9 Sqn",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3455404959"
+  ]
+ },
+ "adf_ah-1j": {
+  "en": {
+   "Default": "AH-1J (ADF),AH-1J",
+   "Squadron1": "AH-1J 161st Recon Sqn,161st Recon Sqn",
+   "Squadron2": "AH-1J 162nd Recon Sqn,162nd Recon Sqn",
+   "Type": "Attack Helicopter"
+  },
+  "ko": {
+   "Default": "AH-1J (ADF) 항공기,AH-1J (ADF) 항공기",
+   "Squadron1": "AH-1J 161st Recon Sqn,161st Recon Sqn",
+   "Squadron2": "AH-1J 162nd Recon Sqn,162nd Recon Sqn",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3574957049"
+  ]
+ },
+ "adf_ah-1t": {
+  "en": {
+   "Default": "AH-1T (ADF),AH-1T",
+   "Squadron1": "AH-1T 161st Recon Sqn,161st Recon Sqn",
+   "Squadron2": "AH-1T 162nd Recon Sqn,162nd Recon Sqn",
+   "Type": "Attack Helicopter"
+  },
+  "ko": {
+   "Default": "AH-1T (ADF) 항공기,AH-1T (ADF) 항공기",
+   "Squadron1": "AH-1T 161st Recon Sqn,161st Recon Sqn",
+   "Squadron2": "AH-1T 162nd Recon Sqn,162nd Recon Sqn",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3574957049"
+  ]
+ },
+ "adf_ah-64e": {
+  "en": {
+   "Default": "AH-64E ADF,AH-64E ADF",
+   "Squadron1": "AH-64E 161st Reconnaissance Squadron,161st Recon Sqn",
+   "Squadron2": "AH-64E 162nd Reconnaissance Squadron,162nd Recon Sqn",
+   "Type": "Attack Helicopter"
+  },
+  "ko": {
+   "Default": "AH-64E 아파치,AH-64E 아파치",
+   "Squadron1": "AH-64E 제1항공연대",
+   "Squadron2": "AH-64E 162nd Reconnaissance Squadron,162nd Recon Sqn",
+   "Type": "공격헬기"
+  },
+  "sources": [
+   "3820759806"
+  ]
+ },
+ "ara_s-61": {
+  "en": {
+   "Default": "S-61,R-12",
+   "Squadron1": "S-61 H34",
+   "Squadron2": "S-61 H34M",
+   "Squadron3": "S-61 SAR",
+   "Squadron4": "S-61 N",
+   "Type": "SAR Helicopter"
+  },
+  "ko": {
+   "Default": "S-61 시킹,S-61 시킹",
+   "Squadron1": "S-61 제2해군항공 헬기비행대",
+   "Squadron2": "S-61 H34M",
+   "Squadron3": "S-61 SAR",
+   "Squadron4": "S-61 N",
+   "Type": "대잠헬기"
+  },
+  "sources": [
+   "3544262397"
+  ]
+ },
+ "ara_s-61d-4": {
+  "en": {
+   "Default": "S-61D-4 ARA,S-61D-4",
+   "Squadron1": "S-61D-4 70s,S-61D-4 70s",
+   "Squadron2": "S-61D-4 MEDEVAC,S-61D-4 MEDEVAC",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "S-61D-4 ARA,S-61D-4 ARA",
+   "Squadron1": "S-61D-4 70s,S-61D-4 70s",
+   "Squadron2": "S-61D-4 MEDEVAC,S-61D-4 MEDEVAC",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3544262397"
+  ]
+ },
+ "ara_s-61t": {
+  "en": {
+   "Default": "S-61T ARA,S-61T",
+   "Squadron1": "S-61T,S-61T",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "아르헨티나 S-61T,아르헨티나 S-61T",
+   "Squadron1": "아르헨티나 해군 S-61T",
+   "Type": "다목적 헬기"
+  },
+  "sources": [
+   "3544262397"
+  ]
+ },
+ "aus_ec_665_had-e": {
+  "en": {
+   "Default": "Tiger ARH,Tiger ARH",
+   "Squadron1": "Tiger ARH 161st Reconnaissance Squadron,161st Recon Sqn",
+   "Squadron2": "Tiger ARH 162nd Reconnaissance Squadron,162nd Recon Sqn",
+   "Type": "Attack Helicopter"
+  },
+  "ko": {
+   "Default": "호주 타이거 ARH,호주 타이거 ARH",
+   "Squadron1": "타이거 ARH 제161정찰비행대대",
+   "Squadron2": "타이거 ARH 제162정찰비행대대",
+   "Type": "공격헬기"
+  },
+  "sources": [
+   "3820759806"
+  ]
+ },
+ "aus_mrh90_tth": {
+  "en": {
+   "Default": "MRH-90,MRH-90",
+   "Squadron1": "MRH-90 5th Aviation Regiment,5th Aviation Regt",
+   "Squadron2": "MRH-90 808 Squadron,808 Sqn",
+   "Type": "Utility Helicopter"
+  },
+  "ko": {
+   "Default": "호주 MRH-90 타이판,호주 MRH-90 타이판",
+   "Squadron1": "MRH-90 제5항공연대",
+   "Squadron2": "MRH-90 제808비행대대",
+   "Type": "다목적 헬기"
+  },
+  "sources": [
+   "3820759806"
+  ]
+ },
+ "be_nh90": {
+  "en": {
+   "Default": "NH-90 BE",
+   "Squadron1": "NH-90, 40th Squadron",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "벨기에 NH90 NFH,벨기에 NH90 NFH",
+   "Squadron1": "NH90 NFH 제40비행대대",
+   "Type": "대잠헬기"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "bra_ah11": {
+  "en": {
+   "Default": "AH-11A Sea Lynx,AH-11A",
+   "Squadron1": "AH-11 Sea Lynx 1º Esquadrão de Helicópteros de Esclarecimento e Ataque Anti-submarino (HA-1),Sea Lynx",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "브라질 AH-11A 시 링스,브라질 AH-11A 시 링스",
+   "Squadron1": "AH-11A 해군항공대 HA-1",
+   "Type": "대잠헬기"
+  },
+  "sources": [
+   "3678767059"
+  ]
+ },
+ "bra_ah11b": {
+  "en": {
+   "Default": "AH-11B Super Lynx ,AH-11B",
+   "Squadron1": "AH-11B Super Lynx 1º Esquadrão de Helicópteros de Esclarecimento e Ataque Anti-submarino (HA-1),Super Lynx",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "브라질 AH-11B 슈퍼 링스,브라질 AH-11B 슈퍼 링스",
+   "Squadron1": "AH-11B 해군항공대 HA-1",
+   "Type": "대잠헬기"
+  },
+  "sources": [
+   "3678767059"
+  ]
+ },
+ "bra_ah15": {
+  "en": {
+   "Default": "AH-15 Super Cougar,Super Cougar",
+   "Squadron1": "AH-15 Super Cougar 2º Esquadrão de Helicópteros de Emprego Geral (HU-2),Super Cougar",
+   "Type": "Medium Lift Helicopter"
+  },
+  "ko": {
+   "Default": "브라질 AH-15B 슈퍼 쿠거,브라질 AH-15B 슈퍼 쿠거",
+   "Squadron1": "AH-15B 해군항공대 HU-2",
+   "Type": "중형 수송헬기"
+  },
+  "sources": [
+   "3678767059"
+  ]
+ },
+ "bra_sh-16": {
+  "en": {
+   "Default": "SH-16,SH-16",
+   "Squadron1": "SH-16 1.º Esquadrão de Helicópteros Antissubmarino (HS-1),SH-16",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "브라질 SH-16 시호크,브라질 SH-16 시호크",
+   "Squadron1": "SH-16 해군항공대 HS-1",
+   "Type": "대잠헬기"
+  },
+  "sources": [
+   "3678767059"
+  ]
+ },
+ "bra_sh-3d": {
+  "en": {
+   "Default": "SH-3D,SH-3D",
+   "Squadron1": "SH-3D 1.º Esquadrão de Helicópteros Antissubmarino (HS-1),SH-3D",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "브라질 SH-3D 시킹,브라질 SH-3D 시킹",
+   "Squadron1": "SH-3D 해군항공대 HS-1",
+   "Type": "대잠헬기"
+  },
+  "sources": [
+   "3678767059"
+  ]
+ },
+ "bra_uh-12": {
+  "en": {
+   "Default": "UH-12,UH-12",
+   "Squadron1": "UH-12 1.º Esquadrão de Helicópteros de Emprego Geral (EsqdHU-1),UH-12",
+   "Type": "Utility Helicopter"
+  },
+  "ko": {
+   "Default": "브라질 UH-12 이스킬루,브라질 UH-12 이스킬루",
+   "Squadron1": "UH-12 해군항공대 HU-1",
+   "Type": "다목적 헬기"
+  },
+  "sources": [
+   "3678767059"
+  ]
+ },
+ "bra_uh14": {
+  "en": {
+   "Default": "UH-14 Super Puma,Super Puma",
+   "Squadron1": "UH-14 Super Puma 2º Esquadrão de Helicópteros de Emprego Geral (HU-2),Super Puma",
+   "Type": "Medium Lift Helicopter"
+  },
+  "ko": {
+   "Default": "브라질 UH-14 슈퍼 퓨마,브라질 UH-14 슈퍼 퓨마",
+   "Squadron1": "UH-14 해군항공대 HU-2",
+   "Type": "중형 수송헬기"
+  },
+  "sources": [
+   "3678767059"
+  ]
+ },
+ "bra_uh15": {
+  "en": {
+   "Default": "UH-15 Super Cougar,Super Cougar",
+   "Squadron1": "UH-15 Super Cougar 2º Esquadrão de Helicópteros de Emprego Geral (HU-2),Super Cougar",
+   "Type": "Medium Lift Helicopter"
+  },
+  "ko": {
+   "Default": "브라질 UH-15 슈퍼 쿠거,브라질 UH-15 슈퍼 쿠거",
+   "Squadron1": "UH-15 해군항공대 HU-2",
+   "Type": "중형 수송헬기"
+  },
+  "sources": [
+   "3678767059"
+  ]
+ },
+ "bw_ec_665_had-e": {
+  "en": {
+   "Default": "EC-665 Tiger",
+   "Squadron1": "EC-665,EC-665 Tiger",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "독일 타이거 UHT,독일 타이거 UHT",
+   "Squadron1": "독일 육군항공대 타이거 UHT",
+   "Type": "공격헬기"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "de_nh90": {
+  "en": {
+   "Default": "NH-90 DE",
+   "Squadron1": "NH-90 Sea Tiger, NH-90 MFG 5",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "독일 NH90 시 타이거,독일 NH90 시 타이거",
+   "Squadron1": "NH90 시 타이거 제5해군항공단",
+   "Type": "대잠헬기"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "de_sea_lynx_mk88": {
+  "en": {
+   "Default": "Sea Lynx MK88A,Sea Lynx MK88A",
+   "Squadron1": "Marinefliegergeschwader 5",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "독일 시 링스 Mk88A,독일 시 링스 Mk88A",
+   "Squadron1": "시 링스 Mk88A 제5해군항공단",
+   "Type": "대잠헬기"
+  },
+  "sources": [
+   "3455931957"
+  ]
+ },
+ "dk_mh-60r": {
+  "en": {
+   "Default": "MH-60R Seahawk (Denmark),MH-60R",
+   "Squadron1": "MH-60R Seahawk - Eskadrille 723 N-971,MH-60R",
+   "Squadron2": "MH-60R Seahawk - Eskadrille 723 N-972,MH-60R",
+   "Squadron3": "MH-60R Seahawk - Eskadrille 723 N-973,MH-60R",
+   "Squadron4": "MH-60R Seahawk - Eskadrille 723 N-974,MH-60R",
+   "Squadron5": "MH-60R Seahawk - Eskadrille 723 N-975,MH-60R",
+   "Squadron6": "MH-60R Seahawk - Eskadrille 723 N-976,MH-60R",
+   "Squadron7": "MH-60R Seahawk - Eskadrille 723 N-977,MH-60R",
+   "Squadron8": "MH-60R Seahawk - Eskadrille 723 N-978,MH-60R",
+   "Squadron9": "MH-60R Seahawk - Eskadrille 723 N-979,MH-60R",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "덴마크 MH-60R 시호크,MH-60R",
+   "Squadron1": "MH-60R 시호크 - 제723비행대 N-971,MH-60R",
+   "Squadron2": "MH-60R 시호크 - 제723비행대 N-972,MH-60R",
+   "Squadron3": "MH-60R 시호크 - 제723비행대 N-973,MH-60R",
+   "Squadron4": "MH-60R 시호크 - 제723비행대 N-974,MH-60R",
+   "Squadron5": "MH-60R 시호크 - 제723비행대 N-975,MH-60R",
+   "Squadron6": "MH-60R 시호크 - 제723비행대 N-976,MH-60R",
+   "Squadron7": "MH-60R 시호크 - 제723비행대 N-977,MH-60R",
+   "Squadron8": "MH-60R 시호크 - 제723비행대 N-978,MH-60R",
+   "Squadron9": "MH-60R 시호크 - 제723비행대 N-979,MH-60R",
+   "Type": "대잠헬기"
+  },
+  "sources": [
+   "3642656500"
+  ]
+ },
+ "fi_nh90_tth": {
+  "en": {
+   "Default": "NH-90 FIN",
+   "Squadron1": "NH-90 TTH,NH-90 TTH",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "핀란드 NH90 TTH,핀란드 NH90 TTH",
+   "Squadron1": "NH90 TTH 우티 예거연대",
+   "Type": "다목적 헬기"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "fr_as-555": {
+  "en": {
+   "Default": "AS.555,AS.555",
+   "Squadron1": "AS.555 502 Squadron,AS.555",
+   "Type": "Utility Helicopter"
+  },
+  "ko": {
+   "Default": "말레이시아 AS555SN 페넥,말레이시아 AS555SN 페넥",
+   "Squadron1": "AS555SN 제502비행대대",
+   "Type": "다목적 헬기"
+  },
+  "sources": [
+   "3701784319"
+  ]
+ },
+ "fr_as-565_sa": {
+  "en": {
+   "Default": "AS-565 SA,AS-565",
+   "Squadron1": "AS-565 SA,AS-565",
+   "Type": "Utility Helicopter"
+  },
+  "ko": {
+   "Default": "프랑스 AS565SA 판테르,프랑스 AS565SA 판테르",
+   "Squadron1": "AS565SA 판테르 해군항공대 36F",
+   "Type": "대잠헬기"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "fr_as_332b": {
+  "en": {
+   "Default": "AS332B Super Puma,Super Puma",
+   "Squadron1": "AS332B Super Puma EH 1/44 – Armée de l’Air (Escadron d’Hélicoptères 01.044),Super Puma",
+   "Squadron2": "AS332B Super Puma 801 Escuadrón/Ala 49 (801 Escuadrón de Fuerzas Aéreas – Ala 49),Super Puma",
+   "Squadron3": "AS332B Super Puma 802 Escuadrón/Ala 46 (802 Escuadrón de Fuerzas Aéreas – Ala 46),Super Puma",
+   "Squadron4": "AS332B Super Puma 803 Escuadrón/Ala 48 (803 Escuadrón de Fuerzas Aéreas – Ala 48),Super Puma",
+   "Squadron5": "AS332B Super Puma BHELMA IV/FAMET (Batallón de Helicópteros de Maniobra IV – Ejército de Tierra),Super Puma",
+   "Squadron6": "AS332B Super Puma BHELMA VI/FAMET (Batallón de Helicópteros de Maniobra VI – Ejército de Tierra),Super Puma",
+   "Type": "Medium Lift Helicopter"
+  },
+  "ko": {
+   "Default": "AS332B 슈퍼 퓨마,AS332B 슈퍼 퓨마",
+   "Squadron1": "AS332B 1/44 솔랑자라 수송·구조비행대대",
+   "Squadron2": "AS332B Super Puma 801 Escuadrón/Ala 49 (801 Escuadrón de Fuerzas Aéreas – Ala 49),Super Puma",
+   "Squadron3": "AS332B Super Puma 802 Escuadrón/Ala 46 (802 Escuadrón de Fuerzas Aéreas – Ala 46),Super Puma",
+   "Squadron4": "AS332B Super Puma 803 Escuadrón/Ala 48 (803 Escuadrón de Fuerzas Aéreas – Ala 48),Super Puma",
+   "Squadron5": "AS332B Super Puma BHELMA IV/FAMET (Batallón de Helicópteros de Maniobra IV – Ejército de Tierra),Super Puma",
+   "Squadron6": "AS332B Super Puma BHELMA VI/FAMET (Batallón de Helicópteros de Maniobra VI – Ejército de Tierra),Super Puma",
+   "Type": "중형 수송헬기"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "fr_as_332f": {
+  "en": {
+   "Default": "AS332F Super Puma,Super Puma",
+   "Squadron1": "AS332F Super Puma Flottille 31F (Fictional),Super Puma",
+   "Squadron2": "AS332F Super Puma HA-1/Armada de Chile (Escuadrón de Helicópteros de Ataque Nº1),Super Puma",
+   "Squadron3": "AS332F Super Puma 2º Esquadrão de Helicópteros de Emprego Geral – HU-2 (2nd Utility Helicopter Squadron),Super Puma",
+   "Type": "Medium Lift Helicopter"
+  },
+  "ko": {
+   "Default": "AS332F Super Puma,AS332F Super Puma",
+   "Squadron1": "AS332F Super Puma Flottille 31F (Fictional),Super Puma",
+   "Squadron2": "AS332F Super Puma HA-1/Armada de Chile (Escuadrón de Helicópteros de Ataque Nº1),Super Puma",
+   "Squadron3": "AS332F Super Puma 2º Esquadrão de Helicópteros de Emprego Geral – HU-2 (2nd Utility Helicopter Squadron),Super Puma",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "fr_as_332m": {
+  "en": {
+   "Default": "AS332M Super Puma,Super Puma",
+   "Squadron1": "AS332M Super Puma 1er RHC/ALAT (1er Régiment d’Hélicoptères de Combat),Super Puma",
+   "Squadron2": "AS332M Super Puma 1/67 Sqn/Armée de l’Air (Escadron d’Hélicoptères 1/67 Pyrénées),Super Puma",
+   "Squadron3": "AS332M Super Puma 402 Escuadrón/Ala 48 (402 Escuadrón de Fuerzas Aéreas – Ala 48),Super Puma",
+   "Type": "Medium Lift Helicopter"
+  },
+  "ko": {
+   "Default": "AS332M Super Puma,AS332M Super Puma",
+   "Squadron1": "AS332M Super Puma 1er RHC/ALAT (1er Régiment d’Hélicoptères de Combat),Super Puma",
+   "Squadron2": "AS332M Super Puma 1/67 Sqn/Armée de l’Air (Escadron d’Hélicoptères 1/67 Pyrénées),Super Puma",
+   "Squadron3": "AS332M Super Puma 402 Escuadrón/Ala 48 (402 Escuadrón de Fuerzas Aéreas – Ala 48),Super Puma",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "fr_as_532c": {
+  "en": {
+   "Default": "AS532C Cougar,Cougar",
+   "Squadron1": "AS532C Cougar 801 Escuadrón/Ala 49 (801 Escuadrón de Fuerzas Aéreas – Ala 49),Cougar",
+   "Squadron2": "AS532C Cougar 802 Escuadrón/Ala 46 (802 Escuadrón de Fuerzas Aéreas – Ala 46),Cougar",
+   "Squadron3": "AS532C Cougar 803 Escuadrón/Ala 48 (803 Escuadrón de Fuerzas Aéreas – Ala 48),Cougar",
+   "Squadron4": "AS532C Cougar BHELMA IV/FAMET (Batallón de Helicópteros de Maniobra IV – Ejército de Tierra),Cougar",
+   "Squadron5": "AS532C Cougar BHELMA VI/FAMET (Batallón de Helicópteros de Maniobra VI – Ejército de Tierra),Cougar",
+   "Type": "Medium Lift Helicopter"
+  },
+  "ko": {
+   "Default": "스페인 AS532 쿠거,스페인 AS532 쿠거",
+   "Squadron1": "AS532 쿠거 기동헬기대대 IV",
+   "Squadron2": "AS532 쿠거 기동헬기대대 VI",
+   "Squadron3": "AS532C Cougar 803 Escuadrón/Ala 48 (803 Escuadrón de Fuerzas Aéreas – Ala 48),Cougar",
+   "Squadron4": "AS532C Cougar BHELMA IV/FAMET (Batallón de Helicópteros de Maniobra IV – Ejército de Tierra),Cougar",
+   "Squadron5": "AS532C Cougar BHELMA VI/FAMET (Batallón de Helicópteros de Maniobra VI – Ejército de Tierra),Cougar",
+   "Type": "중형 수송헬기"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "fr_as_532l": {
+  "en": {
+   "Default": "AS532L Cougar,Cougar",
+   "Squadron1": "AS532L Cougar 4e RHFS/ALAT (French Special Forces Helicopter Regiment),Cougar",
+   "Squadron2": "AS532L Cougar 1/67 Sqn/Armée de l’Air (Escadron d’Hélicoptères 1/67 Pyrénées),Cougar",
+   "Squadron3": "AS532L Cougar 402 Escuadrón/Ala 48 (402 Escuadrón de Fuerzas Aéreas – Ala 48),Cougar",
+   "Type": "Medium Lift Helicopter"
+  },
+  "ko": {
+   "Default": "프랑스 AS532UL 쿠거,프랑스 AS532UL 쿠거",
+   "Squadron1": "AS532UL 쿠거 제4특수부대헬기연대",
+   "Squadron2": "AS532L Cougar 1/67 Sqn/Armée de l’Air (Escadron d’Hélicoptères 1/67 Pyrénées),Cougar",
+   "Squadron3": "AS532L Cougar 402 Escuadrón/Ala 48 (402 Escuadrón de Fuerzas Aéreas – Ala 48),Cougar",
+   "Type": "중형 수송헬기"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "fr_as_532l2": {
+  "en": {
+   "Default": "AS532L2 Cougar,Cougar",
+   "Squadron1": "AS532L2 Cougar 4e RHFS/ALAT (French Special Forces Helicopter Regiment),Cougar",
+   "Squadron2": "AS532L2 Cougar 300 Sqn/DHC (Wildcats),Cougar",
+   "Squadron3": "AS532L2 Cougar 300 Sqn/DHC (Wildcats),Cougar",
+   "Type": "Medium Lift Helicopter"
+  },
+  "ko": {
+   "Default": "네덜란드 AS532U2 쿠거,네덜란드 AS532U2 쿠거",
+   "Squadron1": "AS532U2 쿠거 제300비행대대",
+   "Squadron2": "AS532L2 Cougar 300 Sqn/DHC (Wildcats),Cougar",
+   "Squadron3": "AS532L2 Cougar 300 Sqn/DHC (Wildcats),Cougar",
+   "Type": "중형 수송헬기"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "fr_as_532sc": {
+  "en": {
+   "Default": "AS532SC Cougar,Cougar",
+   "Squadron1": "AS532SC Cougar HA-1/Armada de Chile (Escuadrón de Helicópteros de Ataque Nº1),Cougar",
+   "Type": "Medium Lift Helicopter"
+  },
+  "ko": {
+   "Default": "칠레 AS532SC 쿠거,칠레 AS532SC 쿠거",
+   "Squadron1": "AS532SC 쿠거 해군항공대 HA-1",
+   "Type": "중형 수송헬기"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "fr_camcopters": {
+  "en": {
+   "Default": "Camcopters S-100 (drone helicopter)",
+   "Squadron1": "Camcopters S-100,Camcopters S-100",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "캠콥터 S-100,캠콥터 S-100",
+   "Squadron1": "프랑스 해군 캠콥터 S-100",
+   "Type": "무인 정찰기"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "fr_ec_665_had-e": {
+  "en": {
+   "Default": "EC-665 Tigre",
+   "Squadron1": "EC-665 Tiger",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "프랑스 타이거 HAD,프랑스 타이거 HAD",
+   "Squadron1": "프랑스 육군항공대 타이거 HAD",
+   "Type": "공격헬기"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "fr_ec_725": {
+  "en": {
+   "Default": "H225M(EC725) Caracal,Caracal",
+   "Squadron1": "H225M(EC725) Caracal Escadron d’Hélicoptères 1/67 (“Pyrénées”)(Helicopter Squadron 1/67),Caracal",
+   "Squadron2": "H225M(EC725) Caracal 2º Esquadrão de Helicópteros de Emprego Geral – HU-2 (“Pegasus”)(2nd Utility Helicopter Squadron),Caracal",
+   "Squadron3": "H225M(EC725) Caracal 300 Sqn/DHC (Wildcats),Caracal",
+   "Type": "Medium Lift Helicopter"
+  },
+  "ko": {
+   "Default": "프랑스 EC725 카라칼,프랑스 EC725 카라칼",
+   "Squadron1": "EC725 카라칼 헬기비행대대 1/67 피레네",
+   "Squadron2": "H225M(EC725) Caracal 2º Esquadrão de Helicópteros de Emprego Geral – HU-2 (“Pegasus”)(2nd Utility Helicopter Squadron),Caracal",
+   "Squadron3": "H225M(EC725) Caracal 300 Sqn/DHC (Wildcats),Caracal",
+   "Type": "중형 수송헬기"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "fr_nh90": {
+  "en": {
+   "Default": "NH-90 FR",
+   "Squadron1": "NH-90 Caïman marine,NH-90 Flotille 33F",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "NH90 카이망 마린,NH90 카이망 마린",
+   "Squadron1": "프랑스 해군 NH90 NFH 카이망",
+   "Type": "대잠헬기"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "fr_nh90_tth": {
+  "en": {
+   "Default": "NH-90 TTH FR",
+   "Squadron1": "NH-90 Caïman TTH,NH-90 Caïman TTH",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "NH90 카이망 TTH,NH90 카이망 TTH",
+   "Squadron1": "프랑스 육군항공대 NH90 TTH",
+   "Type": "다목적 헬기"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "fr_nh90_tth_special_forces": {
+  "en": {
+   "Default": "NH-90 Special Forces FR",
+   "Squadron1": "NH-90 Special Forces,NH-90 Special Forces",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "NH90 스탠더드 2,NH90 스탠더드 2",
+   "Squadron1": "프랑스 NH90 TTH 스탠더드 2",
+   "Type": "다목적 헬기"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "fr_sa-319": {
+  "en": {
+   "Default": "SA.316/319 Alouette III,Alouette III",
+   "Squadron1": "Alouette III Flottille 22S, Alouette III",
+   "Squadron2": "Alouette III Flottille 23S, Alouette III",
+   "Squadron3": "Alouette III Flottille 34F, Alouette III",
+   "Squadron4": "Alouette III Flottille 35F, Alouette III",
+   "Squadron5": "Alouette III 1.ª Escuadrilla Aeronaval de Helicópteros, Alouette III",
+   "Squadron6": "Alouette III 1.ª Escuadrilla Aeronaval de Helicópteros, Alouette III",
+   "Squadron7": "Alouette III 1 Μοίρα Ελικοπτέρων Ναυτικού, Alouette III",
+   "Type": "Utility Helicopter"
+  },
+  "ko": {
+   "Default": "알루에트 III,알루에트 III",
+   "Squadron1": "프랑스 해군 알루에트 III",
+   "Squadron2": "Alouette III Flottille 23S, Alouette III",
+   "Squadron3": "Alouette III Flottille 34F, Alouette III",
+   "Squadron4": "Alouette III Flottille 35F, Alouette III",
+   "Squadron5": "Alouette III 1.ª Escuadrilla Aeronaval de Helicópteros, Alouette III",
+   "Squadron6": "Alouette III 1.ª Escuadrilla Aeronaval de Helicópteros, Alouette III",
+   "Squadron7": "Alouette III 1 Μοίρα Ελικοπτέρων Ναυτικού, Alouette III",
+   "Type": "다목적 헬기"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "fr_sa-321": {
+  "en": {
+   "Default": "SA.321G,SA.321",
+   "Squadron1": "SA 321G France, SA.321",
+   "Squadron2": "SA 321G France, SA.321",
+   "Squadron3": "SA 321G France, SA.321",
+   "Squadron4": "SA 321G Iraq, SA.321",
+   "Type": "Heavy Lift Helicopter"
+  },
+  "ko": {
+   "Default": "SA.321 항공기,SA.321 항공기",
+   "Squadron1": "SA 321G France, SA.321",
+   "Squadron2": "SA.321 쉬페르 프렐롱 · SA 321G France, SA.321",
+   "Squadron3": "SA.321 쉬페르 프렐롱 · SA 321G France, SA.321",
+   "Squadron4": "SA 321G Iraq, SA.321",
+   "Type": "대형 수송 헬리콥터,항공기"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "fr_sa-321g_mn": {
+  "en": {
+   "Default": "SA.321G Super Frelon,SA.321G",
+   "Squadron1": "SA.321Gb Super Frelon 33F,SA.321Gb 33F",
+   "Squadron2": "SA.321Gb Super Frelon 32F,SA.321Gb 32F",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "SA.321G Super Frelon 항공기,SA.321G Super Frelon 항공기",
+   "Squadron1": "SA.321Gb Super Frelon 33F,SA.321Gb 33F",
+   "Squadron2": "SA.321Gb Super Frelon 32F,SA.321Gb 32F",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3544945979"
+  ]
+ },
+ "fr_sa-321ga": {
+  "en": {
+   "Default": "SA.321GA,SA.321",
+   "Squadron1": "SA 321GA France, SA.321",
+   "Squadron2": "SA 321GA France, SA.321",
+   "Squadron3": "SA 321GA France, SA.321",
+   "Squadron4": "SA 321GA Iraq, SA.321",
+   "Type": "Heavy Lift Helicopter"
+  },
+  "ko": {
+   "Default": "SA.321GA,SA.321GA",
+   "Squadron1": "SA 321GA France, SA.321",
+   "Squadron2": "SA.321GA 쉬페르 프렐롱 · SA 321GA France, SA.321",
+   "Squadron3": "SA.321GA 쉬페르 프렐롱 · SA 321GA France, SA.321",
+   "Squadron4": "SA 321GA Iraq, SA.321",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "fr_sa_342_gazelle": {
+  "en": {
+   "Default": "SA-342 Gazelle",
+   "Squadron1": "SA-342 Gazelle",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "SA342 가젤,SA342 가젤",
+   "Squadron1": "프랑스 육군항공대 SA342 가젤",
+   "Type": "공격헬기"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "fr_sa_342_gazelle_special_forces": {
+  "en": {
+   "Default": "SA-342 Gazelle Special forces",
+   "Squadron1": "SA-342 Gazelle Special forces",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "SA-342 Gazelle Special forces,SA-342 Gazelle Special forces",
+   "Squadron1": "SA-342 Gazelle Special forces",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "fr_sea_lynx": {
+  "en": {
+   "Default": "Sea Lynx MK.2,Sea Lynx MK.2",
+   "Squadron1": "Flottile 34F",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "프랑스 시 링스 Mk2,프랑스 시 링스 Mk2",
+   "Squadron1": "프랑스 해군 시 링스 Mk2 해군항공대 34F",
+   "Type": "대잠헬기"
+  },
+  "sources": [
+   "3455931957"
+  ]
+ },
+ "fr_sea_lynx_4": {
+  "en": {
+   "Default": "Sea Lynx MK.4,Sea Lynx MK.4",
+   "Squadron1": "Flottile 34F(Early)",
+   "Squadron2": "Flottile 34F(Late)",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "프랑스 시 링스 Mk4,프랑스 시 링스 Mk4",
+   "Squadron1": "프랑스 해군 시 링스 Mk4 해군항공대 34F",
+   "Squadron2": "프랑스 해군 시 링스 Mk4 해군항공대 34F (후기)",
+   "Type": "대잠헬기"
+  },
+  "sources": [
+   "3455931957"
+  ]
+ },
+ "fr_vsr700": {
+  "en": {
+   "Default": "VSR 700 (drone helicopter)",
+   "Squadron1": "VSR 700,VSR 700",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "VSR 700 (drone helicopter),VSR 700 (drone helicopter)",
+   "Squadron1": "VSR 700,VSR 700",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "ger_nh90_tth": {
+  "en": {
+   "Default": "NH-90 GER",
+   "Squadron1": "NH-90 TTH, NH-90 TTH",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "독일 NH90 TTH,독일 NH90 TTH",
+   "Squadron1": "독일 육군항공대 NH90 TTH",
+   "Type": "다목적 헬기"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "ger_sea king": {
+  "en": {
+   "Default": "Westland Mk.41,Sea King",
+   "Squadron1": "Marinegeschwader 1",
+   "Squadron2": "Marinegeschwader 2",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "Westland Mk.41,Westland Mk.41",
+   "Squadron1": "Marinegeschwader 1",
+   "Squadron2": "Marinegeschwader 2",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3384271653"
+  ]
+ },
+ "ger_sea_lynx_mk88": {
+  "en": {
+   "Default": "Sea Lynx MK88A,Sea Lynx MK88A",
+   "Squadron1": "Marinefliegergeschwader 5",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "독일 시 링스 Mk.88,시 링스 Mk.88",
+   "Squadron1": "Marinefliegergeschwader 5",
+   "Type": "대잠헬기"
+  },
+  "sources": [
+   "3575847216"
+  ]
+ },
+ "ger_sea_lynx_mk88a": {
+  "en": {
+   "Default": "Sea Lynx MK88A,Sea Lynx MK88A",
+   "Squadron1": "Marinefliegergeschwader 5",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "Sea Lynx MK88A,Sea Lynx MK88A",
+   "Squadron1": "Marinefliegergeschwader 5",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3519333397"
+  ]
+ },
+ "ger_westland lynx": {
+  "en": {
+   "Default": "Westland Lynx,Westland Lynx",
+   "Squadron1": "Marinegeschwader 1",
+   "Squadron2": "Marinegeschwader 2",
+   "Squadron3": "Marinegeschwader 3",
+   "Squadron4": "Marinegeschwader 4",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "Westland Lynx,Westland Lynx",
+   "Squadron1": "Marinegeschwader 1",
+   "Squadron2": "Marinegeschwader 2",
+   "Squadron3": "Marinegeschwader 3",
+   "Squadron4": "Marinegeschwader 4",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3384271653"
+  ]
+ },
+ "gre_ab212": {
+  "en": {
+   "Default": "AB-212ASW/EW,AB-212ASW/EW",
+   "Squadron1": "1st Navy Helicopter Squadron,AB-212",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "그리스 AB-212ASW,그리스 AB-212ASW",
+   "Squadron1": "그리스 해군 AB-212ASW",
+   "Type": "대잠헬기"
+  },
+  "sources": [
+   "3410241885"
+  ]
+ },
+ "gre_nh90_tth": {
+  "en": {
+   "Default": "NH-90 GREE",
+   "Squadron1": "NH-90 TTH,NH-90 TTH",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "NH90 TTH 헬기,NH90 TTH 헬기",
+   "Squadron1": "NH-90 TTH,NH-90 TTH",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "hn_mh-60r": {
+  "en": {
+   "Default": "MH-60R Seahawk (Hellenic Navy),Romeo",
+   "Squadron1": "1st Naval Helicopter Squadron,HN",
+   "Type": "Maritime Helicopter"
+  },
+  "ko": {
+   "Default": "MH-60R 시호크,MH-60R 시호크",
+   "Squadron1": "1st Naval Helicopter Squadron,HN",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3842577610"
+  ]
+ },
+ "idn_alouette_ii": {
+  "en": {
+   "Default": "SA.313 Alouette II,Alouette II",
+   "Squadron1": "SA.313 Alouette II Skadron Udara 400,SA.313",
+   "Type": "Utility Helicopter"
+  },
+  "ko": {
+   "Default": "SA.313 알루에트 II,SA.313 알루에트 II",
+   "Squadron1": "SA.313 Alouette II Skadron Udara 400,SA.313",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3657177519"
+  ]
+ },
+ "idn_z-8": {
+  "en": {
+   "Default": "Z-8I,Z-8I",
+   "Squadron1": "Z-8I Skadron Udara 801,Z-8I",
+   "Type": "Heavy Lift Helicopter"
+  },
+  "ko": {
+   "Default": "Z-8I,Z-8I",
+   "Squadron1": "Z-8I Skadron Udara 801,Z-8I",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3574957049"
+  ]
+ },
+ "ina_seakingmk42": {
+  "en": {
+   "Default": "Westland Sea King Mk42 Indian Navy,Sea King Mk42",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "시킹 Mk.42,시킹 Mk.42",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3473957351"
+  ]
+ },
+ "ina_seakingmk42b": {
+  "en": {
+   "Default": "Westland Sea King Mk42B Indian Navy,Sea King Mk42B",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "시킹 Mk.42B,시킹 Mk.42B",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3473957351"
+  ]
+ },
+ "ina_seakingmk42c": {
+  "en": {
+   "Default": "Westland Sea King Mk42C Indian Navy,Sea King Mk42C",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "시킹 Mk.42C,시킹 Mk.42C",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3473957351"
+  ]
+ },
+ "it_nh90_tth": {
+  "en": {
+   "Default": "UH-90 IT",
+   "Squadron1": "UH-90 TTH, UH-90 TTH",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "UH-90A NH90 TTH 헬기,UH-90A NH90 TTH 헬기",
+   "Squadron1": "UH-90 TTH, UH-90 TTH",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "ita_sh-101a": {
+  "en": {
+   "Default": "SH-101A,SH-101A",
+   "Squadron1": "SH-101A 1° Gruppo Elicotteri,SH-101A",
+   "Squadron2": "SH-101A 3° Gruppo Elicotteri,SH-101A",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "SH-101A 멀린,SH-101A 멀린",
+   "Squadron1": "SH-101A 1° Gruppo Elicotteri,SH-101A",
+   "Squadron2": "SH-101A 3° Gruppo Elicotteri,SH-101A",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3488139470"
+  ]
+ },
+ "ita_sh90": {
+  "en": {
+   "Default": "SH-90 IT",
+   "Squadron1": "SH-90, SH-90 4th Helicopter Squadron",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "SH-90A NH90 NFH 헬기,SH-90A NH90 NFH 헬기",
+   "Squadron1": "SH-90, SH-90 4th Helicopter Squadron",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "jgsdf_mv-22b": {
+  "en": {
+   "Default": "MV-22B,MV-22B",
+   "Squadron1": "MV-22B 107th Squadron,MV-22B",
+   "Squadron2": "MV-22B 108th Squadron,MV-22B",
+   "Type": "Transport"
+  },
+  "ko": {
+   "Default": "MV-22B 오스프리,MV-22B 오스프리",
+   "Squadron1": "MV-22B 107th Squadron,MV-22B",
+   "Squadron2": "MV-22B 108th Squadron,MV-22B",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3695809489"
+  ]
+ },
+ "jmsdf_ch53_standalone": {
+  "en": {
+   "Default": "CH-53E JMSDF,CH-53E",
+   "Squadron1": "CH-53E JMSDF,CH-53E",
+   "Type": "Naval helicopter"
+  },
+  "ko": {
+   "Default": "MH-53E 시드래곤,MH-53E 시드래곤",
+   "Squadron1": "CH-53E JMSDF,CH-53E",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3801363152"
+  ]
+ },
+ "jmsdf_kv_107ii_4": {
+  "en": {
+   "Default": "KV-107II-4,KV-107II-4",
+   "Squadron1": "KV-107II-4,KV-107II-4",
+   "Type": "Medium Lift Helicopter"
+  },
+  "ko": {
+   "Default": "KV-107II-4 버톨,KV-107II-4 버톨",
+   "Squadron1": "KV-107II-4,KV-107II-4",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3413868677"
+  ]
+ },
+ "jmsdf_kv_107iia_3": {
+  "en": {
+   "Default": "KV-107IIA-3,KV-107IIA-3",
+   "Squadron1": "KV-107IIA-3,KV-107IIA-3",
+   "Type": "Medium Lift Helicopter"
+  },
+  "ko": {
+   "Default": "KV-107IIA-3 버톨,KV-107IIA-3 버톨",
+   "Squadron1": "KV-107IIA-3,KV-107IIA-3",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3413868677"
+  ]
+ },
+ "jmsdf_sh-60j": {
+  "en": {
+   "Default": "SH-60J,SH-60J",
+   "Squadron1": "SH-60J HS-21 '211 Flight',SH-60J",
+   "Squadron2": "SH-60J HS-22 '221 Flight',SH-60J",
+   "Squadron3": "SH-60J HS-23 '231 Flight',SH-60J",
+   "Squadron4": "SH-60J HS-24 '241 Flight',SH-60J",
+   "Squadron5": "SH-60J HS-25 '251 Flight',SH-60J",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "SH-60J 시호크,SH-60J 시호크",
+   "Squadron1": "SH-60J HS-21 '211 Flight',SH-60J",
+   "Squadron2": "SH-60J HS-22 '221 Flight',SH-60J",
+   "Squadron3": "SH-60J HS-23 '231 Flight',SH-60J",
+   "Squadron4": "SH-60J HS-24 '241 Flight',SH-60J",
+   "Squadron5": "SH-60J HS-25 '251 Flight',SH-60J",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3695809489"
+  ]
+ },
+ "jmsdf_sh-60k": {
+  "en": {
+   "Default": "SH-60K,SH-60K",
+   "Squadron1": "SH-60K HS-21 '212 Flight',SH-60K",
+   "Squadron2": "SH-60K HS-22 '222 Flight',SH-60K",
+   "Squadron3": "SH-60K HS-23 '232 Flight',SH-60K",
+   "Squadron4": "SH-60K HS-24 '242 Flight',SH-60K",
+   "Squadron5": "SH-60K HS-25 '252 Flight',SH-60K",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "SH-60K 시호크,SH-60K 시호크",
+   "Squadron1": "SH-60K HS-21 '212 Flight',SH-60K",
+   "Squadron2": "SH-60K HS-22 '222 Flight',SH-60K",
+   "Squadron3": "SH-60K HS-23 '232 Flight',SH-60K",
+   "Squadron4": "SH-60K HS-24 '242 Flight',SH-60K",
+   "Squadron5": "SH-60K HS-25 '252 Flight',SH-60K",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3695809489"
+  ]
+ },
+ "js_sh-60l": {
+  "en": {
+   "Default": "Mitsubishi SH-60L,SH-60L",
+   "Squadron1": "JMSDF 8402,8402",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "SH-60L 전시 연구형,SH-60L 전시 연구형",
+   "Squadron1": "JMSDF 8402,8402",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3834767649"
+  ]
+ },
+ "ls_ka-27": {
+  "en": {
+   "Default": "Ka-28,Ka-28",
+   "Squadron1": "Ka-28 (12th Shipborne Helicopter Regiment),Ka-28",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "Ka-28 헬릭스,Ka-28 헬릭스",
+   "Squadron1": "Ka-28 (12th Shipborne Helicopter Regiment),Ka-28",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3798136099"
+  ]
+ },
+ "ls_z-8aew": {
+  "en": {
+   "Default": "Z-8AEW,Z-8AEW",
+   "Squadron1": "Z-8AEW,Z-8AEW",
+   "Squadron2": "Z-8AEW,Z-8AEW",
+   "Type": "AEW&C"
+  },
+  "ko": {
+   "Default": "Z-8 계열 조기경보헬기,Z-8 계열 조기경보헬기",
+   "Squadron1": "Z-8AEW,Z-8AEW",
+   "Squadron2": "Z-8AEW,Z-8AEW",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3798136099"
+  ]
+ },
+ "ls_z-8e": {
+  "en": {
+   "Default": "Z-8,Z-8",
+   "Squadron1": "Z-8,Z-8",
+   "Squadron2": "Z-8,Z-8",
+   "Squadron3": "Z-8,Z-8",
+   "Squadron4": "Z-8,Z-8",
+   "Squadron5": "Z-8,Z-8",
+   "Squadron6": "Z-8,Z-8",
+   "Squadron7": "Z-8,Z-8",
+   "Squadron8": "Z-8,Z-8",
+   "Type": "Heavy Lift Helicopter"
+  },
+  "ko": {
+   "Default": "창허 Z-8,창허 Z-8",
+   "Squadron1": "Z-8,Z-8",
+   "Squadron2": "Z-8,Z-8",
+   "Squadron3": "Z-8,Z-8",
+   "Squadron4": "Z-8,Z-8",
+   "Squadron5": "Z-8,Z-8",
+   "Squadron6": "Z-8,Z-8",
+   "Squadron7": "Z-8,Z-8",
+   "Squadron8": "Z-8,Z-8",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3798136099"
+  ]
+ },
+ "mm_ab212": {
+  "en": {
+   "Default": "AB.212ASW,AB.212ASW",
+   "Squadron1": "AB.212ASW 2° Gruppo Elicotteri,AB.212ASW",
+   "Squadron2": "AB.212ASW 4° Gruppo Elicotteri,AB.212ASW",
+   "Squadron3": "AB.212ASW 5° Gruppo Elicotteri,AB.212ASW",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "AB.212 ASW 초기형,AB.212 ASW 초기형",
+   "Squadron1": "AB.212ASW 2° Gruppo Elicotteri,AB.212ASW",
+   "Squadron2": "AB.212ASW 4° Gruppo Elicotteri,AB.212ASW",
+   "Squadron3": "AB.212ASW 5° Gruppo Elicotteri,AB.212ASW",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3505420313"
+  ]
+ },
+ "mm_ab212_91": {
+  "en": {
+   "Default": "AB.212ASW,AB.212ASW",
+   "Squadron1": "AB.212ASW 2° Gruppo Elicotteri,AB.212ASW",
+   "Squadron2": "AB.212ASW 4° Gruppo Elicotteri,AB.212ASW",
+   "Squadron3": "AB.212ASW 5° Gruppo Elicotteri,AB.212ASW",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "AB.212 ASW 후기형,AB.212 ASW 후기형",
+   "Squadron1": "AB.212ASW 2° Gruppo Elicotteri,AB.212ASW",
+   "Squadron2": "AB.212ASW 4° Gruppo Elicotteri,AB.212ASW",
+   "Squadron3": "AB.212ASW 5° Gruppo Elicotteri,AB.212ASW",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3505420313"
+  ]
+ },
+ "mm_ab47j": {
+  "en": {
+   "Default": "AB.47J-3,AB.47J-3",
+   "Squadron1": "AB.47J-3 1° Gruppo Elicotteri,AB.47J-3",
+   "Squadron2": "AB.47J-3 5° Gruppo Elicotteri,AB.47J-3",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "아구스타벨 AB.47J-3,아구스타벨 AB.47J-3",
+   "Squadron1": "AB.47J-3 1° Gruppo Elicotteri,AB.47J-3",
+   "Squadron2": "AB.47J-3 5° Gruppo Elicotteri,AB.47J-3",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3505420313"
+  ]
+ },
+ "mm_sh-3": {
+  "en": {
+   "Default": "ASH-3D,ASH-3D",
+   "Squadron1": "ASH-3D 1° Gruppo Elicotteri,ASH-3D",
+   "Squadron2": "ASH-3D 3° Gruppo Elicotteri,ASH-3D",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "ASH-3D 시킹 초기형,ASH-3D 시킹 초기형",
+   "Squadron1": "ASH-3D 1° Gruppo Elicotteri,ASH-3D",
+   "Squadron2": "ASH-3D 3° Gruppo Elicotteri,ASH-3D",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3505420313"
+  ]
+ },
+ "mm_sh-3_91": {
+  "en": {
+   "Default": "ASH-3D,ASH-3D",
+   "Squadron1": "ASH-3D 1° Gruppo Elicotteri,ASH-3D",
+   "Squadron2": "ASH-3D 3° Gruppo Elicotteri,ASH-3D",
+   "Squadron3": "ASH-3D 4° Gruppo Elicotteri,ASH-3D",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "ASH-3D 시킹 후기형,ASH-3D 시킹 후기형",
+   "Squadron1": "ASH-3D 1° Gruppo Elicotteri,ASH-3D",
+   "Squadron2": "ASH-3D 3° Gruppo Elicotteri,ASH-3D",
+   "Squadron3": "ASH-3D 4° Gruppo Elicotteri,ASH-3D",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3505420313"
+  ]
+ },
+ "nl_nh90": {
+  "en": {
+   "Default": "NH-90 NL",
+   "Squadron1": "NH-90,NH-90 860 Squadron",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "NH90 NFH 헬기,NH90 NFH 헬기",
+   "Squadron1": "NH-90,NH-90 860 Squadron",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "nl_nh90_tth": {
+  "en": {
+   "Default": "NH-90 TTH NL",
+   "Squadron1": "NH-90 TTH,NH-90 TTH 860 Squadron",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "NH90 TNFH 헬기,NH90 TNFH 헬기",
+   "Squadron1": "NH-90 TTH,NH-90 TTH 860 Squadron",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "nl_sea_lynx": {
+  "en": {
+   "Default": "SH-14B,Sea Lynx SH-14B",
+   "Squadron1": "Marineluchtvaartdienst",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "SH-14B 시 링스,SH-14B 시 링스",
+   "Squadron1": "Marineluchtvaartdienst",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3455931957"
+  ]
+ },
+ "nl_sea_lynx_d": {
+  "en": {
+   "Default": "SH-14C,Sea Lynx SH-14C",
+   "Squadron1": "Marineluchtvaartdienst",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "SH-14C 시 링스,SH-14C 시 링스",
+   "Squadron1": "Marineluchtvaartdienst",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3455931957"
+  ]
+ },
+ "phl_h-76": {
+  "en": {
+   "Default": "AUH-76,AUH-76",
+   "Squadron1": "AUH-76 15th Strike Wing 'Firebirds',AUH-76",
+   "Squadron2": "AW109E LAH 19th Attack Squadron,AW109E",
+   "Type": "Attack Helicopter"
+  },
+  "ko": {
+   "Default": "AUH-76 이글,AUH-76 이글",
+   "Squadron1": "AUH-76 15th Strike Wing 'Firebirds',AUH-76",
+   "Squadron2": "AW109E LAH 19th Attack Squadron,AW109E",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3752415457"
+  ]
+ },
+ "pkna_seakingmk45": {
+  "en": {
+   "Default": "Westland Sea King Mk45 Pakistan Navy,Sea King Mk45",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "시킹 Mk.45,시킹 Mk.45",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3473957351"
+  ]
+ },
+ "pkna_seakingmk45a": {
+  "en": {
+   "Default": "Westland Sea King Mk45A Pakistan Navy,Sea King Mk45A",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "시킹 Mk.45A,시킹 Mk.45A",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3473957351"
+  ]
+ },
+ "plan_ka-28": {
+  "en": {
+   "Default": "Ka-28,Ka-28",
+   "Squadron1": "Ka-28,Ka-28",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "카모프-28,카모프-28",
+   "Squadron1": "Ka-28,Ka-28",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3775128499"
+  ]
+ },
+ "plan_ka-31": {
+  "en": {
+   "Default": "Ka-31,Ka-31",
+   "Squadron1": "Ka-31,Ka-31",
+   "Type": "AEW Helicopter"
+  },
+  "ko": {
+   "Default": "카모프 Ka-31,카모프 Ka-31",
+   "Squadron1": "중국 해군 Ka-31 조기경보헬기,중국 해군 Ka-31 조기경보헬기",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3775128499"
+  ]
+ },
+ "plan_ka_28": {
+  "en": {
+   "Default": "Ka-28 Helix-A,Ka-28",
+   "Squadron1": "Ka-28,Ka-28",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "Ka-28 Helix-A,Ka-28 Helix-A",
+   "Squadron1": "Ka-28,Ka-28",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3413868677"
+  ]
+ },
+ "plan_ka_28_mod": {
+  "en": {
+   "Default": "Ka-28F Helix-B,Ka-28F",
+   "Squadron1": "Ka-28F,Ka-28F",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "Ka-28F Helix-B,Ka-28F Helix-B",
+   "Squadron1": "Ka-28F,Ka-28F",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3413868677"
+  ]
+ },
+ "plan_z-18fa": {
+  "en": {
+   "Default": "Z-18FA,Z-18FA",
+   "Squadron1": "Z-18FA,Z-18FA",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "Z-18FA 헬기,Z-18FA 헬기",
+   "Squadron1": "Z-18FA,Z-18FA",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3775128499"
+  ]
+ },
+ "plan_z-18ja": {
+  "en": {
+   "Default": "Z-18JA,Z-18JA",
+   "Squadron1": "Z-18JA,Z-18JA",
+   "Type": "AEW Helicopter"
+  },
+  "ko": {
+   "Default": "Z-18JA,Z-18JA",
+   "Squadron1": "Z-18JA,Z-18JA",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3775128499"
+  ]
+ },
+ "plan_z-18y": {
+  "en": {
+   "Default": "Z-18Y,Z-18Y",
+   "Squadron1": "Z-18Y,Z-18Y",
+   "Type": "SAR Helicopter"
+  },
+  "ko": {
+   "Default": "Z-18Y 헬기,Z-18Y 헬기",
+   "Squadron1": "Z-18Y,Z-18Y",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3775128499"
+  ]
+ },
+ "plan_z-20f": {
+  "en": {
+   "Default": "Z-20F,Z-20F",
+   "Squadron1": "Z-20F,Z-20F",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "Z-20F 전시 도입,Z-20F 전시 도입",
+   "Squadron1": "Z-20F,Z-20F",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3775128499"
+  ]
+ },
+ "plan_z-8j": {
+  "en": {
+   "Default": "Z-8J,Z-8J",
+   "Squadron1": "Z-8J,Z-8J",
+   "Type": "SAR Helicopter"
+  },
+  "ko": {
+   "Default": "Z-8J 헬기,Z-8J 헬기",
+   "Squadron1": "Z-8J,Z-8J",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3775128499"
+  ]
+ },
+ "plan_z-9c": {
+  "en": {
+   "Default": "Z-9C,Z-9C",
+   "Squadron1": "Z-9C,Z-9C",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "Z-9C 헬기,Z-9C 헬기",
+   "Squadron1": "Z-9C,Z-9C",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3775128499"
+  ]
+ },
+ "plan_z-9ce": {
+  "en": {
+   "Default": "Z-9CE,Z-9CE",
+   "Squadron1": "Z-9CE,Z-9CE",
+   "Type": "Utility Helicopter"
+  },
+  "ko": {
+   "Default": "Z-9EC 헬기,Z-9EC 헬기",
+   "Squadron1": "Z-9CE,Z-9CE",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3812140001"
+  ]
+ },
+ "plan_z-9d": {
+  "en": {
+   "Default": "Z-9D,Z-9D",
+   "Squadron1": "Z-9D,Z-9D",
+   "Squadron2": "Z-9D PLANAF College,Z-9D",
+   "Squadron3": "Z-9D SAR,Z-9D",
+   "Type": "Utility Helicopter"
+  },
+  "ko": {
+   "Default": "Z-9D 헬기,Z-9D 헬기",
+   "Squadron1": "Z-9D,Z-9D",
+   "Squadron2": "Z-9D PLANAF College,Z-9D",
+   "Squadron3": "Z-9D SAR,Z-9D",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3775128499"
+  ]
+ },
+ "plan_z-9f": {
+  "en": {
+   "Default": "Z-9F,Z-9F",
+   "Squadron1": "Z-9F,Z-9F",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "Z-9F 헬기,Z-9F 헬기",
+   "Squadron1": "Z-9F,Z-9F",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3775128499"
+  ]
+ },
+ "plan_z-9f_(2020)": {
+  "en": {
+   "Default": "Z-9F (2025),Z-9F",
+   "Squadron1": "Z-9F,Z-9F",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "Z-9F (2025),Z-9F (2025)",
+   "Squadron1": "중국 해군 Z-9F (2020년형),중국 해군 Z-9F (2020년형)",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3775128499"
+  ]
+ },
+ "planaf_lw1_z20j": {
+  "en": {
+   "Default": "Z-20J (Liaowang),Z-20J",
+   "Squadron1": "Liaowang Z-20J,Z-20J",
+   "Type": "Search-and-rescue and transport helicopter"
+  },
+  "ko": {
+   "Default": "Z-20J (Liaowang),Z-20J (Liaowang)",
+   "Squadron1": "Liaowang Z-20J,Z-20J",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3800765787"
+  ]
+ },
+ "planaf_z-20j": {
+  "en": {
+   "Default": "Z-20J,Z-20J",
+   "Squadron1": "Z-20J Naval Variant,Z-20J",
+   "Type": "Utility helicopter"
+  },
+  "ko": {
+   "Default": "Z-20J 헬기,Z-20J 헬기",
+   "Squadron1": "Z-20J Naval Variant,Z-20J",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3774572038"
+  ]
+ },
+ "pns_sh-3h": {
+  "en": {
+   "Default": "SH-3H,SH-3H",
+   "Squadron1": "SH-3H,SH-3H",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "SH-3H,SH-3H",
+   "Squadron1": "SH-3H,SH-3H",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3812140001"
+  ]
+ },
+ "raac_ah_mk_1": {
+  "en": {
+   "Default": "Apache AH.1,Apache",
+   "Squadron1": "Apache AH.1 653 Sqn,Apache",
+   "Squadron2": "Apache AH.1 656 Sqn,Apache",
+   "Squadron3": "Apache AH.1 662 Sqn,Apache",
+   "Squadron4": "Apache AH.1 663 Sqn,Apache",
+   "Squadron5": "Apache AH.1 664 Sqn,Apache",
+   "Squadron6": "Apache AH.1 673 Sqn,Apache",
+   "Type": "Attack Helicopter"
+  },
+  "ko": {
+   "Default": "아파치 AH.1,아파치 AH.1",
+   "Squadron1": "영국 육군 아파치 AH.1",
+   "Squadron2": "Apache AH.1 656 Sqn,Apache",
+   "Squadron3": "Apache AH.1 662 Sqn,Apache",
+   "Squadron4": "Apache AH.1 663 Sqn,Apache",
+   "Squadron5": "Apache AH.1 664 Sqn,Apache",
+   "Squadron6": "Apache AH.1 673 Sqn,Apache",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3599752717"
+  ]
+ },
+ "raac_lynx_ah7": {
+  "en": {
+   "Default": "Lynx AH.7,Lynx",
+   "Squadron1": "Lynx AH.7 651 Sqn,Lynx",
+   "Squadron2": "Lynx AH.7 655 Sqn,Lynx",
+   "Squadron3": "Lynx AH.7 656 Sqn,Lynx",
+   "Squadron4": "Lynx AH.7 661 Sqn,Lynx",
+   "Squadron5": "Lynx AH.7 662 Sqn,Lynx",
+   "Squadron6": "Lynx AH.7 672 Sqn,Lynx",
+   "Squadron7": "Lynx AH.7 874 Sqn,Lynx",
+   "Type": "Attack Helicopter"
+  },
+  "ko": {
+   "Default": "링스 AH.7,링스 AH.7",
+   "Squadron1": "영국 육군 링스 AH.7",
+   "Squadron2": "Lynx AH.7 655 Sqn,Lynx",
+   "Squadron3": "Lynx AH.7 656 Sqn,Lynx",
+   "Squadron4": "Lynx AH.7 661 Sqn,Lynx",
+   "Squadron5": "Lynx AH.7 662 Sqn,Lynx",
+   "Squadron6": "Lynx AH.7 672 Sqn,Lynx",
+   "Squadron7": "Lynx AH.7 874 Sqn,Lynx",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3599752717"
+  ]
+ },
+ "ran_as350": {
+  "en": {
+   "Default": "AS.350BA (Trainer), AS.350BA",
+   "Squadron1": "AS350BA 723 Sqn RAN,723 Sqn",
+   "Type": "Helicopter,Utility Helicopter"
+  },
+  "ko": {
+   "Default": "호주 AS350BA 스쿼럴,호주 AS350BA 스쿼럴",
+   "Squadron1": "호주 해군 제723비행대",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3455404959"
+  ]
+ },
+ "ran_as350_recon": {
+  "en": {
+   "Default": "AS.350BA (Recon), AS.350BA",
+   "Squadron1": "AS350BA 723 Sqn RAN,723 Sqn",
+   "Type": "Helicopter,Recon Helicopter"
+  },
+  "ko": {
+   "Default": "AS.350BA (Recon) 항공기,AS.350BA (Recon) 항공기",
+   "Squadron1": "AS350BA 723 Sqn RAN,723 Sqn",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3455404959"
+  ]
+ },
+ "ran_h34": {
+  "en": {
+   "Default": "Wessex HAS.31B, Wessex",
+   "Squadron1": "Wessex HAS.31B 817 Sqn RAN,817 Sqn",
+   "Type": "Helicopter,ASW Helicopter"
+  },
+  "ko": {
+   "Default": "웨식스 HAS.31B,웨식스 HAS.31B",
+   "Squadron1": "호주 해군 제817비행대 웨식스,호주 해군 웨식스",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3574957049"
+  ]
+ },
+ "ran_h34-84c": {
+  "en": {
+   "Default": "Wessex HU.5A, Wessex HU.5A",
+   "Squadron1": "Wessex HU.5A 818 Sqn RAN,818 Sqn",
+   "Type": "Utility Helicopter"
+  },
+  "ko": {
+   "Default": "Wessex HU.5A,Wessex HU.5A",
+   "Squadron1": "Wessex HU.5A 818 Sqn RAN,818 Sqn",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3574957049"
+  ]
+ },
+ "ran_h34-asw": {
+  "en": {
+   "Default": "Wessex HAS.31B (Late), Wessex",
+   "Squadron1": "Wessex HAS.31B 817 Sqn RAN,817 Sqn",
+   "Squadron2": "Wessex HAS.31B 808 Sqn RAN,808 Sqn",
+   "Type": "Helicopter,ASW Helicopter"
+  },
+  "ko": {
+   "Default": "Wessex HAS.31B (Late),Wessex HAS.31B (Late)",
+   "Squadron1": "Wessex HAS.31B 817 Sqn RAN,817 Sqn",
+   "Squadron2": "Wessex HAS.31B 808 Sqn RAN,808 Sqn",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3574957049"
+  ]
+ },
+ "ran_h34_sar": {
+  "en": {
+   "Default": "Wessex HAS.31B SAR, Wessex",
+   "Squadron1": "Wessex HAS.31B Ship's Flight,SAR Flight",
+   "Type": "SAR Helicopter"
+  },
+  "ko": {
+   "Default": "웨식스 HAS.31B 구조·지원형,웨식스 HAS.31B 구조·지원형",
+   "Squadron1": "호주 웨식스 구조헬기 · Wessex HAS.31B Ship's Flight,SAR Flight",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3574957049"
+  ]
+ },
+ "ran_mh-60r": {
+  "en": {
+   "Default": "MH-60R RAN,MH-60R RAN",
+   "Squadron1": "MH-60R 816 Squadron,816 Sqn",
+   "Squadron2": "MH-60R 808 Squadron,808 Sqn",
+   "Type": "Helicopter,ASW Helicopter"
+  },
+  "ko": {
+   "Default": "호주 MH-60R 로미오,호주 MH-60R 로미오",
+   "Squadron1": "호주 해군 제816비행대",
+   "Squadron2": "MH-60R 808 Squadron,808 Sqn",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3820759806"
+  ]
+ },
+ "ran_s-70b-2_seahawk": {
+  "en": {
+   "Default": "S-70B-2, S-70B-2",
+   "Squadron1": "S-70B-2 816 Sqn RAN,816 Sqn",
+   "Type": "Helicopter,ASW Helicopter"
+  },
+  "ko": {
+   "Default": "호주 S-70B-2 시호크 초기형,호주 S-70B-2 시호크 초기형",
+   "Squadron1": "S-70B-2 816 Sqn RAN,816 Sqn",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3455404959"
+  ]
+ },
+ "ran_s-70b-2_seahawk_late": {
+  "en": {
+   "Default": "S-70B-2 Seahawk,S-70B-2",
+   "Squadron1": "S-70B-2 816 Sqn RAN,816 Sqn",
+   "Type": "Helicopter,ASW Helicopter"
+  },
+  "ko": {
+   "Default": "호주 S-70B-2 시호크 개량형,호주 S-70B-2 시호크 개량형",
+   "Squadron1": "S-70B-2 816 Sqn RAN,816 Sqn",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3574957049"
+  ]
+ },
+ "ran_s-70b-2_seahawk_modern": {
+  "en": {
+   "Default": "S-70B-2 Seahawk,S-70B-2",
+   "Squadron1": "S-70B-2 816 Sqn RAN,816 Sqn",
+   "Type": "Helicopter,ASW Helicopter"
+  },
+  "ko": {
+   "Default": "S-70B-2 Seahawk,S-70B-2 Seahawk",
+   "Squadron1": "S-70B-2 816 Sqn RAN,816 Sqn",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3574957049"
+  ]
+ },
+ "ran_scout": {
+  "en": {
+   "Default": "Scout AH.1,Scout",
+   "Squadron1": "Scout HAS.1 723 Sqn RAN,723 Sqn",
+   "Type": "Utility Helicopter"
+  },
+  "ko": {
+   "Default": "호주 웨스트랜드 스카우트 AH.1,호주 웨스트랜드 스카우트 AH.1",
+   "Squadron1": "호주 해군 제723비행대",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3455404959"
+  ]
+ },
+ "ran_sea_king_aew2": {
+  "en": {
+   "Default": "Sea King AEW.2A (Fict),Sea King AEW.2A",
+   "Squadron1": "Sea King AEW.2A 849 Sqn RAN,849 Sqn",
+   "Type": "Helicopter,AEW Helicopter"
+  },
+  "ko": {
+   "Default": "Sea King AEW.2A (Fict),Sea King AEW.2A (Fict)",
+   "Squadron1": "호주 해군 제817비행대 시 킹 AEW.2,호주 해군 시 킹 AEW.2",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3455404959"
+  ]
+ },
+ "ran_sea_king_aew5": {
+  "en": {
+   "Default": "Sea King AEW.5A,Sea King AEW.5A",
+   "Squadron1": "Sea King AEW.5A 849 Sqn RAN,849 Sqn",
+   "Type": "Helicopter,AEW Helicopter"
+  },
+  "ko": {
+   "Default": "Sea King AEW.5A,Sea King AEW.5A",
+   "Squadron1": "Sea King AEW.5A 849 Sqn RAN,849 Sqn",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3574957049"
+  ]
+ },
+ "ran_sea_lynx": {
+  "en": {
+   "Default": "Sea Lynx Mk.20,Sea Lynx",
+   "Squadron1": "Mk.20 808 Sqn RAN,808 Sqn",
+   "Type": "Helicopter,ASW Helicopter"
+  },
+  "ko": {
+   "Default": "Sea Lynx Mk.20,Sea Lynx Mk.20",
+   "Squadron1": "Mk.20 808 Sqn RAN,808 Sqn",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3574957049"
+  ]
+ },
+ "ran_sea_lynx_3": {
+  "en": {
+   "Default": "Sea Lynx Mk.20A,Sea Lynx",
+   "Squadron1": "Mk.20A 808 Squadron RAN,808 Sqn",
+   "Type": "Helicopter,ASW Helicopter"
+  },
+  "ko": {
+   "Default": "호주 슈퍼 링스 입찰 전시 연구,호주 슈퍼 링스 입찰 전시 연구",
+   "Squadron1": "Mk.20A 808 Squadron RAN,808 Sqn",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3820759806"
+  ]
+ },
+ "ran_sea_lynx_3_late": {
+  "en": {
+   "Default": "Sea Lynx Mk.20B,Sea Lynx",
+   "Squadron1": "Mk.20B 808 Sqn RAN,808 Sqn",
+   "Type": "Helicopter,ASW Helicopter"
+  },
+  "ko": {
+   "Default": "Sea Lynx Mk.20B,Sea Lynx Mk.20B",
+   "Squadron1": "Mk.20B 808 Sqn RAN,808 Sqn",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3574957049"
+  ]
+ },
+ "ran_seakingmk50a": {
+  "en": {
+   "Default": "Sea King Mk.50A,Sea King",
+   "Squadron1": "Sea King Mk.50A 817 Sqn RAN,817 Sqn",
+   "Type": "Helicopter,ASW Helicopter"
+  },
+  "ko": {
+   "Default": "호주 시킹 Mk.50A,호주 시킹 Mk.50A",
+   "Squadron1": "호주 시 킹 Mk.50A · Sea King Mk.50A 817 Sqn RAN,817 Sqn",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3574957049"
+  ]
+ },
+ "ran_seakingmk50ab": {
+  "en": {
+   "Default": "Sea King Mk.50A/B,Sea King",
+   "Squadron1": "Mk.50A/B 817 Squadron,817 Sqn",
+   "Type": "Helicopter,Medium Lift Helicopter"
+  },
+  "ko": {
+   "Default": "호주 시킹 Mk.50 / 50A 후기,호주 시킹 Mk.50 / 50A 후기",
+   "Squadron1": "호주 해군 제817비행대 시킹 후기형",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3820759806"
+  ]
+ },
+ "ran_seakingmk50b": {
+  "en": {
+   "Default": "Sea King Mk.50B+,Sea King",
+   "Squadron1": "Sea King Mk.50B 817 Sqn RAN,817 Sqn",
+   "Type": "Helicopter,ASW Helicopter"
+  },
+  "ko": {
+   "Default": "Sea King Mk.50B+,Sea King Mk.50B+",
+   "Squadron1": "Sea King Mk.50B+ · Sea King Mk.50B 817 Sqn RAN,817 Sqn",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3574957049"
+  ]
+ },
+ "ran_seakingmk50t": {
+  "en": {
+   "Default": "Sea King HC.4A,Sea King HC.4A",
+   "Squadron1": "Sea King HC.4A 852 Sqn RAN,852 Sqn",
+   "Type": "Medium Lift Helicopter"
+  },
+  "ko": {
+   "Default": "Sea King HC.4A,Sea King HC.4A",
+   "Squadron1": "Sea King HC.4A 852 Sqn RAN,852 Sqn",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3574957049"
+  ]
+ },
+ "ran_sh-2g": {
+  "en": {
+   "Default": "SH-2G,SH-2G",
+   "Squadron1": "SH-2G Australian Navy,SH-2G Australia",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "호주 SH-2G(A) 슈퍼 시스프라이트 전시 연구,호주 SH-2G(A) 슈퍼 시스프라이트 전시 연구",
+   "Squadron1": "호주 해군 제805비행대 전시 연구형",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3823898227"
+  ]
+ },
+ "ran_sh-3h": {
+  "en": {
+   "Default": "SH-3G,SH-3G",
+   "Squadron1": "SH-3G HS-20,HS-20",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "SH-3G,SH-3G",
+   "Squadron1": "SH-3G HS-20,HS-20",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3823898227"
+  ]
+ },
+ "ran_uh-60m": {
+  "en": {
+   "Default": "UH-60M ADF,UH-60M ADF",
+   "Squadron1": "UH-60M 808 Squadron,808 Sqn",
+   "Type": "Utility Helicopter"
+  },
+  "ko": {
+   "Default": "호주 육군 UH-60M 블랙호크,호주 육군 UH-60M 블랙호크",
+   "Squadron1": "UH-60M 808 Squadron,808 Sqn",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3820759806"
+  ]
+ },
+ "ran_wessex_has31a": {
+  "en": {
+   "Default": "Wessex HAS.31A, Wessex",
+   "Squadron1": "Wessex HAS.31A 817 Sqn RAN,817 Sqn",
+   "Type": "Helicopter,ASW Helicopter"
+  },
+  "ko": {
+   "Default": "호주 웨식스 HAS.31A,호주 웨식스 HAS.31A",
+   "Squadron1": "Wessex HAS.31A 817 Sqn RAN,817 Sqn",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3455404959"
+  ]
+ },
+ "ran_westlandseaking": {
+  "en": {
+   "Default": "Sea King Mk.50,Sea King",
+   "Squadron1": "Sea King Mk.50 817 Sqn RAN,817 Sqn",
+   "Type": "Helicopter,ASW Helicopter"
+  },
+  "ko": {
+   "Default": "호주 시킹 Mk.50,호주 시킹 Mk.50",
+   "Squadron1": "호주 해군 제817비행대 Mk.50",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3455404959"
+  ]
+ },
+ "rcaf_ch-124": {
+  "en": {
+   "Default": "CH-124 Sea King,CH-124",
+   "Squadron1": "CHSS-2 HS-50 'Stingers',HS-50",
+   "Squadron2": "CH-124 HS-50 'Stingers',HS-50",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "캐나다 CHSS-2 / CH-124 시킹,캐나다 CHSS-2 / CH-124 시킹",
+   "Squadron1": "CHSS-2 HS-50 'Stingers',HS-50",
+   "Squadron2": "CH-124 HS-50 'Stingers',HS-50",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3764140910"
+  ]
+ },
+ "rcaf_ch-124a": {
+  "en": {
+   "Default": "CH-124A Sea King,CH-124A",
+   "Squadron1": "CH-124A 443 Sqn 'Stingers',443 Sqn",
+   "Squadron2": "CH-124A 423 Sqn 'Talons',423 Sqn",
+   "Squadron3": "CH-124A HS-443 'Stingers',HS-443",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "캐나다 CH-124A 시킹,캐나다 CH-124A 시킹",
+   "Squadron1": "캐나다군 제443비행대",
+   "Squadron2": "캐나다군 제423비행대",
+   "Squadron3": "CH-124A HS-443 'Stingers',HS-443",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3764140910"
+  ]
+ },
+ "rcn_ch_124": {
+  "en": {
+   "Default": "CH-124 Sea King RCN,CH-124",
+   "Squadron1": "CH-124 Sea King CAF HS-50 Sqn,CH-124",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "CH-124 Sea King RCN,CH-124 Sea King RCN",
+   "Squadron1": "CH-124 Sea King CAF HS-50 Sqn,CH-124",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3464481818"
+  ]
+ },
+ "rcn_ch_124_a": {
+  "en": {
+   "Default": "CH-124A Sea King CAF 423 Sqn,CH-124A",
+   "Squadron1": "CH-124A Sea King CAF 443 Sqn,CH-124A",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "CH-124A Sea King CAF 423 Sqn,CH-124A Sea King CAF 423 Sqn",
+   "Squadron1": "CH-124A Sea King CAF 443 Sqn,CH-124A",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3464481818"
+  ]
+ },
+ "rmn_sea_lynx_3": {
+  "en": {
+   "Default": "Sea Lynx Mk.91A,Sea Lynx",
+   "Squadron1": "Mk.91A 501 Sqn RMN,501 Sqn",
+   "Type": "Helicopter,ASW Helicopter"
+  },
+  "ko": {
+   "Default": "말레이시아 슈퍼 링스 Mk.100,말레이시아 슈퍼 링스 Mk.100",
+   "Squadron1": "말레이시아 해군 제501비행대",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3574957049"
+  ]
+ },
+ "rn_aw159": {
+  "en": {
+   "Default": "Wildcat HMA2,Wildcat HMA2",
+   "Squadron1": "Wildcat HMA2 825 NAS,Wildcat HMA2",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "영국 와일드캣 HMA.2,영국 와일드캣 HMA.2",
+   "Squadron1": "영국 해군 제825비행대",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3614490952"
+  ]
+ },
+ "rn_lynx": {
+  "en": {
+   "Default": "Lynx HAS.3,Lynx",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "Lynx HAS.3,Lynx HAS.3",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3411011331"
+  ]
+ },
+ "rn_lynx_has3": {
+  "en": {
+   "Default": "Sea Lynx HAS.3,Sea Lynx",
+   "Squadron1": "Sea Lynx HAS.3 815 NAS,Sea Lynx",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "Sea Lynx HAS.3 항공기,Sea Lynx HAS.3 항공기",
+   "Squadron1": "Sea Lynx HAS.3 815 NAS,Sea Lynx",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3491248180"
+  ]
+ },
+ "rn_merlin_aew": {
+  "en": {
+   "Default": "Merlin Crowsnest,Merlin Crowsnest",
+   "Squadron1": "Merlin Crowsnest 820 Naval Air Squadron,Merlin Crowsnest",
+   "Type": "MPA Helicopter"
+  },
+  "ko": {
+   "Default": "멀린 크로스네스트,멀린 크로스네스트",
+   "Squadron1": "Merlin Crowsnest 820 Naval Air Squadron,Merlin Crowsnest",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3687145109"
+  ]
+ },
+ "rn_merlin_hm1": {
+  "en": {
+   "Default": "Merlin HM.1,Merlin",
+   "Squadron1": "Merlin HM.1 814 NAS,Merlin",
+   "Squadron2": "Merlin HM.1 820 NAS,Merlin",
+   "Squadron3": "Merlin HM.1 824 NAS,Merlin",
+   "Squadron4": "Merlin HM.1 829 NAS,Merlin",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "멀린 HM.1,멀린 HM.1",
+   "Squadron1": "Merlin HM.1 814 NAS,Merlin",
+   "Squadron2": "Merlin HM.1 820 NAS,Merlin",
+   "Squadron3": "Merlin HM.1 824 NAS,Merlin",
+   "Squadron4": "Merlin HM.1 829 NAS,Merlin",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3599752717"
+  ]
+ },
+ "rn_merlin_hm2": {
+  "en": {
+   "Default": "Merlin HM.2,Merlin",
+   "Squadron1": "Merlin HM.2 814 NAS,Merlin",
+   "Squadron2": "Merlin HM.2 820 NAS,Merlin",
+   "Squadron3": "Merlin HM.2 824 NAS,Merlin",
+   "Squadron4": "Merlin HM.2 829 NAS,Merlin",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "멀린 HM.2,멀린 HM.2",
+   "Squadron1": "영국 해군 제820비행대",
+   "Squadron2": "Merlin HM.2 820 NAS,Merlin",
+   "Squadron3": "Merlin HM.2 824 NAS,Merlin",
+   "Squadron4": "Merlin HM.2 829 NAS,Merlin",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3599752717"
+  ]
+ },
+ "rn_merlin_hma": {
+  "en": {
+   "Default": "Merlin Mk 2,Merlin",
+   "Squadron1": "Merlin Mk 2 820 Naval Air Squadron,Merlin Mk 2",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "Merlin Mk 2,Merlin Mk 2",
+   "Squadron1": "Merlin Mk 2 820 Naval Air Squadron,Merlin Mk 2",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3687145109"
+  ]
+ },
+ "rn_sea_king": {
+  "en": {
+   "Default": "Sea King HAS.5,HAS.5",
+   "Squadron1": "Sea King HAS.5 810 NAS,Sea King",
+   "Squadron2": "Sea King HAS.5 814 NAS,Sea King",
+   "Squadron3": "Sea King HAS.5 819 NAS,Sea King",
+   "Squadron4": "Sea King HAS.5 820 NAS,Sea King",
+   "Squadron5": "Sea King HAS.5 824 NAS,Sea King",
+   "Squadron6": "Sea King HAS.5 826 NAS,Sea King",
+   "Squadron7": "Sea King HC.4 846 NAS,Sea King",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "Sea King HAS.5,Sea King HAS.5",
+   "Squadron1": "Sea King HAS.5 810 NAS,Sea King",
+   "Squadron2": "Sea King HAS.5 814 NAS,Sea King",
+   "Squadron3": "Sea King HAS.5 819 NAS,Sea King",
+   "Squadron4": "Sea King HAS.5 820 NAS,Sea King",
+   "Squadron5": "Sea King HAS.5 824 NAS,Sea King",
+   "Squadron6": "Sea King HAS.5 826 NAS,Sea King",
+   "Squadron7": "Sea King HC.4 846 NAS,Sea King",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3586413938"
+  ]
+ },
+ "rn_sea_king_aew": {
+  "en": {
+   "Default": "Sea King AEW.5,AEW5",
+   "Squadron1": "Sea King AEW.5 849 NAS, Sea King",
+   "Type": "AEW Helicopter"
+  },
+  "ko": {
+   "Default": "시킹 AEW.5,시킹 AEW.5",
+   "Squadron1": "시킹 AEW.5,시킹 AEW.5",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3586413938"
+  ]
+ },
+ "rn_sea_king_has5": {
+  "en": {
+   "Default": "Sea King HAS.5,HAS.5",
+   "Squadron1": "Sea King HAS.5 814 NAS,HAS.5",
+   "Squadron2": "Sea King HAS.5 820 NAS,HAS.5",
+   "Squadron3": "Sea King HAS.5 824 NAS,HAS.5",
+   "Squadron4": "Sea King HAS.5 825 NAS,HAS.5",
+   "Squadron5": "Sea King HAS.5 826 NAS,HAS.5",
+   "Squadron6": "Sea King HAS.5 Royal New Zealand Navy,HAS.5 RNZN",
+   "Squadron7": "Sea King HAS.5 Royal Malaysian Navy,HAS.5 RMN",
+   "Squadron8": "Sea King HAS.5 Royal South African Navy,HAS.5 RSAN",
+   "Squadron9": "Sea King HAS.5 Royal Indian Navy,HAS.5 RIN",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "시킹 HAS.5,시킹 HAS.5",
+   "Squadron1": "Sea King HAS.5 814 NAS,HAS.5",
+   "Squadron2": "Sea King HAS.5 820 NAS,HAS.5",
+   "Squadron3": "Sea King HAS.5 824 NAS,HAS.5",
+   "Squadron4": "Sea King HAS.5 825 NAS,HAS.5",
+   "Squadron5": "Sea King HAS.5 826 NAS,HAS.5",
+   "Squadron6": "Sea King HAS.5 Royal New Zealand Navy,HAS.5 RNZN",
+   "Squadron7": "Sea King HAS.5 Royal Malaysian Navy,HAS.5 RMN",
+   "Squadron8": "Sea King HAS.5 Royal South African Navy,HAS.5 RSAN",
+   "Squadron9": "Sea King HAS.5 Royal Indian Navy,HAS.5 RIN",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3823898227"
+  ]
+ },
+ "rn_sea_king_has6": {
+  "en": {
+   "Default": "Sea King HAS.6,Sea King",
+   "Squadron1": "Sea King HAS.6 810 NAS,Sea King",
+   "Squadron2": "Sea King HAS.6 814 NAS,Sea King",
+   "Squadron3": "Sea King HAS.6 819 NAS,Sea King",
+   "Squadron4": "Sea King HAS.6 820 NAS,Sea King",
+   "Squadron5": "Sea King HAS.6 824 NAS,Sea King",
+   "Squadron6": "Sea King HAS.6 826 NAS,Sea King",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "시킹 HAS.6,시킹 HAS.6",
+   "Squadron1": "Sea King HAS.6 810 NAS,Sea King",
+   "Squadron2": "Sea King HAS.6 814 NAS,Sea King",
+   "Squadron3": "Sea King HAS.6 819 NAS,Sea King",
+   "Squadron4": "Sea King HAS.6 820 NAS,Sea King",
+   "Squadron5": "Sea King HAS.6 824 NAS,Sea King",
+   "Squadron6": "Sea King HAS.6 826 NAS,Sea King",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3599752717"
+  ]
+ },
+ "rn_sea_king_hc4": {
+  "en": {
+   "Default": "Sea King HC.4,Sea King",
+   "Squadron1": "Sea King HC.4 845 NAS,Sea King",
+   "Squadron2": "Sea King HC.4 846 NAS,Sea King",
+   "Squadron3": "Sea King HC.4 848 NAS,Sea King",
+   "Type": "Heavy Lift Helicopter"
+  },
+  "ko": {
+   "Default": "시킹 HC.4,시킹 HC.4",
+   "Squadron1": "Sea King HC.4 845 NAS,Sea King",
+   "Squadron2": "영국 해군 제846비행대",
+   "Squadron3": "영국 해군 제848비행대",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3599752717"
+  ]
+ },
+ "rn_sea_lynx": {
+  "en": {
+   "Default": "Sea Lynx HAS.2,Sea Lynx",
+   "Squadron1": "702 Naval Air Squadron(Early)",
+   "Squadron2": "702 Naval Air Squadron(Late)",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "Sea Lynx HAS.2,Sea Lynx HAS.2",
+   "Squadron1": "702 Naval Air Squadron(Early)",
+   "Squadron2": "702 Naval Air Squadron(Late)",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3455931957"
+  ]
+ },
+ "rn_sea_lynx_has3": {
+  "en": {
+   "Default": "Sea Lynx HAS.3,Sea Lynx",
+   "Squadron1": "Sea Lynx HAS.3 815 NAS,Sea Lynx",
+   "Squadron2": "Sea Lynx HAS.3 829 NAS,Sea Lynx",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "시 링스 HAS.3,시 링스 HAS.3",
+   "Squadron1": "영국 해군 제815비행대",
+   "Squadron2": "영국 해군 제829비행대 도색",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3599752717"
+  ]
+ },
+ "rn_sea_lynx_mk8": {
+  "en": {
+   "Default": "Sea Lynx HMA.8,Sea Lynx",
+   "Squadron1": "Sea Lynx HMA.8 815 NAS,Sea Lynx",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "시 링스 HMA.8,시 링스 HMA.8",
+   "Squadron1": "영국 해군 제815비행대",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3599752717"
+  ]
+ },
+ "rn_wildcat": {
+  "en": {
+   "Default": "AW159 Wildcat HMA2,Wildcat",
+   "Squadron1": "652 Naval Air Squadron,Wildcat HMA2",
+   "Squadron2": "700W Naval Air Squadron,Wildcat HMA2",
+   "Squadron3": "42 Commando",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "AW159 Wildcat HMA2,AW159 Wildcat HMA2",
+   "Squadron1": "652 Naval Air Squadron,Wildcat HMA2",
+   "Squadron2": "700W Naval Air Squadron,Wildcat HMA2",
+   "Squadron3": "42 Commando",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3373356293"
+  ]
+ },
+ "rnn_ah-12a": {
+  "en": {
+   "Default": "Wasp AH-12A,AH-12A,AH-12A",
+   "Squadron1": "AH-12A 860th Squadron,AH-12A",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "네덜란드 와스프 AH-12A,네덜란드 와스프 AH-12A",
+   "Squadron1": "네덜란드 해군 제860비행대",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3786522899"
+  ]
+ },
+ "rnn_sh-14a": {
+  "en": {
+   "Default": "SH-14A,Sea Lynx SH-14A",
+   "Squadron1": "SH-14A 860th Squadron,SH-14A",
+   "Type": "Utility Helicopter"
+  },
+  "ko": {
+   "Default": "네덜란드 UH-14A 링스,네덜란드 UH-14A 링스",
+   "Squadron1": "네덜란드 해군 제860비행대",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3786522899"
+  ]
+ },
+ "rnn_sh-14b": {
+  "en": {
+   "Default": "SH-14B,Sea Lynx SH-14B",
+   "Squadron1": "SH-14B 860th Squadron,SH-14B",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "SH-14B 항공기,SH-14B 항공기",
+   "Squadron1": "SH-14B 860th Squadron,SH-14B",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3786522899"
+  ]
+ },
+ "rnn_sh-14c": {
+  "en": {
+   "Default": "SH-14C,Sea Lynx SH-14C",
+   "Squadron1": "SH-14C 860th Squadron,SH-14C",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "SH-14C 항공기,SH-14C 항공기",
+   "Squadron1": "SH-14C 860th Squadron,SH-14C",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3786522899"
+  ]
+ },
+ "rnzn_sh-2gi": {
+  "en": {
+   "Default": "SH-2G,SH-2G",
+   "Squadron1": "SH-2G 6 Sqn RNZAF,6 Sqn",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "뉴질랜드 SH-2G(I) 슈퍼 시스프라이트,뉴질랜드 SH-2G(I) 슈퍼 시스프라이트",
+   "Squadron1": "뉴질랜드 공군 제6비행대",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3574957049"
+  ]
+ },
+ "roc_ah-1w": {
+  "en": {
+   "Default": "AH-1W SuperCobra,AH-1W",
+   "Squadron1": "AH-1W,AH-1W",
+   "Type": "Attack Helicopter"
+  },
+  "ko": {
+   "Default": "대만 AH-1W 슈퍼 코브라,대만 AH-1W 슈퍼 코브라",
+   "Squadron1": "AH-1W,AH-1W",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3836580322"
+  ]
+ },
+ "roc_ah-64e": {
+  "en": {
+   "Default": "AH-64E Apache Guardian,AH-64E",
+   "Squadron1": "AH-64E,AH-64E",
+   "Type": "Attack Helicopter"
+  },
+  "ko": {
+   "Default": "대만 AH-64E 아파치,대만 AH-64E 아파치",
+   "Squadron1": "AH-64E,AH-64E",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3836580322"
+  ]
+ },
+ "roc_ah-64e_noradar": {
+  "en": {
+   "Default": "AH-64E Apache Guardian (no Longbow),AH-64E",
+   "Squadron1": "AH-64E,AH-64E",
+   "Type": "Attack Helicopter"
+  },
+  "ko": {
+   "Default": "AH-64E Apache Guardian (no Longbow),AH-64E Apache Guardian (no Longbow)",
+   "Squadron1": "AH-64E,AH-64E",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3836580322"
+  ]
+ },
+ "roc_md500": {
+  "en": {
+   "Default": "MD500,MD500",
+   "Squadron1": "MD500 ASW Defender,MD500",
+   "Squadron2": "MD500 ASW Defender,MD500",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "MD500,MD500",
+   "Squadron1": "MD500 ASW Defender,MD500",
+   "Squadron2": "MD500 ASW Defender,MD500",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3584490776"
+  ]
+ },
+ "roc_mh_md500": {
+  "en": {
+   "Default": "MD-500 ASW Helicopter,MD-500",
+   "Squadron1": "ROC Navy MD-500,MD-500",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "대만 MD 500 디펜더 대잠형,대만 MD 500 디펜더 대잠형",
+   "Squadron1": "ROC Navy MD-500,MD-500",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3836580322"
+  ]
+ },
+ "roc_sh_s70c": {
+  "en": {
+   "Default": "S-70C(M)-2 Thunderhawk II,Thunderhawk II",
+   "Squadron1": "701st Squadron,701 Sqn",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "대만 S-70C(M)-2 썬더호크 II,대만 S-70C(M)-2 썬더호크 II",
+   "Squadron1": "701st Squadron,701 Sqn",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3836580322"
+  ]
+ },
+ "rok_kuh1": {
+  "en": {
+   "Default": "KUH-1,KUH-1",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "대한민국 KUH-1 수리온,대한민국 KUH-1 수리온",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3789208859"
+  ]
+ },
+ "rok_mh60": {
+  "en": {
+   "Default": "MH-60R,MH-60R",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "대한민국 MH-60R 시호크,대한민국 MH-60R 시호크",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3789208859"
+  ]
+ },
+ "rok_mk99": {
+  "en": {
+   "Default": "Sea Lynx MK.99,MK.99",
+   "Squadron1": "627th Flight Squadron,627th HFS,Lynx",
+   "Squadron2": "629th Flight Squadron,629th HFS,Lynx",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "대한민국 시 링스 Mk.99,대한민국 시 링스 Mk.99",
+   "Squadron1": "대한민국 해군 제627비행대",
+   "Squadron2": "대한민국 해군 제629비행대",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3789208859"
+  ]
+ },
+ "rok_mk99_a": {
+  "en": {
+   "Default": "Sea Lynx MK.99A,MK.99A",
+   "Squadron1": "627th Flight Squadron,627th HFS,Lynx",
+   "Squadron2": "629th Flight Squadron,629th HFS,Lynx",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "대한민국 시 링스 Mk.99A,대한민국 시 링스 Mk.99A",
+   "Squadron1": "대한민국 해군 제627비행대",
+   "Squadron2": "대한민국 해군 제629비행대",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3789208859"
+  ]
+ },
+ "rok_uh60": {
+  "en": {
+   "Default": "UH-60P,UH-60P",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "대한민국 UH-60P 블랙호크,대한민국 UH-60P 블랙호크",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3789208859"
+  ]
+ },
+ "rsaf_sea_lynx": {
+  "en": {
+   "Default": "Sea Lynx Mk.92,Sea Lynx",
+   "Squadron1": "Mk.92 123 Sqn RSAF,123 Sqn",
+   "Type": "Helicopter,ASW Helicopter"
+  },
+  "ko": {
+   "Default": "Sea Lynx Mk.92,Sea Lynx Mk.92",
+   "Squadron1": "Mk.92 123 Sqn RSAF,123 Sqn",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3574957049"
+  ]
+ },
+ "rsaf_sea_lynx_3": {
+  "en": {
+   "Default": "Sea Lynx Mk.92A,Sea Lynx",
+   "Squadron1": "Mk.92A 123 Sqn RSAF,123 Sqn",
+   "Type": "Helicopter,ASW Helicopter"
+  },
+  "ko": {
+   "Default": "Sea Lynx Mk.92A,Sea Lynx Mk.92A",
+   "Squadron1": "Mk.92A 123 Sqn RSAF,123 Sqn",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3574957049"
+  ]
+ },
+ "rsl_petrel": {
+  "en": {
+   "Default": "Petrel,Petrel",
+   "Squadron1": "Resolute Flight,Resolute Flight",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "Petrel,Petrel",
+   "Squadron1": "Resolute Flight,Resolute Flight",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3800092124"
+  ]
+ },
+ "s-70b-2_seahawk": {
+  "en": {
+   "Default": "S-70B-2,S-70B-2",
+   "Squadron1": "S-70B-2 'Tiger',S-70B-2",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "S-70B-2,S-70B-2",
+   "Squadron1": "S-70B-2 'Tiger',S-70B-2",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3403661005"
+  ]
+ },
+ "schiebel_s100_early": {
+  "en": {
+   "Default": "S-100 early,S-100 early",
+   "Squadron1": "S-100,S-100",
+   "Type": "Drone Helicopter"
+  },
+  "ko": {
+   "Default": "독일 S-100 캠콥터 전시 연구,독일 S-100 캠콥터 전시 연구",
+   "Squadron1": "S-100,S-100",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3519333397"
+  ]
+ },
+ "sp_ec_665_had-e": {
+  "en": {
+   "Default": "EC-665 Tiger",
+   "Squadron1": "BHELA I, Tigre",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "스페인 EC665 타이거 HAD-E,스페인 EC665 타이거 HAD-E",
+   "Squadron1": "BHELA I, Tigre",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "sp_nh90_mspt": {
+  "en": {
+   "Default": "HT-29 MSPT",
+   "Squadron1": "HT-29 MSPT, HT-29",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "스페인 NH90 MSPT,스페인 NH90 MSPT",
+   "Squadron1": "HT-29 MSPT, HT-29",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "sp_nh90_tth": {
+  "en": {
+   "Default": "HT-29 Caimán SPA",
+   "Squadron1": "HT-29 Caimán SPA, Caimán SPA",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "스페인 NH90 TTH 카이만,스페인 NH90 TTH 카이만",
+   "Squadron1": "HT-29 Caimán SPA, Caimán SPA",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3567228449"
+  ]
+ },
+ "spa_ab212": {
+  "en": {
+   "Default": "AB-212 ASW,AB-212",
+   "Squadron1": "3ª Escuadrilla blue scheme",
+   "Squadron2": "3ª Escuadrilla grey scheme",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "스페인 AB-212 ASW,스페인 AB-212 ASW",
+   "Squadron1": "3ª Escuadrilla blue scheme",
+   "Squadron2": "3ª Escuadrilla grey scheme",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3630495619"
+  ]
+ },
+ "spa_s-55": {
+  "en": {
+   "Default": "S-55B,HRS-3",
+   "Squadron1": "S-55B 2ª Escuadrilla (Blue scheme),S-55",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "스페인 S-55B,스페인 S-55B",
+   "Squadron1": "S-55B 2ª Escuadrilla (Blue scheme),S-55",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3630495619"
+  ]
+ },
+ "spa_sh-60b": {
+  "en": {
+   "Default": "SH-60B LAMPS III,SH-60B",
+   "Squadron1": "10ª Escuadrilla",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "스페인 SH-60B LAMPS III 초기형,스페인 SH-60B LAMPS III 초기형",
+   "Squadron1": "10ª Escuadrilla",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3731208477"
+  ]
+ },
+ "spa_sh-60b_block1": {
+  "en": {
+   "Default": "SH-60B LAMPS III Block1,SH-60B_B1",
+   "Squadron1": "10ª Escuadrilla",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "스페인 SH-60B 블록 I 코어 B,스페인 SH-60B 블록 I 코어 B",
+   "Squadron1": "10ª Escuadrilla",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3731208477"
+  ]
+ },
+ "sw_hkp4a": {
+  "en": {
+   "Default": "HKP-4A Flygvapnet 95,HKP-4A Flygvapnet 95",
+   "Squadron1": "HKP-4A Flygvapnet 91,HKP-4A Flygvapnet 91",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "스웨덴 HKP 4A,스웨덴 HKP 4A",
+   "Squadron1": "HKP-4A Flygvapnet 91,HKP-4A Flygvapnet 91",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3591665470"
+  ]
+ },
+ "sw_hkp4b": {
+  "en": {
+   "Default": "HKP-4B Marinen 63,HKP-4B Mariren 63",
+   "Squadron1": "HKP-4B Marinen 74,HKP-4B Marinen 74",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "스웨덴 HKP 4B,스웨덴 HKP 4B",
+   "Squadron1": "HKP-4B Marinen 74,HKP-4B Marinen 74",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3591665470"
+  ]
+ },
+ "sw_hkp4c": {
+  "en": {
+   "Default": "HKP-4C Försvarsmakten 70,HKP-4C Försvarsmakten 70",
+   "Squadron1": "HKP-4C Försvarsmakten 68,HKP-4C Försvarsmakten 68",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "스웨덴 HKP 4C,스웨덴 HKP 4C",
+   "Squadron1": "HKP-4C Försvarsmakten 68,HKP-4C Försvarsmakten 68",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3591665470"
+  ]
+ },
+ "uk_ah_mk_1": {
+  "en": {
+   "Default": "AH MK 1,AH MK 1 Apache",
+   "Squadron1": "AH MK 1,AH MK 1",
+   "Type": "Attack Helicopter"
+  },
+  "ko": {
+   "Default": "AH MK 1,AH MK 1",
+   "Squadron1": "AH MK 1,AH MK 1",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3425450153"
+  ]
+ },
+ "usa_ah-64a": {
+  "en": {
+   "Default": "AH-64A,AH-64A Apache",
+   "Squadron1": "AH-64A,AH-64A",
+   "Squadron2": "AHS,AHS",
+   "Squadron3": "AH-64A,AH-64A",
+   "Squadron4": "AH-64A,AH-64A",
+   "Squadron5": "AH-64A,AH-64A",
+   "Squadron6": "AH-64A,AH-64A",
+   "Type": "Attack Helicopter"
+  },
+  "ko": {
+   "Default": "미국 AH-64A 아파치,미국 AH-64A 아파치",
+   "Squadron1": "AH-64A,AH-64A",
+   "Squadron2": "AHS,AHS",
+   "Squadron3": "AH-64A,AH-64A",
+   "Squadron4": "AH-64A,AH-64A",
+   "Squadron5": "AH-64A,AH-64A",
+   "Squadron6": "AH-64A,AH-64A",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3425450153"
+  ]
+ },
+ "usa_ah-64d": {
+  "en": {
+   "Default": "AH-64D,AH-64D Apache",
+   "Squadron1": "AH-64D,AH-64D",
+   "Squadron2": "AH-64DJ,AH-64DJ",
+   "Squadron3": "AH-64D-I,AH-64D-I",
+   "Squadron4": "AH-64D,AH-64D",
+   "Squadron5": "AH-64DN,AH-64DN",
+   "Squadron6": "AH-64D,AH-64D",
+   "Squadron7": "AH-64DN,AH-64DN",
+   "Squadron8": "AH-64D,AH-64D",
+   "Squadron9": "AH-64D,AH-64D",
+   "Type": "Attack Helicopter"
+  },
+  "ko": {
+   "Default": "미국 AH-64D 아파치 롱보,미국 AH-64D 아파치 롱보",
+   "Squadron1": "AH-64D,AH-64D",
+   "Squadron2": "AH-64DJ,AH-64DJ",
+   "Squadron3": "AH-64D-I,AH-64D-I",
+   "Squadron4": "AH-64D,AH-64D",
+   "Squadron5": "AH-64DN,AH-64DN",
+   "Squadron6": "AH-64D,AH-64D",
+   "Squadron7": "AH-64DN,AH-64DN",
+   "Squadron8": "AH-64D,AH-64D",
+   "Squadron9": "AH-64D,AH-64D",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3425450153"
+  ]
+ },
+ "usa_ah-64e": {
+  "en": {
+   "Default": "AH-64E,AH-64E Apache",
+   "Squadron1": "AH-64E,AH-64E",
+   "Squadron2": "AH-64E,AH-64E",
+   "Squadron3": "AH-64E,AH-64E",
+   "Squadron4": "AH-64E,AH-64E",
+   "Squadron5": "AH-64E,AH-64E",
+   "Squadron6": "AH-64E,AH-64E",
+   "Squadron7": "AH-64E,AH-64E",
+   "Squadron8": "AH-64E,AH-64E",
+   "Squadron9": "AH-64E,AH-64E",
+   "Type": "Attack Helicopter"
+  },
+  "ko": {
+   "Default": "미국 AH-64E 아파치 가디언,미국 AH-64E 아파치 가디언",
+   "Squadron1": "AH-64E,AH-64E",
+   "Squadron2": "AH-64E,AH-64E",
+   "Squadron3": "AH-64E,AH-64E",
+   "Squadron4": "AH-64E,AH-64E",
+   "Squadron5": "AH-64E,AH-64E",
+   "Squadron6": "AH-64E,AH-64E",
+   "Squadron7": "AH-64E,AH-64E",
+   "Squadron8": "AH-64E,AH-64E",
+   "Squadron9": "AH-64E,AH-64E",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3425450153"
+  ]
+ },
+ "usa_dj01705": {
+  "en": {
+   "Default": "dj1,dj1",
+   "Squadron1": "dj1,dj1",
+   "Type": "Small reconnaissance quadcopter UAV"
+  },
+  "ko": {
+   "Default": "dj1,dj1",
+   "Squadron1": "dj1,dj1",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3601891050"
+  ]
+ },
+ "usaf_hh-3_udp_1": {
+  "en": {
+   "Default": "HH-3E (DP1),HH-3 (DP1)",
+   "Squadron1": "HH-3E 37th ARRS,HH-3E",
+   "Type": "SAR Helicopter,FDO-CTD mod"
+  },
+  "ko": {
+   "Default": "HH-3E (DP1),HH-3E (DP1)",
+   "Squadron1": "HH-3E 37th ARRS,HH-3E",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3466015602"
+  ]
+ },
+ "usaf_hh-3_udp_2": {
+  "en": {
+   "Default": "HH-3E (DP2),HH-3 (DP2)",
+   "Squadron1": "HH-3E 37th ARRS,HH-3E",
+   "Type": "SAR Helicopter,FDO-CTD mod"
+  },
+  "ko": {
+   "Default": "HH-3E (DP2),HH-3E (DP2)",
+   "Squadron1": "HH-3E 37th ARRS,HH-3E",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3466015602"
+  ]
+ },
+ "usmc_ah-1j": {
+  "en": {
+   "Default": "AH-1J,AH-1J",
+   "Squadron1": "AH-1J HMLA-369 'Gunfighters',HMLA-369",
+   "Type": "Attack Helicopter"
+  },
+  "ko": {
+   "Default": "미 해병대 AH-1J 시코브라,미 해병대 AH-1J 시코브라",
+   "Squadron1": "AH-1J HMLA-369 'Gunfighters',HMLA-369",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3718175316"
+  ]
+ },
+ "usmc_ah-1t": {
+  "en": {
+   "Default": "AH-1T,AH-1T",
+   "Squadron1": "AH-1T HMLA-169 'Vipers',AH-1T",
+   "Squadron2": "AH-1T HMLA-269 'Gunrunners',AH-1T",
+   "Squadron3": "AH-1T HMLA-369 'Gunfighters',AH-1T",
+   "Squadron4": "AH-1T HMLA-773 'Red Dogs',AH-1T",
+   "Squadron5": "AH-1T HMLA-775 'Coyotes',AH-1T",
+   "Type": "Attack Helicopter"
+  },
+  "ko": {
+   "Default": "AH-1T 씨 코브라,AH-1T 씨 코브라",
+   "Squadron1": "AH-1T HMLA-169 'Vipers',AH-1T",
+   "Squadron2": "AH-1T HMLA-269 'Gunrunners',AH-1T",
+   "Squadron3": "AH-1T HMLA-369 'Gunfighters',AH-1T",
+   "Squadron4": "AH-1T HMLA-773 'Red Dogs',AH-1T",
+   "Squadron5": "AH-1T HMLA-775 'Coyotes',AH-1T",
+   "Type": "공격 헬리콥터,항공기"
+  },
+  "sources": [
+   "3381854190"
+  ]
+ },
+ "usmc_ah-1t_udp_1": {
+  "en": {
+   "Default": "AH-1T (DP1),AH-1T (DP1)",
+   "Squadron1": "AH-1T HMLA-169 'Vipers',AH-1T",
+   "Squadron2": "AH-1T HMLA-269 'Gunrunners',AH-1T",
+   "Squadron3": "AH-1T HMLA-369 'Gunfighters',AH-1T",
+   "Squadron4": "AH-1T HMLA-773 'Red Dogs',AH-1T",
+   "Squadron5": "AH-1T HMLA-775 'Cyotes',AH-1T",
+   "Type": "Attack Helicopter,FDO-CTD mod"
+  },
+  "ko": {
+   "Default": "AH-1T (DP1),AH-1T (DP1)",
+   "Squadron1": "AH-1T HMLA-169 'Vipers',AH-1T",
+   "Squadron2": "AH-1T HMLA-269 'Gunrunners',AH-1T",
+   "Squadron3": "AH-1T HMLA-369 'Gunfighters',AH-1T",
+   "Squadron4": "AH-1T HMLA-773 'Red Dogs',AH-1T",
+   "Squadron5": "AH-1T HMLA-775 'Cyotes',AH-1T",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3466015602"
+  ]
+ },
+ "usmc_ah-1t_udp_2": {
+  "en": {
+   "Default": "AH-1T (DP2),AH-1T (DP2)",
+   "Squadron1": "AH-1T HMLA-169 'Vipers',AH-1T",
+   "Squadron2": "AH-1T HMLA-269 'Gunrunners',AH-1T",
+   "Squadron3": "AH-1T HMLA-369 'Gunfighters',AH-1T",
+   "Squadron4": "AH-1T HMLA-773 'Red Dogs',AH-1T",
+   "Squadron5": "AH-1T HMLA-775 'Cyotes',AH-1T",
+   "Type": "Attack Helicopter,FDO-CTD mod"
+  },
+  "ko": {
+   "Default": "AH-1T (DP2),AH-1T (DP2)",
+   "Squadron1": "AH-1T HMLA-169 'Vipers',AH-1T",
+   "Squadron2": "AH-1T HMLA-269 'Gunrunners',AH-1T",
+   "Squadron3": "AH-1T HMLA-369 'Gunfighters',AH-1T",
+   "Squadron4": "AH-1T HMLA-773 'Red Dogs',AH-1T",
+   "Squadron5": "AH-1T HMLA-775 'Cyotes',AH-1T",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3466015602"
+  ]
+ },
+ "usmc_ah-1t_udp_3": {
+  "en": {
+   "Default": "AH-1T (DP3),AH-1T (DP3)",
+   "Squadron1": "AH-1T HMLA-169 'Vipers',AH-1T",
+   "Squadron2": "AH-1T HMLA-269 'Gunrunners',AH-1T",
+   "Squadron3": "AH-1T HMLA-369 'Gunfighters',AH-1T",
+   "Squadron4": "AH-1T HMLA-773 'Red Dogs',AH-1T",
+   "Squadron5": "AH-1T HMLA-775 'Cyotes',AH-1T",
+   "Type": "Attack Helicopter,FDO-CTD mod"
+  },
+  "ko": {
+   "Default": "AH-1T (DP3),AH-1T (DP3)",
+   "Squadron1": "AH-1T HMLA-169 'Vipers',AH-1T",
+   "Squadron2": "AH-1T HMLA-269 'Gunrunners',AH-1T",
+   "Squadron3": "AH-1T HMLA-369 'Gunfighters',AH-1T",
+   "Squadron4": "AH-1T HMLA-773 'Red Dogs',AH-1T",
+   "Squadron5": "AH-1T HMLA-775 'Cyotes',AH-1T",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3466015602"
+  ]
+ },
+ "usmc_ah-1w": {
+  "en": {
+   "Default": "AH-1W,AH-1W",
+   "Squadron1": "AH-1W HMLA-167 'Warriors',AH-1W",
+   "Squadron10": "AH-1W HMLA-775 'Coyotes',AH-1W",
+   "Squadron11": "AH-1W HMLAT-303 'Atlas',AH-1W",
+   "Squadron2": "AH-1W HMLA-169 'Vipers',AH-1W",
+   "Squadron3": "AH-1W HMLA-267 'Stingers',AH-1W",
+   "Squadron4": "AH-1W HMLA-269 'Gunrunners',AH-1W",
+   "Squadron5": "AH-1W HMLA-367 'Scarface',AH-1W",
+   "Squadron6": "AH-1W HMLA-369 'Gunfighters',AH-1W",
+   "Squadron7": "AH-1W HMLA-467 'Sabers',AH-1W",
+   "Squadron8": "AH-1W HMLA-469 'Vengeance',AH-1W",
+   "Squadron9": "AH-1W HMLA-773 'Red Dogs',AH-1W",
+   "Type": "Attack Helicopter"
+  },
+  "ko": {
+   "Default": "미 해병대 AH-1W 슈퍼코브라 초기형,미 해병대 AH-1W 슈퍼코브라 초기형",
+   "Squadron1": "AH-1W HMLA-167 'Warriors',AH-1W",
+   "Squadron10": "AH-1W HMLA-775 'Coyotes',AH-1W",
+   "Squadron11": "AH-1W HMLAT-303 'Atlas',AH-1W",
+   "Squadron2": "AH-1W HMLA-169 'Vipers',AH-1W",
+   "Squadron3": "AH-1W HMLA-267 'Stingers',AH-1W",
+   "Squadron4": "AH-1W HMLA-269 'Gunrunners',AH-1W",
+   "Squadron5": "AH-1W HMLA-367 'Scarface',AH-1W",
+   "Squadron6": "AH-1W HMLA-369 'Gunfighters',AH-1W",
+   "Squadron7": "AH-1W HMLA-467 'Sabers',AH-1W",
+   "Squadron8": "AH-1W HMLA-469 'Vengeance',AH-1W",
+   "Squadron9": "AH-1W HMLA-773 'Red Dogs',AH-1W",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3737267013"
+  ]
+ },
+ "usmc_ah-1w_late": {
+  "en": {
+   "Default": "AH-1W (Late),AH-1W",
+   "Squadron1": "AH-1W HMLA-167 'Warriors',AH-1W",
+   "Squadron10": "AH-1W HMLA-775 'Coyotes',AH-1W",
+   "Squadron11": "AH-1W HMLAT-303 'Atlas',AH-1W",
+   "Squadron2": "AH-1W HMLA-169 'Vipers',AH-1W",
+   "Squadron3": "AH-1W HMLA-267 'Stingers',AH-1W",
+   "Squadron4": "AH-1W HMLA-269 'Gunrunners',AH-1W",
+   "Squadron5": "AH-1W HMLA-367 'Scarface',AH-1W",
+   "Squadron6": "AH-1W HMLA-369 'Gunfighters',AH-1W",
+   "Squadron7": "AH-1W HMLA-467 'Sabers',AH-1W",
+   "Squadron8": "AH-1W HMLA-469 'Vengeance',AH-1W",
+   "Squadron9": "AH-1W HMLA-773 'Red Dogs',AH-1W",
+   "Type": "Attack Helicopter"
+  },
+  "ko": {
+   "Default": "미 해병대 AH-1W 슈퍼코브라 후기형,미 해병대 AH-1W 슈퍼코브라 후기형",
+   "Squadron1": "AH-1W HMLA-167 'Warriors',AH-1W",
+   "Squadron10": "AH-1W HMLA-775 'Coyotes',AH-1W",
+   "Squadron11": "AH-1W HMLAT-303 'Atlas',AH-1W",
+   "Squadron2": "AH-1W HMLA-169 'Vipers',AH-1W",
+   "Squadron3": "AH-1W HMLA-267 'Stingers',AH-1W",
+   "Squadron4": "AH-1W HMLA-269 'Gunrunners',AH-1W",
+   "Squadron5": "AH-1W HMLA-367 'Scarface',AH-1W",
+   "Squadron6": "AH-1W HMLA-369 'Gunfighters',AH-1W",
+   "Squadron7": "AH-1W HMLA-467 'Sabers',AH-1W",
+   "Squadron8": "AH-1W HMLA-469 'Vengeance',AH-1W",
+   "Squadron9": "AH-1W HMLA-773 'Red Dogs',AH-1W",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3737267013"
+  ]
+ },
+ "usmc_ah_1w": {
+  "en": {
+   "Default": "AH-1W SuperCobra,AH-1W",
+   "Squadron1": "AH-1W HMLA-169 'Vipers',AH-1W",
+   "Squadron2": "AH-1W HMLA-269 'Gunrunners',AH-1W",
+   "Squadron3": "AH-1W HMLA-369 'Gunfighters',AH-1W",
+   "Squadron4": "AH-1W HMLA-773 'Red Dogs',AH-1W",
+   "Squadron5": "AH-1W HMLA-775 'Cyotes',AH-1W",
+   "Squadron6": "AH-1W 'Reaper',AH-1W",
+   "Squadron7": "AH-1W 'Ugly',AH-1W",
+   "Type": "Attack Helicopter"
+  },
+  "ko": {
+   "Default": "AH-1W SuperCobra,AH-1W SuperCobra",
+   "Squadron1": "AH-1W HMLA-169 'Vipers',AH-1W",
+   "Squadron2": "AH-1W HMLA-269 'Gunrunners',AH-1W",
+   "Squadron3": "AH-1W HMLA-369 'Gunfighters',AH-1W",
+   "Squadron4": "AH-1W HMLA-773 'Red Dogs',AH-1W",
+   "Squadron5": "AH-1W HMLA-775 'Cyotes',AH-1W",
+   "Squadron6": "AH-1W 'Reaper',AH-1W",
+   "Squadron7": "AH-1W 'Ugly',AH-1W",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3413868677"
+  ]
+ },
+ "usmc_ch-46e": {
+  "en": {
+   "Default": "CH-46E,CH-46E",
+   "Squadron1": "CH-46E HMM-161 'Greyhawks',CH-46E",
+   "Squadron10": "CH-46E HMM-265 'Dragons',CH-46E",
+   "Squadron11": "CH-46E HMM-266 'Fighting Griffins',CH-46E",
+   "Squadron12": "CH-46E HMM-268 'Red Dragons',CH-46E",
+   "Squadron13": "CH-46E HMM-364 'Purple Foxes',CH-46E",
+   "Squadron14": "CH-46E HMM-365 'Blue Knights',CH-46E",
+   "Squadron15": "CH-46E HMM-561 'Pale Horse',CH-46E",
+   "Squadron16": "CH-46E HMM-764 'Moonlight',CH-46E",
+   "Squadron17": "CH-46E HMM-774 'Wild Goose',CH-46E",
+   "Squadron2": "CH-46E HMM-162 'Golden Eagles',CH-46E",
+   "Squadron3": "CH-46E HMM-163 'Ridge Runners',CH-46E",
+   "Squadron4": "CH-46E HMM-165 'White Knights',CH-46E",
+   "Squadron5": "CH-46E HMM-166 'Sea Elk',CH-46E",
+   "Squadron6": "CH-46E HMM-261 'Raging Bulls',CH-46E",
+   "Squadron7": "CH-46E HMM-262 'Flying Tigers',CH-46E",
+   "Squadron8": "CH-46E HMM-263 'Thunder Chickens',CH-46E",
+   "Squadron9": "CH-46E HMM-264 'Black Knights',CH-46E",
+   "Type": "Medium Lift Helicopter"
+  },
+  "ko": {
+   "Default": "미 해병대 CH-46E 시 나이트,미 해병대 CH-46E 시 나이트",
+   "Squadron1": "CH-46E HMM-161 'Greyhawks',CH-46E",
+   "Squadron10": "CH-46E HMM-265 'Dragons',CH-46E",
+   "Squadron11": "CH-46E HMM-266 'Fighting Griffins',CH-46E",
+   "Squadron12": "CH-46E HMM-268 'Red Dragons',CH-46E",
+   "Squadron13": "CH-46E HMM-364 'Purple Foxes',CH-46E",
+   "Squadron14": "CH-46E HMM-365 'Blue Knights',CH-46E",
+   "Squadron15": "CH-46E HMM-561 'Pale Horse',CH-46E",
+   "Squadron16": "CH-46E HMM-764 'Moonlight',CH-46E",
+   "Squadron17": "CH-46E HMM-774 'Wild Goose',CH-46E",
+   "Squadron2": "CH-46E HMM-162 'Golden Eagles',CH-46E",
+   "Squadron3": "CH-46E HMM-163 'Ridge Runners',CH-46E",
+   "Squadron4": "CH-46E HMM-165 'White Knights',CH-46E",
+   "Squadron5": "CH-46E HMM-166 'Sea Elk',CH-46E",
+   "Squadron6": "CH-46E HMM-261 'Raging Bulls',CH-46E",
+   "Squadron7": "CH-46E HMM-262 'Flying Tigers',CH-46E",
+   "Squadron8": "CH-46E HMM-263 'Thunder Chickens',CH-46E",
+   "Squadron9": "CH-46E HMM-264 'Black Knights',CH-46E",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3737267013"
+  ]
+ },
+ "usmc_ch-53": {
+  "en": {
+   "Default": "CH-53D,CH-53D",
+   "Squadron1": "CH-53D HMH-362 'Ugly Angels',CH-53D",
+   "Squadron2": "CH-53D HMH-363 'Lucky Red Lions',CH-53D",
+   "Squadron3": "CH-53D HMH-461 'Ironhorse',CH-53D",
+   "Squadron4": "CH-53D HMH-462 'Heavy Haulers',CH-53D",
+   "Squadron5": "CH-53D HMH-463 'Pegasus',CH-53D",
+   "Type": "Heavy Lift Helicopter"
+  },
+  "ko": {
+   "Default": "미 해병대 CH-53D 시 스탤리언,미 해병대 CH-53D 시 스탤리언",
+   "Squadron1": "CH-53D HMH-362 'Ugly Angels',CH-53D",
+   "Squadron2": "CH-53D HMH-363 'Lucky Red Lions',CH-53D",
+   "Squadron3": "CH-53D HMH-461 'Ironhorse',CH-53D",
+   "Squadron4": "CH-53D HMH-462 'Heavy Haulers',CH-53D",
+   "Squadron5": "CH-53D HMH-463 'Pegasus',CH-53D",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3805514362"
+  ]
+ },
+ "usmc_ch53_standalone": {
+  "en": {
+   "Default": "CH-53E US Marine Corps,CH-53E",
+   "Squadron1": "CH-53E US Marine Corps,CH-53E",
+   "Type": "Naval helicopter"
+  },
+  "ko": {
+   "Default": "미 해병대 CH-53E 슈퍼 스탤리언,미 해병대 CH-53E 슈퍼 스탤리언",
+   "Squadron1": "CH-53E US Marine Corps,CH-53E",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3801363152"
+  ]
+ },
+ "usmc_mv-22b": {
+  "en": {
+   "Default": "MV-22B,MV-22B",
+   "Squadron1": "MV-22B VMMT-204 'Raptors',VMMT-204",
+   "Squadron10": "MV-22B VMM-263 'Thunder Chickens',VMM-263",
+   "Squadron11": "MV-22B VMM-264 'Black Knights',VMM-264",
+   "Squadron12": "MV-22B VMM-265 'Dragons',VMM-265",
+   "Squadron13": "MV-22B VMM-266 'Fighting Griffins',VMM-266",
+   "Squadron14": "MV-22B VMM-268 'Red Dragons',VMM-268",
+   "Squadron15": "MV-22B VMM-362 'Ugly Angels',VMM-362",
+   "Squadron16": "MV-22B VMM-363 'Red Lions',VMM-363",
+   "Squadron17": "MV-22B VMM-364 'Purple Foxes',VMM-364",
+   "Squadron18": "MV-22B VMM-365 'Blue Knights',VMM-365",
+   "Squadron19": "MV-22B VMM-561 'Pale Horse',VMM-561",
+   "Squadron2": "MV-22B VMM-161 'Greyhawks',VMM-161",
+   "Squadron20": "MV-22B VMM-764 'Moonlight',VMM-764",
+   "Squadron21": "MV-22B VMM-774 'Wild Goose',VMM-774",
+   "Squadron3": "MV-22B VMM-162 'Golden Eagles',VMM-162",
+   "Squadron4": "MV-22B VMM-163 'Evil Eyes',VMM-163",
+   "Squadron5": "MV-22B VMM-164 'Knightriders',VMM-164",
+   "Squadron6": "MV-22B VMM-165 'White Knights',VMM-165",
+   "Squadron7": "MV-22B VMM-166 'Sea Elk',VMM-166",
+   "Squadron8": "MV-22B VMM-261 'Raging Bulls',VMM-261",
+   "Squadron9": "MV-22B VMM-262 'Flying Tigers',VMM-262",
+   "Type": "Transport"
+  },
+  "ko": {
+   "Default": "미 해병대 MV-22B 오스프리,미 해병대 MV-22B 오스프리",
+   "Squadron1": "MV-22B VMMT-204 'Raptors',VMMT-204",
+   "Squadron10": "MV-22B VMM-263 'Thunder Chickens',VMM-263",
+   "Squadron11": "MV-22B VMM-264 'Black Knights',VMM-264",
+   "Squadron12": "MV-22B VMM-265 'Dragons',VMM-265",
+   "Squadron13": "MV-22B VMM-266 'Fighting Griffins',VMM-266",
+   "Squadron14": "MV-22B VMM-268 'Red Dragons',VMM-268",
+   "Squadron15": "MV-22B VMM-362 'Ugly Angels',VMM-362",
+   "Squadron16": "MV-22B VMM-363 'Red Lions',VMM-363",
+   "Squadron17": "MV-22B VMM-364 'Purple Foxes',VMM-364",
+   "Squadron18": "MV-22B VMM-365 'Blue Knights',VMM-365",
+   "Squadron19": "MV-22B VMM-561 'Pale Horse',VMM-561",
+   "Squadron2": "MV-22B VMM-161 'Greyhawks',VMM-161",
+   "Squadron20": "MV-22B VMM-764 'Moonlight',VMM-764",
+   "Squadron21": "MV-22B VMM-774 'Wild Goose',VMM-774",
+   "Squadron3": "MV-22B VMM-162 'Golden Eagles',VMM-162",
+   "Squadron4": "MV-22B VMM-163 'Evil Eyes',VMM-163",
+   "Squadron5": "MV-22B VMM-164 'Knightriders',VMM-164",
+   "Squadron6": "MV-22B VMM-165 'White Knights',VMM-165",
+   "Squadron7": "MV-22B VMM-166 'Sea Elk',VMM-166",
+   "Squadron8": "MV-22B VMM-261 'Raging Bulls',VMM-261",
+   "Squadron9": "MV-22B VMM-262 'Flying Tigers',VMM-262",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3737267013"
+  ]
+ },
+ "usmc_uh-1y": {
+  "en": {
+   "Default": "UH-1Y Venom,UH-1Y",
+   "Squadron1": "UH-1N HMLA-167 'Warriors',UH-1N",
+   "Squadron10": "UH-1N HMLA-775 'Coyotes',UH-1N",
+   "Squadron2": "UH-1N HMLA-169 'Vipers',UH-1N",
+   "Squadron3": "UH-1N HMLA-267 'Stingers',UH-1N",
+   "Squadron4": "UH-1N HMLA-269 'Gunrunners',UH-1N",
+   "Squadron5": "UH-1N HMLA-367 'Scarface',UH-1N",
+   "Squadron6": "UH-1N HMLA-369 'Gunfighters',UH-1N",
+   "Squadron7": "UH-1N HMLA-467 'Sabers',UH-1N",
+   "Squadron8": "UH-1N HMLA-469 'Vengeance',UH-1N",
+   "Squadron9": "UH-1N HMLA-773 'Red Dogs',UH-1N",
+   "Type": "Utility Helicopter"
+  },
+  "ko": {
+   "Default": "미 해병대 UH-1Y 베놈,미 해병대 UH-1Y 베놈",
+   "Squadron1": "UH-1N HMLA-167 'Warriors',UH-1N",
+   "Squadron10": "UH-1N HMLA-775 'Coyotes',UH-1N",
+   "Squadron2": "UH-1N HMLA-169 'Vipers',UH-1N",
+   "Squadron3": "UH-1N HMLA-267 'Stingers',UH-1N",
+   "Squadron4": "UH-1N HMLA-269 'Gunrunners',UH-1N",
+   "Squadron5": "UH-1N HMLA-367 'Scarface',UH-1N",
+   "Squadron6": "UH-1N HMLA-369 'Gunfighters',UH-1N",
+   "Squadron7": "UH-1N HMLA-467 'Sabers',UH-1N",
+   "Squadron8": "UH-1N HMLA-469 'Vengeance',UH-1N",
+   "Squadron9": "UH-1N HMLA-773 'Red Dogs',UH-1N",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3737267013"
+  ]
+ },
+ "usn_ah-64na": {
+  "en": {
+   "Default": "AH-64NA,AH-64NA Sea Apache",
+   "Squadron1": "AH-64NA,AH-64NA",
+   "Type": "Attack Helicopter"
+  },
+  "ko": {
+   "Default": "미 해군 시 아파치 전시 연구,미 해군 시 아파치 전시 연구",
+   "Squadron1": "AH-64NA,AH-64NA",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3425450153"
+  ]
+ },
+ "usn_ch-46_udp_1": {
+  "en": {
+   "Default": "CH-46 (DP1),CH-46 (DP1)",
+   "Squadron1": "CH-46E HMM-165 'White Knights',CH-46",
+   "Squadron2": "CH-46E HMM-262 'Flying Tigers',CH-46",
+   "Squadron3": "CH-46E HMM-263 'Thunder Chickens',CH-46",
+   "Squadron4": "CH-46E HMM-264 'Black Knights',CH-46",
+   "Squadron5": "CH-46E HMM-265 'Dragons',CH-46",
+   "Squadron6": "CH-46D HC-11 'Gunbearers',CH-46",
+   "Type": "Medium Lift Helicopter,FDO-CTD mod"
+  },
+  "ko": {
+   "Default": "CH-46 (DP1),CH-46 (DP1)",
+   "Squadron1": "CH-46E HMM-165 'White Knights',CH-46",
+   "Squadron2": "CH-46E HMM-262 'Flying Tigers',CH-46",
+   "Squadron3": "CH-46E HMM-263 'Thunder Chickens',CH-46",
+   "Squadron4": "CH-46E HMM-264 'Black Knights',CH-46",
+   "Squadron5": "CH-46E HMM-265 'Dragons',CH-46",
+   "Squadron6": "CH-46D HC-11 'Gunbearers',CH-46",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3466015602"
+  ]
+ },
+ "usn_ch-46_udp_2": {
+  "en": {
+   "Default": "CH-46 (DP2),CH-46 (DP2)",
+   "Squadron1": "CH-46E HMM-165 'White Knights',CH-46",
+   "Squadron2": "CH-46E HMM-262 'Flying Tigers',CH-46",
+   "Squadron3": "CH-46E HMM-263 'Thunder Chickens',CH-46",
+   "Squadron4": "CH-46E HMM-264 'Black Knights',CH-46",
+   "Squadron5": "CH-46E HMM-265 'Dragons',CH-46",
+   "Squadron6": "CH-46D HC-11 'Gunbearers',CH-46",
+   "Type": "Medium Lift Helicopter,FDO-CTD mod"
+  },
+  "ko": {
+   "Default": "CH-46 (DP2),CH-46 (DP2)",
+   "Squadron1": "CH-46E HMM-165 'White Knights',CH-46",
+   "Squadron2": "CH-46E HMM-262 'Flying Tigers',CH-46",
+   "Squadron3": "CH-46E HMM-263 'Thunder Chickens',CH-46",
+   "Squadron4": "CH-46E HMM-264 'Black Knights',CH-46",
+   "Squadron5": "CH-46E HMM-265 'Dragons',CH-46",
+   "Squadron6": "CH-46D HC-11 'Gunbearers',CH-46",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3466015602"
+  ]
+ },
+ "usn_ch-46_udp_3": {
+  "en": {
+   "Default": "CH-46 (DP3),CH-46 (DP3)",
+   "Squadron1": "CH-46E HMM-165 'White Knights',CH-46",
+   "Squadron2": "CH-46E HMM-262 'Flying Tigers',CH-46",
+   "Squadron3": "CH-46E HMM-263 'Thunder Chickens',CH-46",
+   "Squadron4": "CH-46E HMM-264 'Black Knights',CH-46",
+   "Squadron5": "CH-46E HMM-265 'Dragons',CH-46",
+   "Squadron6": "CH-46D HC-11 'Gunbearers',CH-46",
+   "Type": "Medium Lift Helicopter,FDO-CTD mod"
+  },
+  "ko": {
+   "Default": "CH-46 (DP3),CH-46 (DP3)",
+   "Squadron1": "CH-46E HMM-165 'White Knights',CH-46",
+   "Squadron2": "CH-46E HMM-262 'Flying Tigers',CH-46",
+   "Squadron3": "CH-46E HMM-263 'Thunder Chickens',CH-46",
+   "Squadron4": "CH-46E HMM-264 'Black Knights',CH-46",
+   "Squadron5": "CH-46E HMM-265 'Dragons',CH-46",
+   "Squadron6": "CH-46D HC-11 'Gunbearers',CH-46",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3466015602"
+  ]
+ },
+ "usn_ch-46_udp_4": {
+  "en": {
+   "Default": "CH-46 (DP4),CH-46 (DP4)",
+   "Squadron1": "CH-46E HMM-165 'White Knights',CH-46",
+   "Squadron2": "CH-46E HMM-262 'Flying Tigers',CH-46",
+   "Squadron3": "CH-46E HMM-263 'Thunder Chickens',CH-46",
+   "Squadron4": "CH-46E HMM-264 'Black Knights',CH-46",
+   "Squadron5": "CH-46E HMM-265 'Dragons',CH-46",
+   "Squadron6": "CH-46D HC-11 'Gunbearers',CH-46",
+   "Type": "Medium Lift Helicopter,FDO-CTD mod"
+  },
+  "ko": {
+   "Default": "CH-46 (DP4),CH-46 (DP4)",
+   "Squadron1": "CH-46E HMM-165 'White Knights',CH-46",
+   "Squadron2": "CH-46E HMM-262 'Flying Tigers',CH-46",
+   "Squadron3": "CH-46E HMM-263 'Thunder Chickens',CH-46",
+   "Squadron4": "CH-46E HMM-264 'Black Knights',CH-46",
+   "Squadron5": "CH-46E HMM-265 'Dragons',CH-46",
+   "Squadron6": "CH-46D HC-11 'Gunbearers',CH-46",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3466015602"
+  ]
+ },
+ "usn_ch-46d": {
+  "en": {
+   "Default": "CH-46D,CH-46D",
+   "Squadron1": "CH-46D HC-3 'Pack Rats',CH-46D",
+   "Squadron2": "CH-46D HC-5 'Providers',CH-46D",
+   "Squadron3": "CH-46D HC-6 'Chargers',CH-46D",
+   "Squadron4": "CH-46D HC-8 'Dragon Whales',CH-46D",
+   "Squadron5": "CH-46D HC-11 'Gunbearers',CH-46D",
+   "Squadron6": "CH-46D HC-16 'Bull Frogs',CH-46D",
+   "Type": "Medium Lift Helicopter"
+  },
+  "ko": {
+   "Default": "미 해군 CH-46D 시 나이트,미 해군 CH-46D 시 나이트",
+   "Squadron1": "CH-46D HC-3 'Pack Rats',CH-46D",
+   "Squadron2": "CH-46D HC-5 'Providers',CH-46D",
+   "Squadron3": "CH-46D HC-6 'Chargers',CH-46D",
+   "Squadron4": "CH-46D HC-8 'Dragon Whales',CH-46D",
+   "Squadron5": "CH-46D HC-11 'Gunbearers',CH-46D",
+   "Squadron6": "CH-46D HC-16 'Bull Frogs',CH-46D",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3737267013"
+  ]
+ },
+ "usn_hh-60h": {
+  "en": {
+   "Default": "HH-60H,HH-60H",
+   "Squadron1": "HH-60H HS-1 'Sea Horse',HH-60H",
+   "Squadron10": "HH-60H HS-11 'Dragonslayers',HH-60H",
+   "Squadron11": "HH-60H HS-14 'Chargers',HH-60H",
+   "Squadron12": "HH-60H HS-15 'Red Lions',HH-60H",
+   "Squadron2": "HH-60H HS-2 'Golden Falcons',HH-60H",
+   "Squadron3": "HH-60H HS-3 'Tridents',HH-60H",
+   "Squadron4": "HH-60H HS-4 'Black Knights',HH-60H",
+   "Squadron5": "HH-60H HS-5 'Night Dippers',HH-60H",
+   "Squadron6": "HH-60H HS-6 'Indians',HH-60H",
+   "Squadron7": "HH-60H HS-7 'Dusty Dogs',HH-60H",
+   "Squadron8": "HH-60H HS-8 'Eight-Ballers',HH-60H",
+   "Squadron9": "HH-60H HS-10 'Warhawks',HH-60H",
+   "Type": "Utility Helicopter"
+  },
+  "ko": {
+   "Default": "미 해군 HH-60H 레스큐 호크,미 해군 HH-60H 레스큐 호크",
+   "Squadron1": "HH-60H HS-1 'Sea Horse',HH-60H",
+   "Squadron10": "HH-60H HS-11 'Dragonslayers',HH-60H",
+   "Squadron11": "HH-60H HS-14 'Chargers',HH-60H",
+   "Squadron12": "HH-60H HS-15 'Red Lions',HH-60H",
+   "Squadron2": "HH-60H HS-2 'Golden Falcons',HH-60H",
+   "Squadron3": "HH-60H HS-3 'Tridents',HH-60H",
+   "Squadron4": "HH-60H HS-4 'Black Knights',HH-60H",
+   "Squadron5": "HH-60H HS-5 'Night Dippers',HH-60H",
+   "Squadron6": "HH-60H HS-6 'Indians',HH-60H",
+   "Squadron7": "HH-60H HS-7 'Dusty Dogs',HH-60H",
+   "Squadron8": "HH-60H HS-8 'Eight-Ballers',HH-60H",
+   "Squadron9": "HH-60H HS-10 'Warhawks',HH-60H",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3737267013"
+  ]
+ },
+ "usn_mh-60r": {
+  "en": {
+   "Default": "MH-60R,MH-60R",
+   "Squadron1": "MH-60R HSM-35 'Magicians',MH-60R",
+   "Squadron10": "MH-60R HSM-60 'Jaquars',MH-60R",
+   "Squadron11": "MH-60R HSM-70 'Spartans',MH-60R",
+   "Squadron12": "MH-60R HSM-71 'Raptors',MH-60R",
+   "Squadron13": "MH-60R HSM-72 'Proud Warriors',MH-60R",
+   "Squadron14": "MH-60R HSM-73 'Battle Cats',MH-60R",
+   "Squadron15": "MH-60R HSM-74 'Swamp Fox',MH-60R",
+   "Squadron16": "MH-60R HSM-75 'Wolfpack',MH-60R",
+   "Squadron17": "MH-60R HSM-77 'Saberhawks',MH-60R",
+   "Squadron18": "MH-60R HSM-78 'Blue Hawks',MH-60R",
+   "Squadron19": "MH-60R HSM-79 'Griffins',MH-60R",
+   "Squadron2": "MH-60R HSM-37 'Easy Riders',MH-60R",
+   "Squadron3": "MH-60R HSM-40 'Airwolves',MH-60R",
+   "Squadron4": "MH-60R HSM-41 'Seahawks',MH-60R",
+   "Squadron5": "MH-60R HSM-46 'Grandmasters',MH-60R",
+   "Squadron6": "MH-60R HSM-48 'Vipers',MH-60R",
+   "Squadron7": "MH-60R HSM-49 'Scorpions',MH-60R",
+   "Squadron8": "MH-60R HSM-50 'Valkyries',MH-60R",
+   "Squadron9": "MH-60R HSM-51 'Warlords',MH-60R",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "미 해군 MH-60R 시호크,미 해군 MH-60R 시호크",
+   "Squadron1": "MH-60R HSM-35 'Magicians',MH-60R",
+   "Squadron10": "MH-60R HSM-60 'Jaquars',MH-60R",
+   "Squadron11": "MH-60R HSM-70 'Spartans',MH-60R",
+   "Squadron12": "MH-60R HSM-71 'Raptors',MH-60R",
+   "Squadron13": "MH-60R HSM-72 'Proud Warriors',MH-60R",
+   "Squadron14": "MH-60R HSM-73 'Battle Cats',MH-60R",
+   "Squadron15": "MH-60R HSM-74 'Swamp Fox',MH-60R",
+   "Squadron16": "MH-60R HSM-75 'Wolfpack',MH-60R",
+   "Squadron17": "MH-60R HSM-77 'Saberhawks',MH-60R",
+   "Squadron18": "MH-60R HSM-78 'Blue Hawks',MH-60R",
+   "Squadron19": "MH-60R HSM-79 'Griffins',MH-60R",
+   "Squadron2": "MH-60R HSM-37 'Easy Riders',MH-60R",
+   "Squadron3": "MH-60R HSM-40 'Airwolves',MH-60R",
+   "Squadron4": "MH-60R HSM-41 'Seahawks',MH-60R",
+   "Squadron5": "MH-60R HSM-46 'Grandmasters',MH-60R",
+   "Squadron6": "MH-60R HSM-48 'Vipers',MH-60R",
+   "Squadron7": "MH-60R HSM-49 'Scorpions',MH-60R",
+   "Squadron8": "MH-60R HSM-50 'Valkyries',MH-60R",
+   "Squadron9": "MH-60R HSM-51 'Warlords',MH-60R",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3737267013"
+  ]
+ },
+ "usn_mh-60r_p2": {
+  "en": {
+   "Default": "MH-60R (Phase II),MH-60R",
+   "Squadron1": "MH-60R HSM-35 'Magicians',HSM-35",
+   "Squadron10": "MH-60R HSM-60 'Jaquars',HSM-60",
+   "Squadron11": "MH-60R HSM-70 'Spartans',HSM-70",
+   "Squadron12": "MH-60R HSM-71 'Raptors',HSM-71",
+   "Squadron13": "MH-60R HSM-72 'Proud Warriors',HSM-72",
+   "Squadron14": "MH-60R HSM-73 'Battle Cats',HSM-73",
+   "Squadron15": "MH-60R HSM-74 'Swamp Fox',HSM-74",
+   "Squadron16": "MH-60R HSM-75 'Wolfpack',HSM-75",
+   "Squadron17": "MH-60R HSM-77 'Saberhawks',HSM-77",
+   "Squadron18": "MH-60R HSM-78 'Blue Hawks',HSM-78",
+   "Squadron19": "MH-60R HSM-79 'Griffins',HSM-79",
+   "Squadron2": "MH-60R HSM-37 'Easy Riders',HSM-37",
+   "Squadron3": "MH-60R HSM-40 'Airwolves',HSM-40",
+   "Squadron4": "MH-60R HSM-41 'Seahawks',HSM-41",
+   "Squadron5": "MH-60R HSM-46 'Grandmasters',HSM-46",
+   "Squadron6": "MH-60R HSM-48 'Vipers',HSM-48",
+   "Squadron7": "MH-60R HSM-49 'Scorpions',HSM-49",
+   "Squadron8": "MH-60R HSM-50 'Valkyries',HSM-50",
+   "Squadron9": "MH-60R HSM-51 'Warlords',HSM-51",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "미 해군 MH-60R 시호크 후기 프리셋,미 해군 MH-60R 시호크 후기 프리셋",
+   "Squadron1": "MH-60R HSM-35 'Magicians',HSM-35",
+   "Squadron10": "MH-60R HSM-60 'Jaquars',HSM-60",
+   "Squadron11": "MH-60R HSM-70 'Spartans',HSM-70",
+   "Squadron12": "MH-60R HSM-71 'Raptors',HSM-71",
+   "Squadron13": "MH-60R HSM-72 'Proud Warriors',HSM-72",
+   "Squadron14": "MH-60R HSM-73 'Battle Cats',HSM-73",
+   "Squadron15": "MH-60R HSM-74 'Swamp Fox',HSM-74",
+   "Squadron16": "MH-60R HSM-75 'Wolfpack',HSM-75",
+   "Squadron17": "MH-60R HSM-77 'Saberhawks',HSM-77",
+   "Squadron18": "MH-60R HSM-78 'Blue Hawks',HSM-78",
+   "Squadron19": "MH-60R HSM-79 'Griffins',HSM-79",
+   "Squadron2": "MH-60R HSM-37 'Easy Riders',HSM-37",
+   "Squadron3": "MH-60R HSM-40 'Airwolves',HSM-40",
+   "Squadron4": "MH-60R HSM-41 'Seahawks',HSM-41",
+   "Squadron5": "MH-60R HSM-46 'Grandmasters',HSM-46",
+   "Squadron6": "MH-60R HSM-48 'Vipers',HSM-48",
+   "Squadron7": "MH-60R HSM-49 'Scorpions',HSM-49",
+   "Squadron8": "MH-60R HSM-50 'Valkyries',HSM-50",
+   "Squadron9": "MH-60R HSM-51 'Warlords',HSM-51",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3390330875"
+  ]
+ },
+ "usn_mh-60s": {
+  "en": {
+   "Default": "MH-60S,MH-60S",
+   "Squadron1": "MH-60S HSC-2 'Fleet Angels',HSC-2",
+   "Squadron10": "MH-60S HSC-12 'Golden Falcons',HSC-12",
+   "Squadron11": "MH-60S HSC-14 'Chargers',HSC-14",
+   "Squadron12": "MH-60S HSC-15 'Red Lions',HSC-15",
+   "Squadron13": "MH-60S HSC-21 'Blackjacks',HSC-21",
+   "Squadron14": "MH-60S HSC-22 'Sea Knights',HSC-22",
+   "Squadron15": "MH-60S HSC-23 'Wildcards',HSC-23",
+   "Squadron16": "MH-60S HSC-25 'Island Knights',HSC-25",
+   "Squadron17": "MH-60S HSC-26 'Chargers',HSC-26",
+   "Squadron18": "MH-60S HSC-28 'Dragon Whales',HSC-28",
+   "Squadron2": "MH-60S HSC-3 'Merlins',HSC-3",
+   "Squadron3": "MH-60S HSC-4 'Black Knights',HSC-4",
+   "Squadron4": "MH-60S HSC-5 'Nightdippers',HSC-5",
+   "Squadron5": "MH-60S HSC-6 'Screamin Indians',HSC-6",
+   "Squadron6": "MH-60S HSC-7 'Dusty Dogs',HSC-7",
+   "Squadron7": "MH-60S HSC-8 'Eight-Ballers',HSC-8",
+   "Squadron8": "MH-60S HSC-9 'Tridents',HSC-9",
+   "Squadron9": "MH-60S HSC-11 'Dragonslyers',HSC-11",
+   "Type": "Utility Helicopter"
+  },
+  "ko": {
+   "Default": "미 해군 MH-60S 시호크,미 해군 MH-60S 시호크",
+   "Squadron1": "MH-60S HSC-2 'Fleet Angels',HSC-2",
+   "Squadron10": "MH-60S HSC-12 'Golden Falcons',HSC-12",
+   "Squadron11": "MH-60S HSC-14 'Chargers',HSC-14",
+   "Squadron12": "MH-60S HSC-15 'Red Lions',HSC-15",
+   "Squadron13": "MH-60S HSC-21 'Blackjacks',HSC-21",
+   "Squadron14": "MH-60S HSC-22 'Sea Knights',HSC-22",
+   "Squadron15": "MH-60S HSC-23 'Wildcards',HSC-23",
+   "Squadron16": "MH-60S HSC-25 'Island Knights',HSC-25",
+   "Squadron17": "MH-60S HSC-26 'Chargers',HSC-26",
+   "Squadron18": "MH-60S HSC-28 'Dragon Whales',HSC-28",
+   "Squadron2": "MH-60S HSC-3 'Merlins',HSC-3",
+   "Squadron3": "MH-60S HSC-4 'Black Knights',HSC-4",
+   "Squadron4": "MH-60S HSC-5 'Nightdippers',HSC-5",
+   "Squadron5": "MH-60S HSC-6 'Screamin Indians',HSC-6",
+   "Squadron6": "MH-60S HSC-7 'Dusty Dogs',HSC-7",
+   "Squadron7": "MH-60S HSC-8 'Eight-Ballers',HSC-8",
+   "Squadron8": "MH-60S HSC-9 'Tridents',HSC-9",
+   "Squadron9": "MH-60S HSC-11 'Dragonslyers',HSC-11",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3390330875"
+  ]
+ },
+ "usn_sh-2f_mef": {
+  "en": {
+   "Default": "SH-2F MEF,SH-2F",
+   "Squadron1": "SH-2F HSL-31 'Archangels',HSL-31",
+   "Squadron2": "SH-2F HSL-32 'Invaders',HSL-32",
+   "Squadron3": "SH-2F HSL-33 'Seasnakes',HSL-33",
+   "Squadron4": "SH-2F HSL-34 'Greencheckers',HSL-34",
+   "Squadron5": "SH-2F HSL-35 'Magicians',HSL-35",
+   "Squadron6": "SH-2F HSL-36 'Lamplighters',HSL-36",
+   "Squadron7": "SH-2F HSL-37 'Easy Riders',HSL-37",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "미 해군 SH-2F 시스프라이트 후기 프리셋,미 해군 SH-2F 시스프라이트 후기 프리셋",
+   "Squadron1": "SH-2F HSL-31 'Archangels',HSL-31",
+   "Squadron2": "SH-2F HSL-32 'Invaders',HSL-32",
+   "Squadron3": "SH-2F HSL-33 'Seasnakes',HSL-33",
+   "Squadron4": "SH-2F HSL-34 'Greencheckers',HSL-34",
+   "Squadron5": "SH-2F HSL-35 'Magicians',HSL-35",
+   "Squadron6": "SH-2F HSL-36 'Lamplighters',HSL-36",
+   "Squadron7": "SH-2F HSL-37 'Easy Riders',HSL-37",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3718175316"
+  ]
+ },
+ "usn_sh-2g": {
+  "en": {
+   "Default": "SH-2G,SH-2G Super Seasprite",
+   "Squadron1": "SH-2F HSL-31,SH-2",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "미 해군 SH-2G 슈퍼 시스프라이트,미 해군 SH-2G 슈퍼 시스프라이트",
+   "Squadron1": "SH-2F HSL-31,SH-2",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3387614090"
+  ]
+ },
+ "usn_sh-3h_udp_1": {
+  "en": {
+   "Default": "SH-3H (DP1),SH-3H (DP1)",
+   "Squadron1": "SH-3H HS-9 'Sea Griffins',SH-3H",
+   "Type": "ASW Helicopter,FDO-CTD mod"
+  },
+  "ko": {
+   "Default": "SH-3H (DP1),SH-3H (DP1)",
+   "Squadron1": "SH-3H HS-9 'Sea Griffins',SH-3H",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3466015602"
+  ]
+ },
+ "usn_sh-3h_udp_2": {
+  "en": {
+   "Default": "SH-3H (DP2),SH-3H (DP2)",
+   "Squadron1": "SH-3H HS-9 'Sea Griffins',SH-3H",
+   "Type": "ASW Helicopter,FDO-CTD mod"
+  },
+  "ko": {
+   "Default": "SH-3H (DP2),SH-3H (DP2)",
+   "Squadron1": "SH-3H HS-9 'Sea Griffins',SH-3H",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3466015602"
+  ]
+ },
+ "usn_sh-3j": {
+  "en": {
+   "Default": "SH-3J Sea King,SH-3J",
+   "Squadron1": "SH-3J HS-9 'Sea Griffins',SH-3J",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "SH-3J Sea King,SH-3J Sea King",
+   "Squadron1": "SH-3J 제9대잠헬기비행대 ‘시 그리핀스’,SH-3J",
+   "Type": "대잠 헬기"
+  },
+  "sources": [
+   "3413868677"
+  ]
+ },
+ "usn_sh-60b": {
+  "en": {
+   "Default": "SH-60B,SH-60B",
+   "Squadron1": "SH-60B HSL-37 'Easy Riders',SH-60B",
+   "Squadron10": "SH-60B HSL-48 'Vipers',SH-60B",
+   "Squadron11": "SH-60B HSL-49 'Scorpions',SH-60B",
+   "Squadron12": "SH-60B HSL-51 'Warlords',SH-60B",
+   "Squadron13": "SH-60B HSL-60 'Jaquars',SH-60B",
+   "Squadron2": "SH-60B HSL-40 'Airwolves',SH-60B",
+   "Squadron3": "SH-60B HSL-41 'Seahawks',SH-60B",
+   "Squadron4": "SH-60B HSL-42 'Proud Warriors',SH-60B",
+   "Squadron5": "SH-60B HSL-43 'Battle Cats',SH-60B",
+   "Squadron6": "SH-60B HSL-44 'Swamp Fox',SH-60B",
+   "Squadron7": "SH-60B HSL-45 'Wolfpack',SH-60B",
+   "Squadron8": "SH-60B HSL-46 'Grandmasters',SH-60B",
+   "Squadron9": "SH-60B HSL-47 'Saberhawks',SH-60B",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "미 해군 SH-60B 시호크,미 해군 SH-60B 시호크",
+   "Squadron1": "SH-60B HSL-37 'Easy Riders',SH-60B",
+   "Squadron10": "SH-60B HSL-48 'Vipers',SH-60B",
+   "Squadron11": "SH-60B HSL-49 'Scorpions',SH-60B",
+   "Squadron12": "SH-60B HSL-51 'Warlords',SH-60B",
+   "Squadron13": "SH-60B HSL-60 'Jaquars',SH-60B",
+   "Squadron2": "SH-60B HSL-40 'Airwolves',SH-60B",
+   "Squadron3": "SH-60B HSL-41 'Seahawks',SH-60B",
+   "Squadron4": "SH-60B HSL-42 'Proud Warriors',SH-60B",
+   "Squadron5": "SH-60B HSL-43 'Battle Cats',SH-60B",
+   "Squadron6": "SH-60B HSL-44 'Swamp Fox',SH-60B",
+   "Squadron7": "SH-60B HSL-45 'Wolfpack',SH-60B",
+   "Squadron8": "SH-60B HSL-46 'Grandmasters',SH-60B",
+   "Squadron9": "SH-60B HSL-47 'Saberhawks',SH-60B",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3737267013"
+  ]
+ },
+ "usn_sh-60f": {
+  "en": {
+   "Default": "SH-60F,SH-60F",
+   "Squadron1": "SH-60F HS-1 'Sea Horse',SH-60F",
+   "Squadron10": "SH-60F HS-11 'Dragonslayers',SH-60F",
+   "Squadron11": "SH-60F HS-14 'Chargers',SH-60F",
+   "Squadron12": "SH-60F HS-15 'Red Lions',SH-60F",
+   "Squadron2": "SH-60F HS-2 'Golden Falcons',SH-60F",
+   "Squadron3": "SH-60F HS-3 'Tridents',SH-60F",
+   "Squadron4": "SH-60F HS-4 'Black Knights',SH-60F",
+   "Squadron5": "SH-60F HS-5 'Night Dippers',SH-60F",
+   "Squadron6": "SH-60F HS-6 'Indians',SH-60F",
+   "Squadron7": "SH-60F HS-7 'Dusty Dogs',SH-60F",
+   "Squadron8": "SH-60F HS-8 'Eight-Ballers',SH-60F",
+   "Squadron9": "SH-60F HS-10 'Warhawks',SH-60F",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "미 해군 SH-60F 오션호크,미 해군 SH-60F 오션호크",
+   "Squadron1": "SH-60F HS-1 'Sea Horse',SH-60F",
+   "Squadron10": "SH-60F HS-11 'Dragonslayers',SH-60F",
+   "Squadron11": "SH-60F HS-14 'Chargers',SH-60F",
+   "Squadron12": "SH-60F HS-15 'Red Lions',SH-60F",
+   "Squadron2": "SH-60F HS-2 'Golden Falcons',SH-60F",
+   "Squadron3": "SH-60F HS-3 'Tridents',SH-60F",
+   "Squadron4": "SH-60F HS-4 'Black Knights',SH-60F",
+   "Squadron5": "SH-60F HS-5 'Night Dippers',SH-60F",
+   "Squadron6": "SH-60F HS-6 'Indians',SH-60F",
+   "Squadron7": "SH-60F HS-7 'Dusty Dogs',SH-60F",
+   "Squadron8": "SH-60F HS-8 'Eight-Ballers',SH-60F",
+   "Squadron9": "SH-60F HS-10 'Warhawks',SH-60F",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3737267013"
+  ]
+ },
+ "usn_sh_3h": {
+  "en": {
+   "Default": "SH-3H Sea King,SH-3H",
+   "Squadron1": "SH-3H HS-9 'Sea Griffins',SH-3H",
+   "Squadron2": "HSS-3B 'Sakana',HSS-3B",
+   "Squadron3": "HSS-3B 'Karasu',HSS-3B",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "SH-3H Sea King,SH-3H Sea King",
+   "Squadron1": "SH-3H HS-9 'Sea Griffins',SH-3H",
+   "Squadron2": "HSS-3B 'Sakana',HSS-3B",
+   "Squadron3": "HSS-3B 'Karasu',HSS-3B",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3413868677"
+  ]
+ },
+ "wp_ka-27_dp1": {
+  "en": {
+   "Default": "Ka-27PL (DP1),Ka-27PL (DP1)",
+   "Squadron1": "Ka-27PL Yak-38 1/396th PLAVP,Ka-27PL",
+   "Squadron2": "Ka-27PL Yak-38 2/396th PLAVP,Ka-27PL",
+   "Squadron3": "Ka-27PL 3/396th PLAVP,Ka-27PL",
+   "Squadron4": "Ka-27PL Yak-38 1/710th PLAVP,Ka-27PL",
+   "Squadron5": "Ka-27PL Yak-38 2/710th PLAVP,Ka-27PL",
+   "Squadron6": "Ka-27PL Yak-38 1/38th KVP,Ka-27PL",
+   "Squadron7": "Ka-27PL Yak-38 2/38th KVP,Ka-27PL",
+   "Squadron8": "Ka-27PL 3/38th KVP,Ka-27PL",
+   "Type": "ASW Helicopter,Deck Park"
+  },
+  "ko": {
+   "Default": "Ka-27PL (DP1),Ka-27PL (DP1)",
+   "Squadron1": "Ka-27PL Yak-38 1/396th PLAVP,Ka-27PL",
+   "Squadron2": "Ka-27PL Yak-38 2/396th PLAVP,Ka-27PL",
+   "Squadron3": "Ka-27PL 3/396th PLAVP,Ka-27PL",
+   "Squadron4": "Ka-27PL Yak-38 1/710th PLAVP,Ka-27PL",
+   "Squadron5": "Ka-27PL Yak-38 2/710th PLAVP,Ka-27PL",
+   "Squadron6": "Ka-27PL Yak-38 1/38th KVP,Ka-27PL",
+   "Squadron7": "Ka-27PL Yak-38 2/38th KVP,Ka-27PL",
+   "Squadron8": "Ka-27PL 3/38th KVP,Ka-27PL",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3805795761"
+  ]
+ },
+ "wp_ka-27_dp2": {
+  "en": {
+   "Default": "Ka-27PL (DP2),Ka-27PL (DP2)",
+   "Squadron1": "Ka-27PL Yak-38 1/396th PLAVP,Ka-27PL",
+   "Squadron2": "Ka-27PL Yak-38 2/396th PLAVP,Ka-27PL",
+   "Squadron3": "Ka-27PL 3/396th PLAVP,Ka-27PL",
+   "Squadron4": "Ka-27PL Yak-38 1/710th PLAVP,Ka-27PL",
+   "Squadron5": "Ka-27PL Yak-38 2/710th PLAVP,Ka-27PL",
+   "Squadron6": "Ka-27PL Yak-38 1/38th KVP,Ka-27PL",
+   "Squadron7": "Ka-27PL Yak-38 2/38th KVP,Ka-27PL",
+   "Squadron8": "Ka-27PL 3/38th KVP,Ka-27PL",
+   "Type": "ASW Helicopter,Deck Park"
+  },
+  "ko": {
+   "Default": "Ka-27PL (DP2),Ka-27PL (DP2)",
+   "Squadron1": "Ka-27PL Yak-38 1/396th PLAVP,Ka-27PL",
+   "Squadron2": "Ka-27PL Yak-38 2/396th PLAVP,Ka-27PL",
+   "Squadron3": "Ka-27PL 3/396th PLAVP,Ka-27PL",
+   "Squadron4": "Ka-27PL Yak-38 1/710th PLAVP,Ka-27PL",
+   "Squadron5": "Ka-27PL Yak-38 2/710th PLAVP,Ka-27PL",
+   "Squadron6": "Ka-27PL Yak-38 1/38th KVP,Ka-27PL",
+   "Squadron7": "Ka-27PL Yak-38 2/38th KVP,Ka-27PL",
+   "Squadron8": "Ka-27PL 3/38th KVP,Ka-27PL",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3805795761"
+  ]
+ },
+ "wp_ka-27_nm90": {
+  "en": {
+   "Default": "Ka-27PM (NM-90),Ka-27PM (NM-90)",
+   "Squadron1": "Ka-27PM 1/396th PLAVP,Ka-27PM",
+   "Squadron10": "Ka-27PM 5/38th KVP,Ka-27PM",
+   "Squadron2": "Ka-27PM 2/396th PLAVP,Ka-27PM",
+   "Squadron3": "Ka-27PM 3/396th PLAVP,Ka-27PM",
+   "Squadron4": "Ka-27PM 1/710th PLAVP,Ka-27PM",
+   "Squadron5": "Ka-27PM 2/710th PLAVP,Ka-27PM",
+   "Squadron6": "Ka-27PM 1/38th KVP,Ka-27PM",
+   "Squadron7": "Ka-27PM 2/38th KVP,Ka-27PM",
+   "Squadron8": "Ka-27PM 3/38th KVP,Ka-27PM",
+   "Squadron9": "Ka-27PM 4/38th KVP,Ka-27PM",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "Ka-27PM (NM-90),Ka-27PM (NM-90)",
+   "Squadron1": "Ka-27PM 1/396th PLAVP,Ka-27PM",
+   "Squadron10": "Ka-27PM 5/38th KVP,Ka-27PM",
+   "Squadron2": "Ka-27PM 2/396th PLAVP,Ka-27PM",
+   "Squadron3": "Ka-27PM 3/396th PLAVP,Ka-27PM",
+   "Squadron4": "Ka-27PM 1/710th PLAVP,Ka-27PM",
+   "Squadron5": "Ka-27PM 2/710th PLAVP,Ka-27PM",
+   "Squadron6": "Ka-27PM 1/38th KVP,Ka-27PM",
+   "Squadron7": "Ka-27PM 2/38th KVP,Ka-27PM",
+   "Squadron8": "Ka-27PM 3/38th KVP,Ka-27PM",
+   "Squadron9": "Ka-27PM 4/38th KVP,Ka-27PM",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3387954340"
+  ]
+ },
+ "wp_ka-27_nm99": {
+  "en": {
+   "Default": "Ka-27PNM (NM-99),Ka-27PNM (NM-99)",
+   "Squadron1": "Ka-27PNM 1/396th PLAVP,Ka-27PNM",
+   "Squadron10": "Ka-27PNM 5/38th KVP,Ka-27PNM",
+   "Squadron2": "Ka-27PNM 2/396th PLAVP,Ka-27PNM",
+   "Squadron3": "Ka-27PNM 3/396th PLAVP,Ka-27PNM",
+   "Squadron4": "Ka-27PNM 1/710th PLAVP,Ka-27PNM",
+   "Squadron5": "Ka-27PNM 2/710th PLAVP,Ka-27PNM",
+   "Squadron6": "Ka-27PNM 1/38th KVP,Ka-27PNM",
+   "Squadron7": "Ka-27PNM 2/38th KVP,Ka-27PNM",
+   "Squadron8": "Ka-27PNM 3/38th KVP,Ka-27PNM",
+   "Squadron9": "Ka-27PNM 4/38th KVP,Ka-27PNM",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "Ka-27PNM (NM-99),Ka-27PNM (NM-99)",
+   "Squadron1": "Ka-27PNM 1/396th PLAVP,Ka-27PNM",
+   "Squadron10": "Ka-27PNM 5/38th KVP,Ka-27PNM",
+   "Squadron2": "Ka-27PNM 2/396th PLAVP,Ka-27PNM",
+   "Squadron3": "Ka-27PNM 3/396th PLAVP,Ka-27PNM",
+   "Squadron4": "Ka-27PNM 1/710th PLAVP,Ka-27PNM",
+   "Squadron5": "Ka-27PNM 2/710th PLAVP,Ka-27PNM",
+   "Squadron6": "Ka-27PNM 1/38th KVP,Ka-27PNM",
+   "Squadron7": "Ka-27PNM 2/38th KVP,Ka-27PNM",
+   "Squadron8": "Ka-27PNM 3/38th KVP,Ka-27PNM",
+   "Squadron9": "Ka-27PNM 4/38th KVP,Ka-27PNM",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3387954340"
+  ]
+ },
+ "wp_ka-27_udp_1": {
+  "en": {
+   "Default": "Ka-27PL (DP1),Ka-27PL (DP1)",
+   "Squadron1": "Ka-27PL 1/396th PLAVP,Ka-27PL",
+   "Squadron2": "Ka-27PL 2/396th PLAVP,Ka-27PL",
+   "Squadron3": "Ka-27PL 3/396th PLAVP,Ka-27PL",
+   "Squadron4": "Ka-27PL 1/710th PLAVP,Ka-27PL",
+   "Squadron5": "Ka-27PL 2/710th PLAVP,Ka-27PL",
+   "Squadron6": "Ka-27PL 1/38th KVP,Ka-27PL",
+   "Squadron7": "Ka-27PL 2/38th KVP,Ka-27PL",
+   "Squadron8": "Ka-27PL 3/38th KVP,Ka-27PL",
+   "Type": "ASW Helicopter,FDO-CTD mod"
+  },
+  "ko": {
+   "Default": "Ka-27PL (DP1),Ka-27PL (DP1)",
+   "Squadron1": "Ka-27PL 1/396th PLAVP,Ka-27PL",
+   "Squadron2": "Ka-27PL 2/396th PLAVP,Ka-27PL",
+   "Squadron3": "Ka-27PL 3/396th PLAVP,Ka-27PL",
+   "Squadron4": "Ka-27PL 1/710th PLAVP,Ka-27PL",
+   "Squadron5": "Ka-27PL 2/710th PLAVP,Ka-27PL",
+   "Squadron6": "Ka-27PL 1/38th KVP,Ka-27PL",
+   "Squadron7": "Ka-27PL 2/38th KVP,Ka-27PL",
+   "Squadron8": "Ka-27PL 3/38th KVP,Ka-27PL",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3466015602"
+  ]
+ },
+ "wp_ka-27_udp_2": {
+  "en": {
+   "Default": "Ka-27PL (DP2),Ka-27PL (DP2)",
+   "Squadron1": "Ka-27PL 1/396th PLAVP,Ka-27PL",
+   "Squadron2": "Ka-27PL 2/396th PLAVP,Ka-27PL",
+   "Squadron3": "Ka-27PL 3/396th PLAVP,Ka-27PL",
+   "Squadron4": "Ka-27PL 1/710th PLAVP,Ka-27PL",
+   "Squadron5": "Ka-27PL 2/710th PLAVP,Ka-27PL",
+   "Squadron6": "Ka-27PL 1/38th KVP,Ka-27PL",
+   "Squadron7": "Ka-27PL 2/38th KVP,Ka-27PL",
+   "Squadron8": "Ka-27PL 3/38th KVP,Ka-27PL",
+   "Type": "ASW Helicopter,FDO-CTD mod"
+  },
+  "ko": {
+   "Default": "Ka-27PL (DP2),Ka-27PL (DP2)",
+   "Squadron1": "Ka-27PL 1/396th PLAVP,Ka-27PL",
+   "Squadron2": "Ka-27PL 2/396th PLAVP,Ka-27PL",
+   "Squadron3": "Ka-27PL 3/396th PLAVP,Ka-27PL",
+   "Squadron4": "Ka-27PL 1/710th PLAVP,Ka-27PL",
+   "Squadron5": "Ka-27PL 2/710th PLAVP,Ka-27PL",
+   "Squadron6": "Ka-27PL 1/38th KVP,Ka-27PL",
+   "Squadron7": "Ka-27PL 2/38th KVP,Ka-27PL",
+   "Squadron8": "Ka-27PL 3/38th KVP,Ka-27PL",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3466015602"
+  ]
+ },
+ "wp_ka-27_udp_3": {
+  "en": {
+   "Default": "Ka-27PL (DP3),Ka-27PL (DP3)",
+   "Squadron1": "Ka-27PL 1/396th PLAVP,Ka-27PL",
+   "Squadron2": "Ka-27PL 2/396th PLAVP,Ka-27PL",
+   "Squadron3": "Ka-27PL 3/396th PLAVP,Ka-27PL",
+   "Squadron4": "Ka-27PL 1/710th PLAVP,Ka-27PL",
+   "Squadron5": "Ka-27PL 2/710th PLAVP,Ka-27PL",
+   "Squadron6": "Ka-27PL 1/38th KVP,Ka-27PL",
+   "Squadron7": "Ka-27PL 2/38th KVP,Ka-27PL",
+   "Squadron8": "Ka-27PL 3/38th KVP,Ka-27PL",
+   "Type": "ASW Helicopter,FDO-CTD mod"
+  },
+  "ko": {
+   "Default": "Ka-27PL (DP3),Ka-27PL (DP3)",
+   "Squadron1": "Ka-27PL 1/396th PLAVP,Ka-27PL",
+   "Squadron2": "Ka-27PL 2/396th PLAVP,Ka-27PL",
+   "Squadron3": "Ka-27PL 3/396th PLAVP,Ka-27PL",
+   "Squadron4": "Ka-27PL 1/710th PLAVP,Ka-27PL",
+   "Squadron5": "Ka-27PL 2/710th PLAVP,Ka-27PL",
+   "Squadron6": "Ka-27PL 1/38th KVP,Ka-27PL",
+   "Squadron7": "Ka-27PL 2/38th KVP,Ka-27PL",
+   "Squadron8": "Ka-27PL 3/38th KVP,Ka-27PL",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3466015602"
+  ]
+ },
+ "wp_ka-27rdl": {
+  "en": {
+   "Default": "Ka-27RDL,Ka-27RDL",
+   "Squadron1": "Ka-27RDL 78th OKPLVP,Ka-27RDL",
+   "Squadron2": "Ka-27RDL 78th OKPLVP,Ka-27RDL",
+   "Squadron3": "Ka-27RDL 78th OKPLVP,Ka-27RDL",
+   "Squadron4": "Ka-27RDL 78th OKPLVP,Ka-27RDL",
+   "Type": "AEW Helicopter"
+  },
+  "ko": {
+   "Default": "러시아 Ka-31 함재 조기경보 헬기,러시아 Ka-31 함재 조기경보 헬기",
+   "Squadron1": "Ka-27RDL 78th OKPLVP,Ka-27RDL",
+   "Squadron2": "Ka-27RDL 78th OKPLVP,Ka-27RDL",
+   "Squadron3": "Ka-27RDL 78th OKPLVP,Ka-27RDL",
+   "Squadron4": "Ka-27RDL 78th OKPLVP,Ka-27RDL",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3632521998"
+  ]
+ },
+ "wp_ka_25e": {
+  "en": {
+   "Default": "Ka-25E Hormone-D,Ka-25E",
+   "Squadron1": "Ka-25E 78th OKPLVP,Ka-25E",
+   "Squadron2": "Ka-25E 92nd OKPLVP,Ka-25E",
+   "Squadron3": "Ka-25E 115th OKPLVP,Ka-25E",
+   "Squadron4": "Ka-25E 43rd OKPLVP,Ka-25E",
+   "Type": "EW Helicopter"
+  },
+  "ko": {
+   "Default": "Ka-25E Hormone-D,Ka-25E Hormone-D",
+   "Squadron1": "Ka-25E 78th OKPLVP,Ka-25E",
+   "Squadron2": "Ka-25E 92nd OKPLVP,Ka-25E",
+   "Squadron3": "Ka-25E 115th OKPLVP,Ka-25E",
+   "Squadron4": "Ka-25E 43rd OKPLVP,Ka-25E",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3413868677"
+  ]
+ },
+ "wp_ka_27pl": {
+  "en": {
+   "Default": "Ka-27PL Helix-A,Ka-27PL",
+   "Squadron1": "Ka-27PL 1/396th PLAVP,Ka-27PL",
+   "Squadron10": "Ka-27PL 5/38th KVP,Ka-27PL",
+   "Squadron11": "Ka-27PL 3/710th PLAVP,Ka-27PL",
+   "Squadron12": "Ka-27PL 4/396th PLAVP,Ka-27PL",
+   "Squadron13": "Ka-27PL 5/396th PLAVP,Ka-27PL",
+   "Squadron14": "Ka-27PL 6/396th PLAVP,Ka-27PL",
+   "Squadron2": "Ka-27PL 2/396th PLAVP,Ka-27PL",
+   "Squadron3": "Ka-27PL 3/396th PLAVP,Ka-27PL",
+   "Squadron4": "Ka-27PL 1/710th PLAVP,Ka-27PL",
+   "Squadron5": "Ka-27PL 2/710th PLAVP,Ka-27PL",
+   "Squadron6": "Ka-27PL 1/38th KVP,Ka-27PL",
+   "Squadron7": "Ka-27PL 2/38th KVP,Ka-27PL",
+   "Squadron8": "Ka-27PL 3/38th KVP,Ka-27PL",
+   "Squadron9": "Ka-27PL 4/38th KVP,Ka-27PL",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "Ka-27PL Helix-A,Ka-27PL Helix-A",
+   "Squadron1": "Ka-27PL 1/396th PLAVP,Ka-27PL",
+   "Squadron10": "Ka-27PL 5/38th KVP,Ka-27PL",
+   "Squadron11": "Ka-27PL 3/710th PLAVP,Ka-27PL",
+   "Squadron12": "Ka-27PL 4/396th PLAVP,Ka-27PL",
+   "Squadron13": "Ka-27PL 5/396th PLAVP,Ka-27PL",
+   "Squadron14": "Ka-27PL 6/396th PLAVP,Ka-27PL",
+   "Squadron2": "Ka-27PL 2/396th PLAVP,Ka-27PL",
+   "Squadron3": "Ka-27PL 3/396th PLAVP,Ka-27PL",
+   "Squadron4": "Ka-27PL 1/710th PLAVP,Ka-27PL",
+   "Squadron5": "Ka-27PL 2/710th PLAVP,Ka-27PL",
+   "Squadron6": "Ka-27PL 1/38th KVP,Ka-27PL",
+   "Squadron7": "Ka-27PL 2/38th KVP,Ka-27PL",
+   "Squadron8": "Ka-27PL 3/38th KVP,Ka-27PL",
+   "Squadron9": "Ka-27PL 4/38th KVP,Ka-27PL",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3413868677"
+  ]
+ },
+ "wp_mi-24p": {
+  "en": {
+   "Default": "Mi-24P,Mi-24P",
+   "Squadron1": "Mi-24P Soviet,Mi-24P",
+   "Squadron2": "Mi-24P Soviet,Mi-24P",
+   "Type": "Attack Helicopter"
+  },
+  "ko": {
+   "Default": "소련·러시아 Mi-24P 하인드,소련·러시아 Mi-24P 하인드",
+   "Squadron1": "Mi-24P Soviet,Mi-24P",
+   "Squadron2": "Mi-24P Soviet,Mi-24P",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3513571010"
+  ]
+ },
+ "wp_mi-24v": {
+  "en": {
+   "Default": "Mi-24V,Mi-24V",
+   "Squadron1": "Mi-24V Soviet,Mi-24V",
+   "Squadron2": "Mi-24V DDR,Mi-24V",
+   "Squadron3": "Mi-24V Poland,Mi-24V",
+   "Type": "Attack Helicopter"
+  },
+  "ko": {
+   "Default": "소련·러시아 Mi-24V 하인드,소련·러시아 Mi-24V 하인드",
+   "Squadron1": "Mi-24V Soviet,Mi-24V",
+   "Squadron2": "Mi-24V DDR,Mi-24V",
+   "Squadron3": "Mi-24V Poland,Mi-24V",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3513571010"
+  ]
+ },
+ "wp_mi-4mt": {
+  "en": {
+   "Default": "Mi-4ML,Mi-4ML",
+   "Squadron1": "Mi-4ML 745th PLAVP,Mi-4ML",
+   "Type": "ASW Helicopter"
+  },
+  "ko": {
+   "Default": "소련 Mi-4MT 대잠 체계 전시 연구,소련 Mi-4MT 대잠 체계 전시 연구",
+   "Squadron1": "Mi-4ML 745th PLAVP,Mi-4ML",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3827353039"
+  ]
+ },
+ "wp_mi-8t": {
+  "en": {
+   "Default": "Mi-8T,Mi-8T",
+   "Squadron1": "Mi-8T,Mi-8T",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "소련·러시아 Mi-8T 힙,소련·러시아 Mi-8T 힙",
+   "Squadron1": "Mi-8T,Mi-8T",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3465256032"
+  ]
+ },
+ "wp_mi-8tv": {
+  "en": {
+   "Default": "Mi-8TV,Mi-8TV",
+   "Squadron1": "Mi-8TV,Mi-8TV",
+   "Type": "Helicopter"
+  },
+  "ko": {
+   "Default": "소련·러시아 Mi-8TV 무장형 힙,소련·러시아 Mi-8TV 무장형 힙",
+   "Squadron1": "Mi-8TV,Mi-8TV",
+   "Type": "헬리콥터"
+  },
+  "sources": [
+   "3465256032"
+  ]
+ }
+}

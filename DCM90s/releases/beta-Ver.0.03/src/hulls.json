@@ -1,0 +1,200 @@
+{
+ "ships/ddl02/deck_mat.ini": [
+  {
+   "ws": "3574957049",
+   "files": [
+    [
+     "ships/DDL02/deck_mat.ini",
+     233,
+     "4958cec71caae27f112aebd8fe40097a32adfe372ab48759517c807603c9218e"
+    ],
+    [
+     "ships/DDL02/ran_ddl_quickmatch_deck_tex.png",
+     1312479,
+     ""
+    ],
+    [
+     "ships/DDL02/ran_ddl_quickmatch_deck_tex_specular.png",
+     722321,
+     ""
+    ],
+    [
+     "ships/DDL02/ran_ddl_quickmatch_deck_normal.png",
+     69714,
+     ""
+    ]
+   ]
+  },
+  {
+   "ws": "3820759806",
+   "files": [
+    [
+     "ships/DDL02/deck_mat.ini",
+     233,
+     "4958cec71caae27f112aebd8fe40097a32adfe372ab48759517c807603c9218e"
+    ],
+    [
+     "ships/DDL02/ran_ddl_quickmatch_deck_tex.png",
+     1312479,
+     ""
+    ],
+    [
+     "ships/DDL02/ran_ddl_quickmatch_deck_tex_specular.png",
+     722321,
+     ""
+    ],
+    [
+     "ships/DDL02/ran_ddl_quickmatch_deck_normal.png",
+     69714,
+     ""
+    ]
+   ]
+  }
+ ],
+ "ships/ddl02/hull_mat.ini": [
+  {
+   "ws": "3574957049",
+   "files": [
+    [
+     "ships/DDL02/hull_mat.ini",
+     349,
+     "95879c2f4280b20a237c5fdabc1642009f806a2759405fbb2db3262940c967aa"
+    ],
+    [
+     "ships/DDL02/ran_ddl_quickmatch_tex.png",
+     787447,
+     ""
+    ],
+    [
+     "ships/DDL02/ran_ddl_quickmatch_specular.png",
+     338108,
+     ""
+    ],
+    [
+     "ships/DDL02/ran_ddl_quickmatch_normal.png",
+     118261,
+     ""
+    ]
+   ]
+  },
+  {
+   "ws": "3820759806",
+   "files": [
+    [
+     "ships/DDL02/hull_mat.ini",
+     349,
+     "95879c2f4280b20a237c5fdabc1642009f806a2759405fbb2db3262940c967aa"
+    ],
+    [
+     "ships/DDL02/ran_ddl_quickmatch_tex.png",
+     787447,
+     ""
+    ],
+    [
+     "ships/DDL02/ran_ddl_quickmatch_specular.png",
+     338108,
+     ""
+    ],
+    [
+     "ships/DDL02/ran_ddl_quickmatch_normal.png",
+     118261,
+     ""
+    ]
+   ]
+  }
+ ],
+ "ships/ff_951/ff_951.ini": [
+  {
+   "ws": "3789208859",
+   "files": [
+    [
+     "ships/ff_951/ff_951.ini",
+     338,
+     "424bf47f00ee52ef41e18cf49f7bbfa62c85e8f9ca32e681ac96e27afc1eb549"
+    ],
+    [
+     "ships/ff_951/hull_tx.png",
+     2236146,
+     ""
+    ],
+    [
+     "ships/ff_951/hull_spec.png",
+     836366,
+     ""
+    ],
+    [
+     "ships/ff_951/hull_nm.png",
+     362956,
+     ""
+    ],
+    [
+     "ships/ff_951/hull_ao.png",
+     2645505,
+     ""
+    ]
+   ]
+  }
+ ],
+ "ships/pcc_756/pcc_756.ini": [
+  {
+   "ws": "3789208859",
+   "files": [
+    [
+     "ships/pcc_756/pcc_756.ini",
+     342,
+     "cbfddc7b74ea3da9bde5eed273ff3cc99c19a2a61793f82e135acff5779f812d"
+    ],
+    [
+     "ships/pcc_756/hull_tx.png",
+     3037873,
+     ""
+    ],
+    [
+     "ships/pcc_756/hull_spec.png",
+     1158858,
+     ""
+    ],
+    [
+     "ships/pcc_756/hull_nm.png",
+     1428421,
+     ""
+    ],
+    [
+     "ships/pcc_756/hull_ao.png",
+     3469554,
+     ""
+    ]
+   ]
+  },
+  {
+   "ws": "3812454152",
+   "files": [
+    [
+     "ships/pcc_756/pcc_756.ini",
+     342,
+     "cbfddc7b74ea3da9bde5eed273ff3cc99c19a2a61793f82e135acff5779f812d"
+    ],
+    [
+     "ships/pcc_756/hull_tx.png",
+     3037873,
+     ""
+    ],
+    [
+     "ships/pcc_756/hull_spec.png",
+     1158858,
+     ""
+    ],
+    [
+     "ships/pcc_756/hull_nm.png",
+     1428421,
+     ""
+    ],
+    [
+     "ships/pcc_756/hull_ao.png",
+     3469554,
+     ""
+    ]
+   ]
+  }
+ ]
+}

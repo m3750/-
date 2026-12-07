@@ -1,0 +1,65 @@
+﻿DCM90s 베타 Ver.0.03 시험 결과
+
+DCM 1.0.4.0과 베타 0.02의 정규 호스트 5종에 대응하는 수정 호스트를 사용했습니다.
+5종 모두 제독 및 함장 연구·건조 판정, 국가 필터, 서독 시작 편성, 위탁항 선택·할증, 두 플러그인의 후킹과 니미츠 함재기 시험을 통과했습니다.
+실제 게임 DLL의 발주 목록, 역할별 한도, 인도·재배치, JSON 저장·불러오기 경로를 테스트용 캠페인과 기종 목록으로 검사했습니다. 12대 전투기 자리에서 C·D 합계 16대는 거부됐고, 재배치로 들어온 6대는 한 번만 반영됐습니다.
+0.01/0.02 미적용 배포 모드에 누적 설치, 재검사 0개, 재적용 변경 0개, 복원 및 0.03 전체본·한글판 ZIP 내보내기를 확인했습니다. 전체본 내보내기 시험은 보유한 테스트 설치 폴더에서 진행했습니다.
+제보자가 사용한 정확한 함선·세이브는 확보되지 않았습니다. 연구 완료 후 막히는 모든 제보가 같은 원인인지는 알 수 없습니다.
+트론헤임 해안포 미식별은 재현하지 못했습니다. 구독 모드의 실제 PNG 공급 유무는 PC마다 다르며, 패치 후 함체 렌더링과 Unity 게임 화면 조작은 확인하지 못했습니다.
+
+PASS Admiral nation filter
+PASS Admiral zero-fee project wp_bpk_kotlin
+PASS Admiral unpaid project wp_bpk_kotlin_sam
+Admiral free/paid test cases 1/1
+PASS Admiral earned exact ship
+PASS Admiral wrong side locked
+PASS Admiral invalid ship locked
+PASS Admiral no point deduction
+PASS Career nation filter
+PASS Career zero-fee project wp_bpk_kotlin
+PASS Career unpaid project wp_bpk_kotlin_sam
+Career free/paid test cases 1/1
+PASS Career earned exact ship
+PASS Career wrong side locked
+PASS Career invalid ship locked
+PASS Career wrong nation locked
+PASS Career no point deduction
+PASS German 1972 roster
+PASS German 1972 free unlock
+PASS other captain untouched
+
+PASS German captain -> configured friendly Faslane
+PASS lost preferred yard -> open alternate
+PASS all yards unavailable
+PASS other nation not entitled
+PASS ordinary national yard takes priority
+PASS no change to admiral yard rules
+PASS quote 100 -> 125, 41 -> 52
+
+PASS C and D share 12 fighter slots
+PASS EA-6B and E-2D retain separate quotas
+PASS total capacity unchanged
+PASS second carrier and source capacity intact
+PASS overbooking shared fighter quota refused
+PASS AEW cannot use vacant fighter slots
+PASS other class unchanged
+PASS save carries a per-hull extension
+PASS new hull instance recovers identical layout
+PASS different hull ID cannot inherit slots
+PASS existing save without extension loads
+
+PASS DCM90s.AlliedYards.Entry hooked
+PASS DCM90s.DeckOptions.Entry hooked
+PASS native order list includes four catalogued variants
+PASS unlisted variant stays out of shop
+PASS native order rejects an overbooked wing
+PASS joined hull receives only ordered aircraft
+PASS carrier accepts new C variant
+PASS room reflects all vacant fighter slots
+PASS native arrival credits six aircraft exactly once
+PASS no free or displaced aircraft on transfer
+PASS only two fighter slots now remain
+PASS independent AEW slots retained
+PASS native JSON writer preserves deck allocation
+PASS native JSON loads the campaign
+PASS saved C/D and E-2D counts restored
