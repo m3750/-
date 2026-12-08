@@ -1,8 +1,10 @@
-# DCM90s 베타 Ver.0.03
+# DCM90s 베타 Ver.0.03 · 티거급 수정판
 
 [Windows용 누적 패치 ZIP](https://chatgpt.com/library?file_id=libfile_fde3_f-05aa7e2891d481918e22b2faaccf817f_a32f9317dbc48191aff4860d3a148d47&account_id=personal) · [수정 원본 ZIP](./DCM90s_Beta_Ver.0.03_Source.zip) · [설치 안내](./src/사용법.txt) · [검증 기록](./src/검증.txt)
 
 기존 DCM90s 설치용 누적 시험판이며 0.01·0.02 수정을 포함합니다. Windows에서는 ZIP을 풀고 `01_Install.cmd`를 실행합니다.
+
+1972년 NATO 대서양 캠페인에서 서독 함장은 첫 편성부터 티거급 조기 도입을 선택할 수 있습니다. 서독의 시작 목록에서 알반드급을 교체하며, 티거급 연구 없이 생산을 요청할 수 있습니다. 편성 예산은 정상 차감됩니다. 기존 0.03 설치자도 같은 설치 파일을 사용합니다.
 
 ## 수정 원본
 
@@ -16,9 +18,9 @@
 python restore_release.py "DCM90s_Beta_0.02" "DCM90s_Beta_0.03"
 ```
 
-복원 스크립트가 0.03 설치 파일 1,739개의 SHA-256을 대조합니다. 이 절차로 배포 ZIP을 풀었을 때와 같은 파일을 복원하는 것을 확인했습니다.
+복원 스크립트가 0.03 설치 파일 1,742개의 SHA-256을 대조합니다. 이 절차로 배포 ZIP을 풀었을 때와 같은 파일을 복원하는 것을 확인했습니다.
 
 | 보관 파일 | SHA-256 |
 |---|---|
-| Windows용 누적 패치 ZIP | `d7656023fc0146b9635d7658fc9ad2c0597382055c5390e2ff6c9d5330033a3d` |
-| 수정 원본 ZIP | `f14f5196d2953e7fe11b3764e3913d6504320058c49e5f8ca13fc9d21ad03502` |
+| Windows용 누적 패치 ZIP | `efb63507c1aec7587f20e63724576d694c160f3901e7aa24ee28d2f36f5735b0` |
+| 수정 원본 ZIP | `ca36c322aa8765d077abc8b4215c6d25ca8e8e54d3be42fdcf4ac1342552e4eb` |

@@ -6,3 +6,7 @@
 - GateChecks는 DCM DLL과 수정된 호스트, YardChecks는 여기에 AlliedYards DLL을 차례로 받습니다. DeckChecks는 DCM DLL과 NimitzWings DLL을 받습니다. RuntimeChecks는 DCM DLL, 호스트, AlliedYards, NimitzWings 순서로 실제 후킹과 함재기 인도 및 저장 왕복을 시험합니다. 게임 및 로더 종속 DLL이 필요합니다.
 - 휴대형 Mono 검증 환경에서는 DCM_QA_PORTABLE=1로 캠페인이 사용하지 않는 Newtonsoft SQL·XML 변환기를 제외했습니다. 배포 플러그인은 게임의 Newtonsoft 설정을 변경하지 않습니다.
 - install-source 폴더에 변경된 설치·내보내기 Python 파일을 제공합니다. 기본 0.02의 다른 설치 자료와 함께 사용합니다.
+
+## 티거급 수정판
+
+TigerStart.cs를 기존의 독립 플러그인과 같은 AnchorChain, BepInEx, HarmonyX, netstandard 참조로 빌드합니다. 출력 파일명은 DCM90s.TigerStart.dll입니다. 베타 0.03 설치기의 binaries.json이 추가 DLL의 SHA-256을 확인합니다. TigerChecks.cs 검증 실행 파일의 인수 순서는 DCM 1.0.4 DLL, 베타 0.03 호스트 DLL, 티거급 플러그인 DLL, atlantic_1972_hold_the_gap/campaign.json입니다.

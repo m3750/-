@@ -13,7 +13,7 @@ def main():
     mod=select(sys.argv[2] if len(sys.argv)>2 else None)
     if mod.name!='DCM_UnitUnlock_Kotlin':raise ValueError('DCM_UnitUnlock_Kotlin 폴더를 선택하세요.')
     home=Path(os.environ.get('LOCALAPPDATA',Path.home()))/'DCM90s/Beta001'/sha(str(mod).casefold().encode())[:18]
-    print('베타 Ver.0.03 누적패치 · 설치 대상',mod,flush=True)
+    print('베타 Ver.0.03 티거급 수정판 · 설치 대상',mod,flush=True)
     if action=='export':
         from export_mod import export
         print('공유용 모드 2종',export(mod.parent,home,Path(__file__).resolve().parents[1]/'공유용'))

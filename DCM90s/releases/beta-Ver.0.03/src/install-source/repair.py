@@ -150,6 +150,7 @@ def verify_receipt(assets):
         return False
     record = json.loads((assets/MARKER).read_bytes())
     return (record.get('revision') == '0.03'
+            and record.get('hotfix') == 'tiger-start'
             and record['files'][MOD+'/'+HOST] in new_hosts().values()
             and all(record['files'].get(MOD+'/'+name)==digest for name,digest in addon_hashes().items()))
 
@@ -198,6 +199,7 @@ def assemble(assets,scratch):
     for rel,p in materials.items():put(MOD+'/'+rel,p)
     notes.extend(details)
     record['revision']='0.03'
+    record['hotfix']='tiger-start'
     marker=json.dumps(record,sort_keys=True,ensure_ascii=False,indent=1).encode()
     old=target(assets,MARKER)
     old_hash=sha(old) if old.is_file() else None

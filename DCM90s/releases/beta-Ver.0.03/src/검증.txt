@@ -1,4 +1,33 @@
-﻿DCM90s 베타 Ver.0.03 시험 결과
+﻿1972 서독 티거급 수정판 · 베타 Ver.0.03
+
+DCM 1.0.4 배포 캠페인 JSON과 실제 편성·확정 코드를 사용했습니다. 테스트용 장비 목록과 캠페인 저장 상태를 사용했으며 Unity 화면은 실행하지 않았습니다. 기존 호스트 5종에서 아래 14개 확인 항목이 각각 통과했습니다.
+
+PASS reported Alvand in original German roster
+PASS hotfix registered
+PASS old helper accepts native rows without throwing
+PASS German starting ships differ only at Alvand
+PASS roster cache intact and Norway unchanged
+PASS selectable surface ship with positive standard and bare-hull cost
+PASS native confirmation accepts Tiger and charges standard hull
+PASS fresh captain has Tiger with zero research cost
+PASS request screen accepts Tiger without prior research
+PASS research tree hides only starter
+PASS theatre commander retains Tiger project
+PASS theatre commander receives no automatic ownership
+PASS Norwegian captain receives no German Tiger entitlement
+PASS other start year retains original ships and projects
+
+누적 설치 및 재적용
+복원 완료 · 파일 399개
+복원 완료 · 파일 2개
+old03: 적용 완료 · 파일 2개 / 추가로 적용할 파일 0개 · 설치 기록 2개 / 이번 실행에서 변경할 파일 0개
+02: 적용 완료 · 파일 7개 / 추가로 적용할 파일 0개 · 설치 기록 400개 / 이번 실행에서 변경할 파일 0개
+01: 적용 완료 · 파일 8개 / 추가로 적용할 파일 0개 · 설치 기록 8개 / 이번 실행에서 변경할 파일 0개
+clean: 적용 완료 · 파일 400개 / 추가로 적용할 파일 0개 · 설치 기록 400개 / 이번 실행에서 변경할 파일 0개
+
+아래는 이전 0.03 배포 당시 검증 기록입니다.
+
+DCM90s 베타 Ver.0.03 시험 결과
 
 DCM 1.0.4.0과 베타 0.02의 정규 호스트 5종에 대응하는 수정 호스트를 사용했습니다.
 5종 모두 제독 및 함장 연구·건조 판정, 국가 필터, 서독 시작 편성, 위탁항 선택·할증, 두 플러그인의 후킹과 니미츠 함재기 시험을 통과했습니다.
