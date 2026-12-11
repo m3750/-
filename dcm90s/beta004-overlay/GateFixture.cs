@@ -30,7 +30,7 @@ class GateFixture {
   Call(eco,"Bind",s.GetType());eco.GetField("ready",B).SetValue(null,true);
   ports.GetField("date",B).SetValue(null,d.GetType().GetField("start"));ports.GetField("def",B).SetValue(null,s.GetType().GetField("Definition"));
   var idx=New(H("LegacyRegistry+Index"));H("LegacyRegistry").GetField("data",B).SetValue(null,idx);
-  string id="d9_review_105_fgs_cg_albatros";var r=Row(idx,id,1976,2005);var br=Row(idx,"d9_review_206_ger_ffg_bremen",1982,2014);
+  string id="d9_review_105_fgs_cg_albatros";var r=Row(idx,id,1976,2005);var br=Row(idx,"d9_review_206_ger_ffg_bremen",1982,2022);
   Check("host registry looks up exact Albatros row",Call(policy,"Find","Germany",id)==r);
   Check("1972 host price -1",Equals(Call(policy,"Price",1972,"Germany",id),-1));
   Check("1976 host price 0",Equals(Call(policy,"Price",1976,"Germany",id),0));
