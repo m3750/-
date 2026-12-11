@@ -1,0 +1,488 @@
+{
+  "vessels/d9_plan_ddg_type_052c_rsa_78a138_e.ini": {
+    "source": "2eabde26b5d6f3b6bd88ef474dcc3b5f885e76c5d25728550963d0a428723f1e",
+    "result": "b312a5a04ea50f622bc7821008dcd1fdded29b2f3d4f18e5d3346201c9c3369a",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "32.0",
+        "30.0"
+      ]
+    ]
+  },
+  "vessels/d9_plan_ddg_type_052d_rsa_762242_e.ini": {
+    "source": "91828ba32f604fe8320b36c2e1e4014beab8aab0acb33291b6f447a093877857",
+    "result": "55793255e68b12f3c6488dadb0d3c2ea48043c34134134969d098e4479831052",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "32.0",
+        "30.0"
+      ]
+    ]
+  },
+  "vessels/d9_plan_ddg_type_055_rsa_3bee67_e.ini": {
+    "source": "15918546410efec97f32394ab4e085af225406b100e09c6919a3865bd9c31b86",
+    "result": "a65cbf871d2ea4aec1e7c7b10965779b5c511bfb3c1a09500f71503fa24de6c8",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "32.0",
+        "30.0"
+      ]
+    ]
+  },
+  "vessels/d9_plan_ffg_type_054a_late_rsa_ad9585_e.ini": {
+    "source": "fa2470bb29c0c9c0b72b2b26bf7dee91f6348a0bf115e07a0c90b0c61440468a",
+    "result": "8f110f51933cfd8f75d06ebbc47d301ae2bc6d6f0522a4e69901bfae4c13a778",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "30.0",
+        "27.0"
+      ]
+    ]
+  },
+  "vessels/d9_plan_ffg_type_054a_late_rsa_effe50.ini": {
+    "source": "fa2470bb29c0c9c0b72b2b26bf7dee91f6348a0bf115e07a0c90b0c61440468a",
+    "result": "8f110f51933cfd8f75d06ebbc47d301ae2bc6d6f0522a4e69901bfae4c13a778",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "30.0",
+        "27.0"
+      ]
+    ]
+  },
+  "vessels/d9_plan_ffg_type_054a_rsa_67412d.ini": {
+    "source": "f7927d4f2eb8862ded1d2aadb1c617c9d63cbd42d450820022b5d4740ea14611",
+    "result": "2fc2d5eaebfd36690ecd7be0cf5ec9e114bafb67df50fc5436637eacba97125f",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "30.0",
+        "27.0"
+      ]
+    ]
+  },
+  "vessels/d9_plan_ffg_type_054a_rsa_9ed9df_e.ini": {
+    "source": "f7927d4f2eb8862ded1d2aadb1c617c9d63cbd42d450820022b5d4740ea14611",
+    "result": "2fc2d5eaebfd36690ecd7be0cf5ec9e114bafb67df50fc5436637eacba97125f",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "30.0",
+        "27.0"
+      ]
+    ]
+  },
+  "vessels/d9_plan_type_052b_2004_d37f79_e.ini": {
+    "source": "feca5f1a7c2e26f9ec2d2620b06e00892caaefc1a9f06b35482d7b45e41972eb",
+    "result": "bf066e9c8897018c0c4ca1f67dc09e90dd95f804b8b45ded7c09f0fed251a1bf",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "32.0",
+        "29.0"
+      ]
+    ]
+  },
+  "vessels/d9_plan_type_052b_2019_5f4818_e.ini": {
+    "source": "63e7f4506982f9cef4128b990509f766c06ecefd6627808bde60600eaeb7b003",
+    "result": "d11ca7510395992622ae0c2727aea59b70a9c91c77fb73be170bb0da25d74be1",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "32.0",
+        "29.0"
+      ]
+    ]
+  },
+  "vessels/d9_plan_type_052c_7f6201_e.ini": {
+    "source": "8f408c87f77bbca581f94263c4c909437dbd077bf2753ffd95a3555e06f4bac9",
+    "result": "e832bd1591f7485de6ce628c9e2853823dfaf9e3d574d9d18d4c0107edb4419f",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "32.75",
+        "30.0"
+      ]
+    ]
+  },
+  "vessels/d9_review_475_plan_ddg_type_052c_rsa.ini": {
+    "source": "b390116f58806ad251d205a4aa5ed4ad8eb553ae2065c12009f30600ac26fe5c",
+    "result": "0760d52870b0dc8f187da817bed290a5ac8b8ff854c5d0117901867738d9199f",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "32.0",
+        "30.0"
+      ]
+    ]
+  },
+  "vessels/d9_review_476_plan_ddg_type_052d_rsa.ini": {
+    "source": "04c3df8109a889c6b0483145405de7bcd6e9f858fb722f53203ec9e4113967d4",
+    "result": "492b462ab04b9ed5bf4959239e8463f33ddec872a010ea216853bfb28ce391a1",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "32.0",
+        "30.0"
+      ]
+    ]
+  },
+  "vessels/d9_review_478_plan_ddg_type_055_rsa.ini": {
+    "source": "9286d7975084f9bb0f7429a8e55db04d695ca22c777f761e7af056bc8d98fc84",
+    "result": "ad3362a5c7d81be52aa9d196e46183871905d84d2cb9d1a0932e78038bf0a78e",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "32.0",
+        "30.0"
+      ]
+    ]
+  },
+  "vessels/d9_review_488_plan_ffg_type_054a_late_rsa.ini": {
+    "source": "3758d5705880d4231f9f6a4b13ffc4cc236db2b3cf8d51bd600d6fde3b0c4964",
+    "result": "851280757183811d650b833ea7ced334bade3e8ab6b0d07b2d13ec8ead2d90a8",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "30.0",
+        "27.0"
+      ]
+    ]
+  },
+  "vessels/d9_review_489_plan_ffg_type_054a_rsa.ini": {
+    "source": "aeb4e65dca5aa6cec834e19ced478e5b3cc6daccdce964ae32e02401a6fd6593",
+    "result": "9cfc134a7a6c6e3806594ff80c4c28493d54a78d77a46ac1c80a4a8b47e30f99",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "30.0",
+        "27.0"
+      ]
+    ]
+  },
+  "vessels/d9_review_512_plan_type_052b_2004.ini": {
+    "source": "e9f8d08bd3cfd4fb12624486c4a9b516a5248ca1bc8598ceb3c025af3a24cd0e",
+    "result": "d8caea80c1d2792c81c7a7770c783d3091441609915babbcc1727ebd09b78d2f",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "32.0",
+        "29.0"
+      ]
+    ]
+  },
+  "vessels/d9_review_513_plan_type_052b_2019.ini": {
+    "source": "3637cc6942bd805dc3b79db333f419ff55ced1b8bc273b0c9dda421592a9b364",
+    "result": "791361c37fd0889459f0d855a71cb2108ed7ade1f531435861fa28f91849050a",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "32.0",
+        "29.0"
+      ]
+    ]
+  },
+  "vessels/d9_review_514_plan_type_052c.ini": {
+    "source": "e8c2d2121c30f97dd67cd6ee47da8c4240bc01b502cc258d9975bde77dcf370e",
+    "result": "c2926ebee01ae9770608693f392b2b9f37edbcfe9f220e0c8f69e0d3710b9b61",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "33.0",
+        "30.0"
+      ]
+    ]
+  },
+  "vessels/d9_review_515_plan_type_052d_p1.ini": {
+    "source": "776bd2bcabf193a6873e74ac01c95d7470277025d10fedc3d2598664b3c446d1",
+    "result": "8740c79ec51ed38c0e8c7ef49bc263804532ada89e7b32a35adbbcd7260d2574",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "32.75",
+        "30.0"
+      ]
+    ]
+  },
+  "vessels/d9_review_516_plan_type_052d_p2_1.ini": {
+    "source": "1889f46eb92afe5b5f418f661fae77e39c29ee71900a0057f8593c5d36fc17ca",
+    "result": "539a85f622a495839567988d33baa854f756d892488dd1c1be1cd64168ae89e7",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "32.75",
+        "30.0"
+      ]
+    ]
+  },
+  "vessels/d9_review_517_plan_type_052d_p2_2.ini": {
+    "source": "ef7b92b3d4ff22a61a3458d8a96a9529c7121e27ac56d8c78d7c3469d85375a8",
+    "result": "b904daf692a9124bd8249aa3fa390c5ee133d1a1cabd7ed9e985a4b75bf2ba75",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "32.75",
+        "30.0"
+      ]
+    ]
+  },
+  "vessels/d9_review_518_plan_type_052d_p3.ini": {
+    "source": "96d084c1ffe835e1a65bb790f753264c53ea1850317bee20c908b0eedaa3d0a5",
+    "result": "bb2e992a7cc3942419dae8b9d3535a82f76138c82387b1b5bf1383171f56a944",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "32.75",
+        "30.0"
+      ]
+    ]
+  },
+  "vessels/d9_review_519_plan_type_052d_p4.ini": {
+    "source": "0e42afb2a4a81835f9435492e8048777e6f88772d1a1b0bf9b8f814af78129f1",
+    "result": "64e38facc137431805e40b7fdc18429838f418caf8d4a5e3c4f2c886dff3d4cd",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "32.75",
+        "30.0"
+      ]
+    ]
+  },
+  "vessels/d9_review_525_plan_type_054a_p1.ini": {
+    "source": "345433ce7780b272d5e0aa64539f0ea63ad691df9a971d51b4b814de97ef3553",
+    "result": "660530ed25a99ef80ef26a48e5c8c3cc71305ef6278eec0b6d5ac2201064a15c",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "30.0",
+        "27.0"
+      ]
+    ]
+  },
+  "vessels/d9_review_526_plan_type_054a_p2.ini": {
+    "source": "725161211ae59ca454e19e6000653a8b1acc688ea6e26df3baf533e7a534bf6c",
+    "result": "0293f4dd7cc971f2faae2b4d91c618998e9b2c284cfcb3a3c6546c09518dcffd",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "30.0",
+        "27.0"
+      ]
+    ]
+  },
+  "vessels/d9_review_527_plan_type_054a_p3.ini": {
+    "source": "8420617c936f8de505c25ca2f5e64b67b3252db9d23c1f5f9eedc81106def773",
+    "result": "6fcfe0255bb3f0294c43a0de965e0a858b802a72a8d9242a596502def8ff839c",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "30.0",
+        "27.0"
+      ]
+    ]
+  },
+  "vessels/d9_review_528_plan_type_054a_p4.ini": {
+    "source": "4723de69eaa7dee60e452531ea84e58c25213bee020b67615db2453c9851e8e3",
+    "result": "f3891f91f5577537ce4ffc81444080a6a076c8283d05de5cd518a2ad338d5379",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "30.0",
+        "27.0"
+      ]
+    ]
+  },
+  "vessels/d9_review_529_plan_type_054a_p5.ini": {
+    "source": "1394152e822d603dfa980c132794d441b73cc4af4f558bce4194cd06bb51aa20",
+    "result": "10e6621cfd10f3501dd16fec64b35e859dad03585b53b2eabd2ae9ccecbac2e2",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "30.0",
+        "27.0"
+      ]
+    ]
+  },
+  "vessels/d9_review_531_plan_type_055_2020.ini": {
+    "source": "f9270c78776351d930cce78e61d044d126caa65a893cc01279c89862134e224b",
+    "result": "1488e82e9a9fd47851237e80ea1f7d24ec50f4f8bb75bfecec62746c58fceae3",
+    "fields": [
+      [
+        "Physics",
+        "MaxForwardVelocity",
+        "35.0",
+        "30.0"
+      ]
+    ]
+  },
+  "aircraft/d9_review_1563_plaaf_j-16.ini": {
+    "source": "206ada6f27f7d14aafb826f2f6b735ab209510277c346a43ebc99d3f03a6a5d1",
+    "result": "dbb1be924b494615df86557ab76213b3b6bf342e91749b13095a3588ceb24cbc",
+    "fields": [
+      [
+        "Performance",
+        "MachLimit",
+        "2.4",
+        "2.0"
+      ],
+      [
+        "Performance",
+        "SpeedAndRange_Afterburner",
+        "2.4,0.4",
+        "2.0,0.4"
+      ]
+    ]
+  },
+  "aircraft/d9_plaaf_j-16_390a0a_e.ini": {
+    "source": "2c3790c45782d90a351dc51802ee41a59c6e4d7c0b2e9200dde352584f24c95e",
+    "result": "81d91b91e9c1dba6c97548fd064daac3699d930871888bb4cd36f459278cb97a",
+    "fields": [
+      [
+        "Performance",
+        "MachLimit",
+        "2.4",
+        "2.0"
+      ],
+      [
+        "Performance",
+        "SpeedAndRange_Afterburner",
+        "2.4,0.4",
+        "2.0,0.4"
+      ]
+    ]
+  },
+  "aircraft/d9_review_1565_plaaf_j-20a.ini": {
+    "source": "28ca3429d412e2ab88c02244454ff00462c25ab0ad10919813ab2a301c5ead2b",
+    "result": "1f3a4811fbbcc03d4352f38ef37fd8eff1b63dcdc67a4f0e656acc3673357f98",
+    "fields": [
+      [
+        "Performance",
+        "MachLimit",
+        "2.5",
+        "2.0"
+      ],
+      [
+        "Performance",
+        "SpeedAndRange_Afterburner",
+        "2.5,0.4",
+        "2.0,0.4"
+      ]
+    ]
+  },
+  "ammunition/plan_hhq-9b.ini": {
+    "source": "435ed7052d49d16f1fe2d05ff8c2b3a286523ebff900bf799890b86e022d4a8f",
+    "result": "e5ca4b06f6981c1f1be7a498fd496f1cfbd584eeee9784946bed2108c1bd1a76",
+    "fields": [
+      [
+        "Guidance",
+        "MaxLaunchRange",
+        "245.0",
+        "160.0"
+      ]
+    ]
+  },
+  "ammunition/d17a_23d3b96f187725c2f1.ini": {
+    "source": "2452fbeb2303191aa360341c6f751028ac7fcdc420a8c4dbaf490604b727f0be",
+    "result": "49d8ee7617f4247aeaffd5ee213027480fb69dc27bb6468efa9b5d40d15b0444",
+    "fields": [
+      [
+        "Guidance",
+        "MaxLaunchRange",
+        "245.0",
+        "160.0"
+      ]
+    ]
+  },
+  "ammunition/plan_yj18.ini": {
+    "source": "bb6d3d34d3862e17fd629418cda24aac25c07ee4d7d03e3ab634304ed53fe9ae",
+    "result": "01acfb2e99d3f13cb5eacbb5853d7851275b0eb83a1eeb851282c18f1cbd527e",
+    "fields": [
+      [
+        "Guidance",
+        "MaxLaunchRange",
+        "351.3",
+        "290.0"
+      ]
+    ]
+  },
+  "ammunition/plan_yj-18.ini": {
+    "source": "c97a0c28ec8ff3cbef9f5a24e275be7e6a3945ffe2b774a38cc0d51b11e1224b",
+    "result": "5ac04ed4e214e6ea3b15de4c67fddeeabd77da5c97c49cf3cf320fab5d326d56",
+    "fields": [
+      [
+        "Guidance",
+        "MaxLaunchRange",
+        "351.3",
+        "290.0"
+      ]
+    ]
+  },
+  "ammunition/plan_yj18_sub.ini": {
+    "source": "ce238d2d687901c474c272f1eeb8ee34ba42dcca47eee2ad8dc61c3327557d6d",
+    "result": "6b34966a7f4f16b0f426c752683cb735b829f7f46a862e8a0a78dfac18b2a09a",
+    "fields": [
+      [
+        "Guidance",
+        "MaxLaunchRange",
+        "351.3",
+        "290.0"
+      ]
+    ]
+  },
+  "ammunition/d17a_1d44b99790b6ce0287.ini": {
+    "source": "b115ca1a9a06fc8d5bee0e066fe67f9e7060e273292c0963ff92b9fb78621151",
+    "result": "45257e1cb41343699776f684ca2561c3b810deabda6ebf4733399e18e9f27ce3",
+    "fields": [
+      [
+        "Guidance",
+        "MaxLaunchRange",
+        "351.3",
+        "290.0"
+      ]
+    ]
+  },
+  "ammunition/d17a_46a40a49fa12ca3880.ini": {
+    "source": "3649fd64e306614035e5a32338b8dafa41db8a6bef75f017e3f01b9918894e90",
+    "result": "e7650e9ec581518f718fc59f7a20e5cd8e69a030dd1dd4573017d7d0329ec20c",
+    "fields": [
+      [
+        "Guidance",
+        "MaxLaunchRange",
+        "351.3",
+        "290.0"
+      ]
+    ]
+  }
+}
