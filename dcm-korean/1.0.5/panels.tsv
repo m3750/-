@@ -1,0 +1,104 @@
+Group	부대
+Fleets	함대
+Name	이름
+Navy	해군
+Fleet base	함대 기지
+Depot	보급 거점
+Sector	해역
+Id	식별자
+Delete a sector	해역 삭제
+Supply	보급
+Feeds	보급 대상
+Base	기지
+Tops up	보충 대상
+Merchant pool	가용 상선
+A new campaign	새 캠페인
+Theatre	전구
+Size	규모
+Nations	국가
+The campaign	캠페인
+Its name	캠페인 이름
+Folder	폴더
+Starts (UTC)	시작 시각(UTC)
+Tables from	표를 가져올 캠페인
+Played by the player	플레이어가 맡는 진영
+The theatre	전구
+Edges	경계
+Kind	종류
+All corps and armies	전체 군단과 야전군
+Nation	국가
+Type	유형
+Strength	전력
+Corps	군단
+Side	진영
+Parent	상급 부대
+Echelon	제대
+Country	국가
+Airliners	여객기
+Weight	가중치
+The game says	게임 검사 결과
+On saving	저장 시
+Brush	브러시
+After a stroke	한 번 칠한 뒤
+Whole countries	국가 전체
+Troops	병력
+Ground force	지상 부대
+Landing group	상륙부대
+No group of this side is at sea	이 진영에는 출동 중인 부대가 없습니다
+Escort	호위 부대
+Target	목표
+Lands in (hours)	상륙까지 남은 시간
+Taken by	점령 진영
+Beach	해변
+Land region	육상 지역
+Goes for	공격 목표
+Decoy target	양동 목표
+Sails from	출항지
+Port	항구
+Income	수입
+Supplied from	보급 출처
+All bases	전체 기지
+Supply and war aims	보급 및 전쟁 목표
+Stocks at the start	시작 시 비축량
+Not a target for	공격 목표에서 제외할 진영
+The field in battle	전투 시 비행장
+Airbase model	공군기지 모델
+Variant	변형
+Runway heading	활주로 방위
+Runway middle	활주로 중심
+Aircraft room	항공기 수용량
+Area	지역
+Attacker	공격 측
+Tempo	진격 속도
+START LINE	출발선
+PORTS FEEDING IT	보급을 담당하는 항구
+A new front	새 전선
+Campaign setup	캠페인 설정
+Difficulty stars	난이도(별)
+Weather	날씨
+Map names	지도 지명
+Description	설명
+Opens at	시작 위치
+North	북쪽
+South	남쪽
+West	서쪽
+East	동쪽
+Ranks, yards and prices	계급·조선소·가격
+Enemy AI	적 AI
+Front latitude	전선 위도
+Crossings from	출발지
+Bound for	행선지
+Cable tap	해저 케이블 감청
+Sea	해역
+Place	위치
+A cable tap	케이블 감청 지점
+Played by	플레이 진영
+Starting points	시작 점수
+Headquarters	사령부
+Orders from	명령 발신자
+Newspaper	신문
+Starts	시작
+Flag	기국
+All forces	전체 전력
+Add from the game's list	게임 목록에서 추가
+Add from the campaign's ground units	캠페인 지상 부대에서 추가
