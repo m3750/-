@@ -28,6 +28,11 @@ class Verify {
         overlay.GetField("target",A).SetValue(active,stock);
         overlay.GetField("bulkStarted",A).SetValue(active,true);
         overlay.GetMethod("TryFutureCaptions",A).Invoke(active,null);
+        if(stock.GetName().Version!=new Version(1,0,5,0)){
+            var reader=stock.GetType("DynamicCampaignMod.UI.Kit.XamlLoader").GetMethod("Read",A);
+            Check(Harmony.GetPatchInfo(reader)==null,"old DCM keeps existing translation");
+            return;
+        }
         var game=Assembly.Load("Seapower-Scripts");
         var menu=game.GetType("SeapowerUI.ViewModels.CampaignMenuViewModel").GetMethod("GetCampaigns",A);
         var read=stock.GetType("DynamicCampaignMod.UI.Kit.XamlLoader").GetMethod("Read",A);
@@ -64,6 +69,26 @@ class Verify {
             var headers=(IDictionary)type.GetField("Headers").GetValue(response);
             Check(headers.Contains("Content-Security-Policy"),"original editor headers");
         }
+        var project=plugin.GetMethod("Apply",A);
+        int viewCount=0,panelCount=0;
+        foreach(var line in File.ReadAllLines(args[4]).Where(l=>l.StartsWith("asset\t"))){
+            string asset=line.Split('\t')[1];
+            if(asset.EndsWith(".xaml")){
+                using(var reader=new StreamReader(stock.GetManifestResourceStream(asset))){
+                    byte[] orig=Encoding.UTF8.GetBytes(reader.ReadToEnd());
+                    var expected=(byte[])project.Invoke(null,new object[]{asset,orig});
+                    var actual=(string)read.Invoke(null,new object[]{asset});
+                    Check(!expected.SequenceEqual(orig)&&actual==Encoding.UTF8.GetString(expected),"view "+asset);
+                    viewCount++;
+                }
+            }else if(asset.StartsWith("panels/")){
+                object response=serve.Invoke(null,new object[]{args[2],"/"+asset,true});
+                var bytes=(byte[])response.GetType().GetField("Bytes").GetValue(response);
+                Check(!bytes.SequenceEqual(File.ReadAllBytes(Path.Combine(args[2],asset))),"panel "+asset);
+                File.WriteAllBytes(Path.Combine(args[3],Path.GetFileNameWithoutExtension(asset)+".mjs"),bytes);panelCount++;
+            }
+        }
+        Check(viewCount==53&&panelCount>=10,"all supported pages and panels");
         var t=game.GetType("SeapowerUI.ViewModels.Mission");
         var file=t.GetProperty("FileName");var name=t.GetProperty("Name");var desc=t.GetProperty("Description");var cmd=t.GetProperty("PlayCommand");
         var nativeRows=new ArrayList();
