@@ -1,0 +1,28 @@
+.ctor	Situation	상황
+.ctor	What the commands you do not run yourself are doing, and why: each fleet and sector on Automatic, its operation and its last 3 days. Read only.	자동 지휘 중인 함대와 구역의 임무, 임무를 맡은 이유, 진행 중인 작전과 최근 3일 기록을 확인합니다. 열람만 가능합니다.
+FillSituation	 (you)	 (플레이어)
+FillSituation	nothing yet	아직 기록 없음
+FillOperation	{0} · phase {1} of {2} · {3} left	{0} · 총 {2}단계 중 {1}단계 · 남은 시간 {3}
+SituationDoing	Your own fleet. The sectors you have delegated report below.	플레이어가 직접 지휘하는 함대입니다. 아래에 위임한 구역의 보고가 표시됩니다.
+SituationDoing	Your own sector.	플레이어가 직접 지휘하는 구역입니다.
+SituationDoing	No task force under its command	예하 기동부대 없음
+SituationDoing	Running its sectors	담당 구역 지휘 중
+SituationDoing	Running its sectors: {0} of {1} task forces at sea	담당 구역 지휘 중 · 기동부대 {1}개 중 {0}개 출동
+BuildSituationHeader	At sea	출동 중
+BuildSituationHeader	Operations	작전
+BuildSituationHeader	Last 3 days	최근 3일
+BuildSituationHeader	What the commands you do not run yourself are doing, and why	위임한 지휘부의 현재 임무와 그 이유
+BuildSituationHeader	Task forces of the commanders on Automatic at sea, of all theirs	자동 지휘관의 전체 기동부대 중 출동한 부대
+BuildSituationHeader	Operations the other commands are running on their own account	다른 지휘부에서 자체적으로 수행하는 작전
+BuildSituationHeader	What the commanders on Automatic achieved in the last 3 days, as the feed told it	최근 3일간 자동 지휘관이 올린 성과를 보고 기록에서 집계합니다.
+BuildSituationHeader	{0} behind	지연 {0}건
+BuildSituationHeader	{0} under way	진행 중 {0}건
+BuildSituationHeader	1 ship sunk	함선 1척 격침
+BuildSituationHeader	{0} ships sunk	함선 {0}척 격침
+BuildSituationHeader	none	없음
+BuildSituationHeader	success	건 달성
+BuildSituationHeader	successes	건 달성
+BuildSituationHeader	{0} of {1}	전체 {1}개 중 {0}개
+BuildSituationCard	task force	개 기동부대
+BuildSituationCard	task forces	개 기동부대
+BuildSituationCard	{0} · {1} at sea	{0} · {1} 출동 중
