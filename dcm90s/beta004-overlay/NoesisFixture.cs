@@ -1,0 +1,2 @@
+using System;using System.Linq;using Mono.Cecil;using Mono.Cecil.Cil;
+class NoesisFixture{static void Main(string[] a){using(var m=ModuleDefinition.ReadModule(a[0])){var t=m.GetType("Noesis.SolidColorBrush");var ctor=t.Methods.Single(x=>x.IsConstructor&&x.Parameters.Count==1&&x.Parameters[0].ParameterType.Name=="Color");ctor.Body=new MethodBody(ctor);ctor.Body.Instructions.Add(Instruction.Create(OpCodes.Ret));m.Write(a[1]);}}}
