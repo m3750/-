@@ -1,0 +1,46 @@
+intel.seaSurface	수상함대 관측. 규모는 {count} {ships}, 위치는 {place}{heading}.
+intel.seaSurfaceSailed	{port}에서 수상함대가 출항했다. 규모는 {count} {ships}{heading}.
+intel.seaVague	{place}에서 적 해군 부대가 관측됐다.
+intel.seaSubmarine	{place} 일대에서 잠수함 활동이 포착됐다.
+intel.seaNamed	{report} 지휘관은 {commander}(으)로 추정된다.
+intel.seaCarrierSailed	미 항모전단이 유럽 해역으로 향하기 위해 {port}에서 출항했다.
+intel.portUnusual	{base}에서 이례적인 활동이 보고됐다.
+intel.portSailed	지난 하루 동안 {base}에서 약 {ships} 출항.
+intel.portGathering	{base}에 함선이 집결 중이다. 현재 정박 규모는 약 {count}척이다.
+intel.portInPort	{base}에 정박 중인 전력은 약 {warships} 규모다.
+intel.fieldAircraft	{base} 비행장에 항공기 약 {count}대가 관측됐다.
+intel.noSigns	며칠 안에 적이 공세에 나설 징후는 없다.
+intel.noSignsVague	며칠 안에 적의 공세가 시작될 가능성은 낮은 것으로 판단된다.
+intel.intentGathering	{place}에 상륙부대가 집결 중이다. 예상 출항 시점은 {when}.
+intel.intentGatheringVague	{place} 일대에 상륙부대가 집결 중인 것으로 추정된다.
+intel.intentLanding	적이 {place} 상륙을 준비 중이다. 예상 시점은 {when}.
+intel.intentLandingVague	적이 며칠 안에 {place} 일대에 상륙할 계획인 것으로 추정된다.
+intel.intentAssault	적이 {place} 공격을 준비 중이다. 예상 시점은 {when}.
+intel.intentAssaultVague	적이 며칠 안에 {place} 일대를 공격할 계획인 것으로 추정된다.
+intel.tapSentAfter	적 부대가 {group} 추격에 투입됐다.
+intel.landingWatch	{place}에 상륙부대가 집결 중이다. 예상 출항 시점은 {when}.
+intel.landingWatchVague	{place} 일대에 상륙부대가 집결 중인 것으로 추정된다.
+intel.landingWarningPort	적이 {place} 상륙을 준비 중이다. 예상 시점은 {when}.
+intel.landingWarningBeach	적이 {place} 해안 상륙을 준비 중이다. 예상 시점은 {when}.
+intel.landingWarningVague	적이 며칠 안에 {place} 일대에 상륙할 계획인 것으로 추정된다.
+intel.landingImminent	{place} 상륙이 예상된다. 예상 시점은 {when}.
+intel.landingImminentVague	{place} 일대에 상륙이 임박한 것으로 추정된다.
+intel.commanderPosted	{commander}, {post} 지휘관으로 부임.
+intel.commanderTrait	{post} 지휘관 {commander}에 대한 평가는 ‘{trait}’이다.
+intel.ashorePincer	공세 경보. 적이 {place}에서 아군 전선을 끊기 위해 협공을 준비 중이다. 예상 시점은 {when}.
+intel.ashorePincerVague	공세 경보. 적이 며칠 안에 {place} 일대에서 협공할 계획인 것으로 추정된다.
+intel.ashoreOffensive	공세 경보. 적이 {place} 방면으로 공세를 준비 중이다. 예상 시점은 {when}.
+intel.ashoreOffensiveVague	공세 경보. 적이 며칠 안에 {place} 일대에서 공세에 나설 계획인 것으로 추정된다.
+intel.peak	적이 {sea}의 아군 함선을 공격하기 위해 집결 중이다. 약 {hours}시간 이내로 예상된다.
+intel.peakVague	{sea}에 적 전력이 집결 중인 것으로 추정된다.
+intel.outsideMassing	관할 밖 정보. {sea}에 적 전력이 집결 중이라는 경보다({grade}).
+intel.outsideImminent	관할 밖 정보. {place}에 적 상륙이 임박했다는 경보다({grade}).
+intel.outsideLandingPort	관할 밖 정보. 적이 {place}에 상륙하려 한다는 경보다({grade}).
+intel.outsideLandingBeach	관할 밖 정보. 적이 {place} 해안에 상륙하려 한다는 경보다({grade}).
+intel.admiraltySensorsSubmarine	아군 센서가 {where}에서 잠수함 접촉을 유지 중이다.
+intel.admiraltySensorsSurface	아군 센서가 {where}에서 적 수상함대({ships})와 접촉을 유지 중이다.
+intel.admiraltyAgent	정보원 보고에 따르면 {ships}{among} 규모의 전력이 지난 {hours}시간 이내에 출항했다. 현재 위치는 {where}(으)로 추정된다.
+intel.admiraltySatellite	{time}Z에 통과한 위성이 {where}에서 약 {ships} 규모의 전력을 포착했다.
+intel.admiraltySosusSubmarine	SOSUS가 {where}에서 잠수함을 탐지했다. 위치는 추정치다.
+intel.admiraltySosusSurface	SOSUS가 {where}에서 수상함을 탐지했다. 위치는 추정치다.
+intel.admiraltySignals	신호정보에 따르면 {where}에 규모 미상의 해군 부대가 있다.
