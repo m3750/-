@@ -76,6 +76,7 @@ def install_lock(data):
 NATIVE_HASH = 'c6b7b7b112b7547baf9498688c41cdb102aa1008a3d0c2ee8421062ebd4ae30c'
 HOST_HASH = 'cf93d31ae2f84a6539230f7f81ed481d2b44c8a2ef8cb4fda8b237ce9fb9589a'
 MARKER = 'balance105-installed.json'
+REPORT = 'DCM90s_HF1_설치결과.txt'
 
 def verified_package():
     manifest = json.loads((HERE/'package_hashes.json').read_text(encoding='utf8'))
@@ -131,19 +132,38 @@ def install(game, remove=False):
             for name in package:
                 if name.startswith('payload/'):
                     shutil.copy2(HERE/name,stage/Path(name).name)
+            applied, current, skipped = [], [], []
             for name,rule in delta.items():
-                raw=(source/name).read_bytes()
                 try:
-                    if canonical(raw)!=rule['source']:
-                        raise ValueError('원본 내용이 검토본과 다릅니다')
-                    result = edit(raw,rule['fields'])
-                    if canonical(result)!=rule['result']:
-                        raise ValueError('결과 검증 실패')
+                    raw = (source/name).read_bytes()
+                except FileNotFoundError:
+                    skipped.append(f'{name} — 원본 파일 없음')
+                    continue
+                try:
+                    source_hash = canonical(raw)
+                    fields = rule.get('known_sources',{}).get(source_hash,rule['fields'])
+                    result = edit(raw,fields)
                 except ValueError as error:
-                    raise ValueError(f'{name} — {error}. 설치된 오버레이는 그대로 보존됩니다.') from error
+                    skipped.append(f'{name} — {error}')
+                    continue
+                if source_hash==rule['source'] and canonical(result)!=rule['result']:
+                    raise ValueError(f'{name} — 기준본 결과 해시 검증 실패')
+                if result==raw:
+                    current.append(name)
+                    continue
                 path=stage/name
                 path.parent.mkdir(exist_ok=True,parents=True)
                 path.write_bytes(result)
+                applied.append(name)
+            summary = f'INI {len(delta)}개 중 적용 {len(applied)}, 기존 값이 목표와 일치 {len(current)}, 보류 {len(skipped)}'
+            report = [summary, '', '[적용]', *applied, '', '[이미 적용됨]', *current,
+                      '', '[보류 · 현재 설치 파일 우선]', *skipped]
+            (stage/REPORT).write_text('\n'.join(report)+'\n', encoding='utf-8-sig')
+            print(summary)
+            if skipped:
+                print('보류한 INI는 설치 폴더에 복사하지 않습니다. 세부 목록:',target/REPORT)
+                for reason in skipped:
+                    print('  ',reason)
             manifest=installed_files(stage)
             if existing==manifest:
                 print('같은 버전이 이미 설치되어 있습니다.');return

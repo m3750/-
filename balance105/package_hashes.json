@@ -1,0 +1,12 @@
+{
+  "payload/DCM90s.AlliedYards105.dll": "0329e7b5aac529af83286ffed988496dd78558aa62bd095d13edf4b5bdff7336",
+  "payload/DCM90s.Captains105.dll": "8e9f06f570709e18d4cc6eec3b4837d3414b42a20d9b7c9c9c18a473107cf200",
+  "payload/DCM90s.Contract105.dll": "9bb506584bb73915a3138fac0a13fce31b24006ab7ab51e529005d24a04456a8",
+  "payload/DCM90s.Deck105.dll": "55013dd8305912a736a146df44f085150871faeb11660d300af9a24219d9aabe",
+  "payload/DCM90s.Orders105.dll": "d5bec155254dfdb5931b505e380c67b50ba5d1ebc0139f5f493a2f542180a8b3",
+  "payload/DCM90s.Tiger105.dll": "89517d07beb6deff33851c4eeeddbdb2e78969af75d4207891019b15fd7d97a2",
+  "payload/_info.ini": "bc4cf1608af9ba4a76f075f6c8e89f8ff46b2bd309285aaa1a8e688c8dcde427",
+  "delta.json": "eb4990fcfbb5433beeaeca2d4bcb22f702d39f45037c664eb2024b4aa8f59c53",
+  "ini_delta.py": "649b971bf5eab39063ff1b0c9d6fa42be433ae10357b0213ada968c94cacbee1",
+  "install.py": "debefcb382540910dd0329e904e73a51c55f0a95a7d8a38111eae2d2d9548cec"
+}

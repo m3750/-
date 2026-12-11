@@ -1,0 +1,9 @@
+PASS baseline 39/39 INIs, exact reversible bytes, original files intact, repeat install
+PASS upgrade from earlier overlay manifest without removal
+PASS archived copy with 11 relevant INIs including distinct J-16 and Type 052C; other bytes preserved
+PASS archived copy with 14 relevant INIs including distinct J-16 and Type 052C; other bytes preserved
+PASS mixed target/old fields; UTF-8 and UTF-16 BOMs, CRLF, comments and range component preserved
+PASS target value, unknown value, duplicates, missing/malformed content; obsolete INI removed, other 38 applied
+오버레이 해제 완료.
+오버레이 해제 완료.
+PASS unexpected native build, locally edited overlay, rollback, repeat removal

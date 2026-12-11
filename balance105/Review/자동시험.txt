@@ -1,0 +1,105 @@
+﻿[boot]
+contract installed=True
+HOST MODULE OK theatre-economy
+HOST MODULE OK career
+HOST MODULE OFF formation: TypeLoadException: VTable setup of type MapControl.MapPolyline failed
+HOST MODULE OK research
+HOST MODULE OFF unit-profiles: TypeLoadException: Could not load type of field 'SeaPower.ResourceLoader:_animationClipResources' (2) due to: Could not load file or assembly 'UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+HOST MODULE OFF korean-display: TypeLoadException: Invalid type SeaPower.SimpleObjectParameters for instance field System.ValueTuple`2[System.String,SeaPower.SimpleObjectParameters]:Item2
+HOST MODULE OK campaign-opening
+HOST MODULE OK national-ports
+HOST MODULE OK western-fleets
+HOST MODULE OK allied-shipbuilding
+HOST MODULE OK modern-research-ai
+HOST READY 0.10.5; DCM d9f5eebb-ed46-42a0-a510-d1b740f58e71; theatre=on; career=on; modern-ai=on; formation=off; research=on
+
+[gate]
+PASS host registry looks up exact Albatros row
+PASS 1972 host price -1
+PASS 1976 host price 0
+PASS completed save, unpatched Studied denies
+PASS original AlliedYards hooks active
+PASS overlay actually hooked host
+PASS July 21 in progress denied
+PASS July 22 completed allowed
+PASS other side denied
+PASS unfinished Bremen denied
+PASS overlapping explicit year exclusion denied
+PASS overlapping retirement denied
+PASS free route unchanged
+PASS points untouched
+PASS actual UI click hook installed
+PASS no friendly port stops click
+PASS rejected click created no order
+PASS display quote has source
+PASS displayed row costs 32
+PASS repeated drawing still 32
+PASS same quote confirmed
+PASS original Begin finds correct yard
+PASS quote has not debited wallet
+PASS closed rank row stays refused
+PASS insufficient funds never charged
+PASS native Ask approves request
+PASS native Grant debits 32 once
+PASS one ticket, right destination and cost
+PASS native order not ready before ETA
+PASS one Albatros arrives, no remaining ticket
+PASS repeat delivery gives no additional hull or debit
+
+[minor]
+PASS minor runtime installed
+PASS real embedded project fee handler hooked
+PASS live 1972 price table agrees on 206
+PASS quoted project 15 to 12
+PASS better institute price kept
+PASS time, blocked and free intact
+PASS catalogue displays 12; stored limit still 1
+PASS native final cap hook registered
+PASS native limit permits another Tiger with one booked
+PASS native limit rejects thirteenth Tiger
+PASS pooled limit intact
+PASS Argentina 1985 cap 4
+PASS Argentina 1972 cap intact
+PASS foreign research cost intact
+PASS Spain 4 earlier hulls permit one refit
+PASS Spain 5 earlier hulls block sixth across variants
+PASS display and order use same Spanish pool
+PASS admiral fee intact
+PASS actual project quotes vs registry: 127 matched, 50 skipped on live price mismatch
+PASS research preview and checkout both hooked
+
+[tiger]
+PASS reported Alvand in original German roster
+PASS hotfix registered
+PASS old helper accepts native rows without throwing
+PASS German starting ships differ only at Alvand
+PASS roster cache intact and Norway unchanged
+PASS selectable surface ship with positive standard and bare-hull cost
+PASS native confirmation accepts Tiger and charges standard hull
+PASS fresh captain has Tiger with zero research cost
+PASS request screen accepts Tiger without prior research
+PASS research tree hides only starter
+PASS theatre commander retains Tiger project
+PASS theatre commander receives no automatic ownership
+PASS Norwegian captain receives no German Tiger entitlement
+PASS other start year retains original ships and projects
+
+[deck]
+PASS 1.0.5 deck hooks installed
+PASS C and D share 12 fighter slots
+PASS EA-6B and E-2D retain separate quotas
+PASS total capacity unchanged
+PASS second carrier and source capacity intact
+PASS overbooking shared fighter quota refused
+PASS AEW cannot use vacant fighter slots
+PASS other class unchanged
+PASS save carries a per-hull extension
+PASS new hull instance recovers identical layout
+PASS different hull ID cannot inherit slots
+PASS existing save without extension loads
+
+[installer · HF1 이전 판 기록, HF1 결과는 HF1_설치시험.txt 참조]
+PASS every INI round-trips byte for byte; source hashes intact
+PASS reinstall, changed source refusal, BOM/CRLF, rollback and repeated removal
+PASS unrecognized game build leaves no partial overlay
+

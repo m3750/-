@@ -33,6 +33,11 @@ def build(root):
         assert re.search(rb'(?m)^MaxLaunchRange='+re.escape(new.encode())+rb'\s',unchanged)
         for unit in ids.split():
             record(root/'ammunition'/(unit+'.ini'),[['Guidance','MaxLaunchRange',old,new]])
+    # Two previously shipped copies have a distinct stock value for this entry.
+    rules['vessels/d9_plan_type_052c_7f6201_e.ini']['known_sources'] = {
+        'a8cdcefe2b8e449516907597dc835ce6cfcb6374bf15f2cd99a6d517a75e4c72': [['Physics', 'MaxForwardVelocity', '33.0', '30.0']],
+        '901d4fa9c701d1a7a32ac325c96c84cb1f5f7464de8b98cdee420987c979ac8a': [['Physics', 'MaxForwardVelocity', '33.0', '30.0']],
+    }
     return rules
 if __name__=='__main__':
     rules=build(Path(sys.argv[1]))

@@ -117,7 +117,25 @@
         "32.75",
         "30.0"
       ]
-    ]
+    ],
+    "known_sources": {
+      "a8cdcefe2b8e449516907597dc835ce6cfcb6374bf15f2cd99a6d517a75e4c72": [
+        [
+          "Physics",
+          "MaxForwardVelocity",
+          "33.0",
+          "30.0"
+        ]
+      ],
+      "901d4fa9c701d1a7a32ac325c96c84cb1f5f7464de8b98cdee420987c979ac8a": [
+        [
+          "Physics",
+          "MaxForwardVelocity",
+          "33.0",
+          "30.0"
+        ]
+      ]
+    }
   },
   "vessels/d9_review_475_plan_ddg_type_052c_rsa.ini": {
     "source": "b390116f58806ad251d205a4aa5ed4ad8eb553ae2065c12009f30600ac26fe5c",
