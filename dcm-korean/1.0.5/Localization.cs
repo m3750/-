@@ -12,9 +12,9 @@ using BepInEx.Logging;
 using HarmonyLib;
 
 namespace DcmKorean105 {
-    [ACPlugin("sonssam.seapower.korean.ui105","DCM Korean 1.0.5 UI","2.2.18",
+    [ACPlugin("sonssam.seapower.korean.ui105","DCM Korean 1.0.5 UI","2.2.19",
         new string[]{},new string[]{"dynamiccampaignmod","sonssam.seapower.dcm.korean.local"})]
-    public sealed class Entry : IAnchorChainMod {
+    public sealed partial class Entry : IAnchorChainMod {
         const BindingFlags All=BindingFlags.Static|BindingFlags.Instance|BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.DeclaredOnly;
         const string HostHash="c6b7b7b112b7547baf9498688c41cdb102aa1008a3d0c2ee8421062ebd4ae30c";
         static readonly ManualLogSource Log=Logger.CreateLogSource("DCM Korean 105");
@@ -70,6 +70,7 @@ namespace DcmKorean105 {
         }
         static string Phrasing(string s){
             return s.Replace("Can't start: ","시작할 수 없음: ").Replace("Coming soon: this campaign can't be played yet.","공개 예정: 아직 플레이할 수 없는 캠페인입니다.")
+                .Replace("<LineBreak/><LineBreak/>Your side: NATO and its allies.", "<LineBreak/><LineBreak/>아군 진영: 나토와 우방국.")
                 .Replace("<LineBreak/><LineBreak/>Your side: ","<LineBreak/><LineBreak/>플레이어 진영: ")
                 .Replace("NATO and its allies","나토 및 우방국").Replace("US / Japan / Australia and allies","미국·일본·호주 및 우방국")
                 .Replace("US / Japan / Australia","미국·일본·호주").Replace("Soviet Union / Warsaw Pact","소련·바르샤바 조약기구")
@@ -153,7 +154,7 @@ namespace DcmKorean105 {
         public void TriggerEntryPoint(){
             if(initialized)return;
             var baseMod=AppDomain.CurrentDomain.GetAssemblies().SingleOrDefault(a=>a.GetName().Name=="SONSSAM_DCM_Korean_Local");
-            if(baseMod==null||Digest(File.ReadAllBytes(baseMod.Location))!="1da110e1d8ca956b382ca6bf0b71108d60089b68a608ccf0fd96b8abf096f125"){Log.LogInfo("K105 SKIP base translation");return;}
+            if(baseMod==null||Digest(File.ReadAllBytes(baseMod.Location))!="a11705bd448b64cc3829ac7252fc5e13a72f6b00be124cbd1294e24142f0cff4"){Log.LogInfo("K105 SKIP base translation");return;}
             var overlay=baseMod.GetType("SONSSAM.SeaPower.Korean.Local.KoreanOverlay",true);
             selectedComponent=baseMod.GetType("SONSSAM.SeaPower.Korean.Local.KoreanLocalEntry",true).GetField("component",All);
             targetAssembly=overlay.GetField("target",All); captionsReady=overlay.GetField("bulkStarted",All);
@@ -170,6 +171,7 @@ namespace DcmKorean105 {
             initialized=true;
             if(dcm.GetName().Version!=new Version(1,0,5,0)||Digest(File.ReadAllBytes(dcm.Location))!=HostHash){Log.LogInfo("K105 SKIP target");return;}
             ReadCatalog();
+            AttachDisplay(dcm);
             Install("menu",h=>{
                 var game=Assembly.Load("Seapower-Scripts");
                 var t=game.GetType("SeapowerUI.ViewModels.Mission",true);

@@ -6,14 +6,18 @@ using System.Reflection;
 using System.Runtime.Serialization;
 using System.Text;
 using HarmonyLib;
-class Verify {
+partial class Verify {
     sealed class Listener:BepInEx.Logging.ILogListener{
         public void LogEvent(object src,BepInEx.Logging.LogEventArgs ev){Console.WriteLine(ev.Source.SourceName+" "+ev.Data);}
         public void Dispose(){}
     }
     const BindingFlags A=(BindingFlags)60;
     static void Check(bool yes,string note){if(!yes)throw new Exception(note); Console.WriteLine("PASS "+note);}
+    static bool SkipNativeBrush() { return false; }
     static void Main(string[] args){
+        var noesis = Assembly.Load("Noesis.NoesisGUI");
+        var ctor = noesis.GetType("Noesis.SolidColorBrush").GetConstructor(new[]{noesis.GetType("Noesis.Color")});
+        new Harmony("test.headless.brush").Patch(ctor, prefix:new HarmonyMethod(typeof(Verify).GetMethod("SkipNativeBrush",A)));
         BepInEx.Logging.Logger.Listeners.Add(new Listener());
         var stock=Assembly.LoadFrom(Path.GetFullPath(args[0]));
         var basis=Assembly.LoadFrom(Path.GetFullPath(args[5]));
@@ -26,13 +30,23 @@ class Verify {
         var active=FormatterServices.GetUninitializedObject(overlay);
         baseEntry.GetField("component",A).SetValue(null,active);
         overlay.GetField("target",A).SetValue(active,stock);
-        overlay.GetField("bulkStarted",A).SetValue(active,true);
+        if(args.Contains("--muse")){
+            var hostMenu=Assembly.Load("Seapower-Scripts").GetType("SeapowerUI.ViewModels.CampaignMenuViewModel").GetMethod("GetCampaigns",A);
+            new Harmony("dynamiccampaignmod").Patch(hostMenu,postfix:new HarmonyMethod(stock.GetType("DynamicCampaignMod.Game.Patches.CampaignMenuPatch").GetMethod("Postfix",A)));
+            overlay.GetField("harmony",A).SetValue(active,new Harmony("test.muse.base"));
+            var route=overlay.GetField("route",A);
+            route.SetValue(active,Enum.ToObject(route.FieldType,2));
+            overlay.GetField("installedHooks",A).SetValue(active,Activator.CreateInstance(overlay.GetField("installedHooks",A).FieldType));
+            overlay.GetField("Logger",A).SetValue(active,BepInEx.Logging.Logger.CreateLogSource("Muse joint test"));
+        } else overlay.GetField("bulkStarted",A).SetValue(active,true);
         overlay.GetMethod("TryFutureCaptions",A).Invoke(active,null);
+        if(args.Contains("--muse")) Check((bool)overlay.GetField("bulkStarted",A).GetValue(active),"Muse startup observed original menu and activated its captions");
         if(stock.GetName().Version!=new Version(1,0,5,0)){
             var reader=stock.GetType("DynamicCampaignMod.UI.Kit.XamlLoader").GetMethod("Read",A);
             Check(Harmony.GetPatchInfo(reader)==null,"old DCM keeps existing translation");
             return;
         }
+        VerifyDisplay(stock,plugin,args);
         var game=Assembly.Load("Seapower-Scripts");
         var menu=game.GetType("SeapowerUI.ViewModels.CampaignMenuViewModel").GetMethod("GetCampaigns",A);
         var read=stock.GetType("DynamicCampaignMod.UI.Kit.XamlLoader").GetMethod("Read",A);
